@@ -1,0 +1,4958 @@
+[
+ {
+  "key": "home.meta.meta_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.meta",
+  "section": "meta",
+  "tag": "meta",
+  "what": "Для пошуковиків",
+  "label": "Для пошуковиків: Три хатинки на весь ліс у Карпатах – власний чан і сауна, гаря…",
+  "max_len": 240,
+  "tokens": []
+ },
+ {
+  "key": "home.meta.meta_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.meta",
+  "section": "meta",
+  "tag": "meta",
+  "what": "Для пошуковиків",
+  "label": "Для пошуковиків: Плай і Пара – хатинка з чаном і сауною в лісі",
+  "max_len": 70,
+  "tokens": []
+ },
+ {
+  "key": "home.meta.meta_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.meta",
+  "section": "meta",
+  "tag": "meta",
+  "what": "Для пошуковиків",
+  "label": "Для пошуковиків: Три хатинки на весь ліс. Чан гарячий точно до заїзду. Від 3200…",
+  "max_len": 130,
+  "tokens": []
+ },
+ {
+  "key": "home.page.alt_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.page",
+  "section": "page",
+  "tag": "img",
+  "what": "Опис фото",
+  "label": "Опис фото: Дерев'яна хатинка серед лісу",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.page.alt_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.page",
+  "section": "page",
+  "tag": "img",
+  "what": "Опис фото",
+  "label": "Опис фото: Стежка серед високих дерев лісу",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.page.alt_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.page",
+  "section": "page",
+  "tag": "img",
+  "what": "Опис фото",
+  "label": "Опис фото: Дерев'яний місток серед лісу вдень",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.page.alt_4",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.page",
+  "section": "page",
+  "tag": "img",
+  "what": "Опис фото",
+  "label": "Опис фото: Сірий туманний ліс увечері",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.header.aria_1",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.header",
+  "section": "header",
+  "tag": "a",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Плай і Пара – на початок",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.header.aria_2",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.header",
+  "section": "header",
+  "tag": "nav",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Основна навігація",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.header.aria_3",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.header",
+  "section": "header",
+  "tag": "a",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Подзвонити",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.header.aria_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.header",
+  "section": "header",
+  "tag": "a",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Написати в Telegram",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.header.aria_4",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.header",
+  "section": "header",
+  "tag": "button",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Меню",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.cabins.aria_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.cabins",
+  "section": "cabins",
+  "tag": "a",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Детальніше про хатинку Смерека",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat.alt_1",
+  "pages": [
+   "index.html",
+   "smereka.html"
+  ],
+  "area": "shared.repeat",
+  "section": "cabins",
+  "tag": "img",
+  "what": "Опис фото",
+  "label": "Опис фото: Хатинка Смерека серед лісу, вигляд ззовні",
+  "max_len": 70,
+  "tokens": []
+ },
+ {
+  "key": "home.cabins.aria_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.cabins",
+  "section": "cabins",
+  "tag": "a",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Детальніше про хатинку Ялівець",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat.alt_2",
+  "pages": [
+   "index.html",
+   "yalivets.html"
+  ],
+  "area": "shared.repeat",
+  "section": "cabins",
+  "tag": "img",
+  "what": "Опис фото",
+  "label": "Опис фото: Хатинка Ялівець серед лісу, вигляд ззовні",
+  "max_len": 70,
+  "tokens": []
+ },
+ {
+  "key": "home.cabins.aria_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.cabins",
+  "section": "cabins",
+  "tag": "a",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Детальніше про хатинку Кедрина",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat.alt_3",
+  "pages": [
+   "index.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat",
+  "section": "cabins",
+  "tag": "img",
+  "what": "Опис фото",
+  "label": "Опис фото: Хатинка Кедрина серед лісу, вигляд ззовні, велика тераса",
+  "max_len": 90,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.aria_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "button",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Попередній місяць",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.aria_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "button",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Наступний місяць",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.aria_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "div",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Дні місяця",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.aria_4",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "button",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Менше гостей",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.aria_5",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "button",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Більше гостей",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.aria_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "input",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Орієнтовний час заїзду",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.privacy.aria_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.privacy",
+  "section": "privacy",
+  "tag": "svg",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Детальна схема розташування трьох хатинок у лісі",
+  "max_len": 80,
+  "tokens": []
+ },
+ {
+  "key": "home.privacy.aria_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.privacy",
+  "section": "privacy",
+  "tag": "g",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Смерека: показати ціну й бронювання",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.privacy.aria_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.privacy",
+  "section": "privacy",
+  "tag": "g",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Ялівець: показати ціну й бронювання",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.privacy.aria_4",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.privacy",
+  "section": "privacy",
+  "tag": "g",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Кедрина: показати ціну й бронювання",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.gallery.alt_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.gallery",
+  "section": "gallery",
+  "tag": "img",
+  "what": "Опис фото",
+  "label": "Опис фото: Вигляд на ліс з висоти",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.gallery.alt_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.gallery",
+  "section": "gallery",
+  "tag": "img",
+  "what": "Опис фото",
+  "label": "Опис фото: Лісова стежка",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.gallery.alt_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.gallery",
+  "section": "gallery",
+  "tag": "img",
+  "what": "Опис фото",
+  "label": "Опис фото: Сауна з вікном і камінням",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.gallery.alt_4",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.gallery",
+  "section": "gallery",
+  "tag": "img",
+  "what": "Опис фото",
+  "label": "Опис фото: Пара над розпеченими каменями сауни",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.gallery.alt_5",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.gallery",
+  "section": "gallery",
+  "tag": "img",
+  "what": "Опис фото",
+  "label": "Опис фото: Крони дерев лісу",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.gallery.alt_6",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.gallery",
+  "section": "gallery",
+  "tag": "img",
+  "what": "Опис фото",
+  "label": "Опис фото: Дерев'яний будинок серед дерев",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.gallery.alt_7",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.gallery",
+  "section": "gallery",
+  "tag": "img",
+  "what": "Опис фото",
+  "label": "Опис фото: Вогонь у дров'яній печі",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.gallery.alt_8",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.gallery",
+  "section": "gallery",
+  "tag": "img",
+  "what": "Опис фото",
+  "label": "Опис фото: Дерев'яний будинок серед високих ялин",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat_page.aria_1",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat_page",
+  "section": "page",
+  "tag": "div",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Перегляд фото",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.page.aria_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.page",
+  "section": "page",
+  "tag": "button",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Закрити",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.page.aria_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.page",
+  "section": "page",
+  "tag": "button",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Попереднє фото",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.page.aria_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.page",
+  "section": "page",
+  "tag": "button",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Наступне фото",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.page.aria_4",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.page",
+  "section": "page",
+  "tag": "div",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Політика конфіденційності",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.page.aria_5",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.page",
+  "section": "page",
+  "tag": "button",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Закрити",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.meta.title_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.meta",
+  "section": "meta",
+  "tag": "title",
+  "what": "Заголовок",
+  "label": "Заголовок: Плай і Пара – хатинка з чаном і сауною в Карпатах, без сусідів навко…",
+  "max_len": 110,
+  "tokens": []
+ },
+ {
+  "key": "home.page.a_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.page",
+  "section": "page",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Перейти до контенту",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.header.strong_1",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.header",
+  "section": "header",
+  "tag": "strong",
+  "what": "Напис",
+  "label": "Напис: Плай і Пара",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.header.span_1",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.header",
+  "section": "header",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: три хатинки в лісі",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.header.a_1",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.header",
+  "section": "header",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Хатинки",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.header.a_2",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.header",
+  "section": "header",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Фото",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.header.a_3",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.header",
+  "section": "header",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Відгуки",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.header.a_4",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.header",
+  "section": "header",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: FAQ",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.header.a_5",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.header",
+  "section": "header",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Контакти",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.header.a_6",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.header",
+  "section": "header",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Перевірити дати",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.header.a_7",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.header",
+  "section": "header",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Telegram",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.sechero.h1_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.sechero",
+  "section": "sechero",
+  "tag": "h1",
+  "what": "Заголовок",
+  "label": "Заголовок: Хатинка з чаном і сауною – без сусідів навколо",
+  "max_len": 70,
+  "tokens": []
+ },
+ {
+  "key": "home.sechero.p_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.sechero",
+  "section": "sechero",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Три хатинки на весь ліс у Карпатах. Чан гарячий точно до заїзду, за будь…",
+  "max_len": 130,
+  "tokens": []
+ },
+ {
+  "key": "home.sechero.b_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.sechero",
+  "section": "sechero",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: від 3 200 грн/ніч",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.sechero.small_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.sechero",
+  "section": "sechero",
+  "tag": "small",
+  "what": "Напис",
+  "label": "Напис: прибирання і дрова включені",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.sechero.a_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.sechero",
+  "section": "sechero",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Перевірити вільні дати",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.sechero.a_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.sechero",
+  "section": "sechero",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Telegram",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.sechero.p_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.sechero",
+  "section": "sechero",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Три хатинки · 150–220 м між ними · чан і сауна в кожній",
+  "max_len": 90,
+  "tokens": []
+ },
+ {
+  "key": "home.cabins.h2_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.cabins",
+  "section": "cabins",
+  "tag": "h2",
+  "what": "Заголовок",
+  "label": "Заголовок: Три хатинки – оберіть свою",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.cabins.p_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.cabins",
+  "section": "cabins",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Клікніть на фото, щоб побачити повну галерею кожної хатинки.",
+  "max_len": 90,
+  "tokens": []
+ },
+ {
+  "key": "home.cabins.span_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.cabins",
+  "section": "cabins",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Детальніше",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.cabins.h3_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.cabins",
+  "section": "cabins",
+  "tag": "h3",
+  "what": "Заголовок",
+  "label": "Заголовок: Смерека – для двох",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.cabins.p_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.cabins",
+  "section": "cabins",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: База 2, макс. 3 гостей",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.cabins.p_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.cabins",
+  "section": "cabins",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: від 3 200 грн/нічусе включено",
+  "max_len": 60,
+  "tokens": [
+   {
+    "n": 1,
+    "open": "<small>",
+    "close": "</small>",
+    "name": "Оформлення"
+   }
+  ]
+ },
+ {
+  "key": "shared.repeat.p_1",
+  "pages": [
+   "index.html",
+   "smereka.html"
+  ],
+  "area": "shared.repeat",
+  "section": "cabins",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: +500 грн/ніч за третього гостя",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.cabins.button_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.cabins",
+  "section": "cabins",
+  "tag": "button",
+  "what": "Кнопка",
+  "label": "Кнопка: Забронювати цю хатинку",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.cabins.span_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.cabins",
+  "section": "cabins",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Детальніше",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.cabins.h3_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.cabins",
+  "section": "cabins",
+  "tag": "h3",
+  "what": "Заголовок",
+  "label": "Заголовок: Ялівець – до чотирьох",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.cabins.p_4",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.cabins",
+  "section": "cabins",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: База 4, макс. 5 гостей",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.cabins.p_5",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.cabins",
+  "section": "cabins",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: від 4 500 грн/нічусе включено",
+  "max_len": 60,
+  "tokens": [
+   {
+    "n": 1,
+    "open": "<small>",
+    "close": "</small>",
+    "name": "Оформлення"
+   }
+  ]
+ },
+ {
+  "key": "shared.repeat.p_2",
+  "pages": [
+   "index.html",
+   "yalivets.html"
+  ],
+  "area": "shared.repeat",
+  "section": "cabins",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: +500 грн/ніч за п'ятого гостя",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.cabins.button_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.cabins",
+  "section": "cabins",
+  "tag": "button",
+  "what": "Кнопка",
+  "label": "Кнопка: Забронювати цю хатинку",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.cabins.span_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.cabins",
+  "section": "cabins",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Детальніше",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.cabins.h3_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.cabins",
+  "section": "cabins",
+  "tag": "h3",
+  "what": "Заголовок",
+  "label": "Заголовок: Кедрина – до шести",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.cabins.p_6",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.cabins",
+  "section": "cabins",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: База 6, макс. 8 гостей",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.cabins.p_7",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.cabins",
+  "section": "cabins",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: від 5 800 грн/нічусе включено",
+  "max_len": 60,
+  "tokens": [
+   {
+    "n": 1,
+    "open": "<small>",
+    "close": "</small>",
+    "name": "Оформлення"
+   }
+  ]
+ },
+ {
+  "key": "shared.repeat.p_3",
+  "pages": [
+   "index.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat",
+  "section": "cabins",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: +500 грн/ніч за гостя понад шість",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.cabins.button_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.cabins",
+  "section": "cabins",
+  "tag": "button",
+  "what": "Кнопка",
+  "label": "Кнопка: Забронювати цю хатинку",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.h2_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "h2",
+  "what": "Заголовок",
+  "label": "Заголовок: Оберіть дати – побачите одразу, яка хатинка вільна",
+  "max_len": 80,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.p_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Клікніть на дні в календарі. Сума порахується одразу з усіма опціями.",
+  "max_len": 110,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.b_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Смерека",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: для двох, від 3200 грн",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.b_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Ялівець",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: до чотирьох, від 4500 грн",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.b_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Кедрина",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: до шести, від 5800 грн",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.button_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "button",
+  "what": "Кнопка",
+  "label": "Кнопка: Найближчі вихідні",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.button_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "button",
+  "what": "Кнопка",
+  "label": "Кнопка: Тиждень від сьогодні",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_4",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Пн",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_5",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Вт",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_6",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Ср",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_7",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Чт",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_8",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Пт",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_9",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Сб",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_10",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Нд",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_11",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: 12вільно",
+  "max_len": 60,
+  "tokens": [
+   {
+    "n": 1,
+    "open": "<i class=\"swatch free\">",
+    "close": "</i>",
+    "name": "Оформлення"
+   }
+  ]
+ },
+ {
+  "key": "home.contact.span_12",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: 12зайнято",
+  "max_len": 60,
+  "tokens": [
+   {
+    "n": 1,
+    "open": "<i class=\"swatch busy\">",
+    "close": "</i>",
+    "name": "Оформлення"
+   }
+  ]
+ },
+ {
+  "key": "home.contact.span_13",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: 12минуле",
+  "max_len": 60,
+  "tokens": [
+   {
+    "n": 1,
+    "open": "<i class=\"swatch past\">",
+    "close": "</i>",
+    "name": "Оформлення"
+   }
+  ]
+ },
+ {
+  "key": "home.contact.span_14",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: 12обрано",
+  "max_len": 60,
+  "tokens": [
+   {
+    "n": 1,
+    "open": "<i class=\"swatch sel\">",
+    "close": "</i>",
+    "name": "Оформлення"
+   }
+  ]
+ },
+ {
+  "key": "home.contact.div_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "div",
+  "what": "Напис",
+  "label": "Напис: Оберіть дати заїзду й виїзду",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.label_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "label",
+  "what": "Підпис поля",
+  "label": "Підпис поля: Орієнтовний час заїзду",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.a_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: 18:00змінити",
+  "max_len": 60,
+  "tokens": [
+   {
+    "n": 1,
+    "open": "<span>",
+    "close": "</span>",
+    "name": "Оформлення"
+   }
+  ]
+ },
+ {
+  "key": "home.contact.label_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "label",
+  "what": "Підпис поля",
+  "label": "Підпис поля: Кількість гостей",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_15",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Трансфер з Верховини",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_16",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: 600 грн",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_17",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Сніданкова корзина",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_18",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: 450 грн",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_19",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Мангал з дровами",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_20",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: 350 грн",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_21",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Пізній виїзд до 14:00",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_22",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: 400 грн",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_23",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Хатинка × ночі",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_24",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Доплата за гостей",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_25",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: 0 грн",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_26",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Допослуги",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_27",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: 0 грн",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_28",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Разом",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_29",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: 0 грн",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.p_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Завдаток 30% зараз – 0 грн. Бронь підтверджена після оплати.",
+  "max_len": 100,
+  "tokens": [
+   {
+    "n": 1,
+    "open": "<b id=\"lineDeposit\">",
+    "close": "</b>",
+    "name": "Жирний"
+   }
+  ]
+ },
+ {
+  "key": "home.contact.button_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "button",
+  "what": "Кнопка",
+  "label": "Кнопка: Забронювати ці дати",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.div_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "div",
+  "what": "Напис",
+  "label": "Напис: Потрібні дати вже зайняті? Повідомимо в Telegram, щойно звільниться.",
+  "max_len": 120,
+  "tokens": [
+   {
+    "n": 1,
+    "open": "<a href=\"https://t.me/example_pilot?start=notify\" target=\"_blank\" rel=\"noopener\">",
+    "close": "</a>",
+    "name": "Посилання"
+   }
+  ]
+ },
+ {
+  "key": "home.secincluded.h2_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secincluded",
+  "section": "secincluded",
+  "tag": "h2",
+  "what": "Заголовок",
+  "label": "Заголовок: Що входить у вартість",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secincluded.p_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secincluded",
+  "section": "secincluded",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Що саме входить у ціну, а що оплачується окремо.",
+  "max_len": 80,
+  "tokens": []
+ },
+ {
+  "key": "home.secincluded.h3_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secincluded",
+  "section": "secincluded",
+  "tag": "h3",
+  "what": "Заголовок",
+  "label": "Заголовок: Входить у вартість",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secincluded.li_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secincluded",
+  "section": "secincluded",
+  "tag": "li",
+  "what": "Пункт списку",
+  "label": "Пункт списку: Чан і сауна, дрова для обох",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secincluded.li_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secincluded",
+  "section": "secincluded",
+  "tag": "li",
+  "what": "Пункт списку",
+  "label": "Пункт списку: Wi-Fi через Starlink",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secincluded.li_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secincluded",
+  "section": "secincluded",
+  "tag": "li",
+  "what": "Пункт списку",
+  "label": "Пункт списку: Парковка",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secincluded.li_4",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secincluded",
+  "section": "secincluded",
+  "tag": "li",
+  "what": "Пункт списку",
+  "label": "Пункт списку: Постільна білизна і рушники",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secincluded.li_5",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secincluded",
+  "section": "secincluded",
+  "tag": "li",
+  "what": "Пункт списку",
+  "label": "Пункт списку: Прибирання",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secincluded.h3_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secincluded",
+  "section": "secincluded",
+  "tag": "h3",
+  "what": "Заголовок",
+  "label": "Заголовок: Оплачується окремо",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secincluded.span_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secincluded",
+  "section": "secincluded",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Сніданкова корзина",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secincluded.b_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secincluded",
+  "section": "secincluded",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: 450 грн",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secincluded.span_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secincluded",
+  "section": "secincluded",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Трансфер з Верховини",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secincluded.b_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secincluded",
+  "section": "secincluded",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: 600 грн",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secincluded.span_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secincluded",
+  "section": "secincluded",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Пізній виїзд до 14:00",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secincluded.b_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secincluded",
+  "section": "secincluded",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: 400 грн",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secincluded.span_4",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secincluded",
+  "section": "secincluded",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Гість понад базову місткість",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secincluded.b_4",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secincluded",
+  "section": "secincluded",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: 500 грн/ніч",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secincluded.a_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secincluded",
+  "section": "secincluded",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Перевірити вільні дати",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secwhy.h2_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secwhy",
+  "section": "secwhy",
+  "tag": "h2",
+  "what": "Заголовок",
+  "label": "Заголовок: Чому гості обирають нас",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secwhy.h3_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secwhy",
+  "section": "secwhy",
+  "tag": "h3",
+  "what": "Заголовок",
+  "label": "Заголовок: Чан гарячий точно до заїзду",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secwhy.p_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secwhy",
+  "section": "secwhy",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Під накриттям, за будь-якої погоди. Розпалюємо за три години до вашого ч…",
+  "max_len": 130,
+  "tokens": []
+ },
+ {
+  "key": "home.secwhy.a_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secwhy",
+  "section": "secwhy",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Подивитися, коли розпалюємо",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secwhy.b_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secwhy",
+  "section": "secwhy",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Лише 3 хатинки на весь ліс",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secwhy.span_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secwhy",
+  "section": "secwhy",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Кожна на своїй галявині.",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secwhy.b_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secwhy",
+  "section": "secwhy",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Приймаємо самі, без рецепції",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secwhy.span_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secwhy",
+  "section": "secwhy",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Дрова, чан, сауна – усе робимо ми.",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secwhy.b_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secwhy",
+  "section": "secwhy",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Фото оновлюємо щотижня",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secwhy.span_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secwhy",
+  "section": "secwhy",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Бачите ліс таким, яким він є зараз.",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secwhy.b_4",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secwhy",
+  "section": "secwhy",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Стабільний Wi-Fi у лісі",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secwhy.span_4",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secwhy",
+  "section": "secwhy",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Starlink у кожній хатинці.",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secwhy.b_5",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secwhy",
+  "section": "secwhy",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Умови скасування",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secwhy.span_5",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secwhy",
+  "section": "secwhy",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Повне повернення за 7+ днів.",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.h2_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "h2",
+  "what": "Заголовок",
+  "label": "Заголовок: Як проходить заїзд",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.div_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "div",
+  "what": "Напис",
+  "label": "Напис: 01",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.b_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Дати й опції",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.p_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Календар одразу показує суму.",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.div_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "div",
+  "what": "Напис",
+  "label": "Напис: 02",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.b_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Завдаток 30%",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.p_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: LiqPay, посилання в Telegram.",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.div_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "div",
+  "what": "Напис",
+  "label": "Напис: 03",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.b_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Підтвердження",
+  "max_len": 60,
+  "tokens": [
+   {
+    "n": 1,
+    "open": "&shy;"
+   }
+  ]
+ },
+ {
+  "key": "home.seccheckin.p_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Статус міняється одразу.",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.div_4",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "div",
+  "what": "Напис",
+  "label": "Напис: 04",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.b_4",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Гарячий чан",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.p_4",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Топимо під ваш час.",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.h3_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "h3",
+  "what": "Заголовок",
+  "label": "Заголовок: Коли ми розпалюємо чан",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.p_5",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Потягніть повзунок «заїзд» – оберіть орієнтовний час",
+  "max_len": 80,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.b_5",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: розпалюємо",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.span_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: 15:00",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.b_6",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: заїзд – тягніть",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.span_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: 18:00",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.span_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: 11:00",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.span_4",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: 22:00",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.p_6",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Розпалюємо за 3 години до заїзду – вода тепла (≈38–40°C) незалежно від т…",
+  "max_len": 150,
+  "tokens": []
+ },
+ {
+  "key": "home.seccheckin.a_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.seccheckin",
+  "section": "seccheckin",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Забронювати на 18:00",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.privacy.h2_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.privacy",
+  "section": "privacy",
+  "tag": "h2",
+  "what": "Заголовок",
+  "label": "Заголовок: Де стоять хатинки",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.privacy.p_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.privacy",
+  "section": "privacy",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Три хатинки – кожна на своїй галявині. Клікніть на хатинку на карті.",
+  "max_len": 110,
+  "tokens": []
+ },
+ {
+  "key": "home.privacy.p_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.privacy",
+  "section": "privacy",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Останні 300 м – лісова ґрунтовка, розчищаємо трактором. Взимку – позашля…",
+  "max_len": 150,
+  "tokens": []
+ },
+ {
+  "key": "home.privacy.a_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.privacy",
+  "section": "privacy",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Забронювати",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.privacy.p_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.privacy",
+  "section": "privacy",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Клікніть на хатинку – побачите ціну й бронювання",
+  "max_len": 80,
+  "tokens": []
+ },
+ {
+  "key": "home.privacy.a_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.privacy",
+  "section": "privacy",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Перевірити вільні дати",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.gallery.h2_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.gallery",
+  "section": "gallery",
+  "tag": "h2",
+  "what": "Заголовок",
+  "label": "Заголовок: Фото цього сезону",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.gallery.p_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.gallery",
+  "section": "gallery",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Клікніть на фото, щоб збільшити.",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.gallery.b_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.gallery",
+  "section": "gallery",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Instagram",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.gallery.p_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.gallery",
+  "section": "gallery",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Фото з лісу від господарів: @example_pilot",
+  "max_len": 80,
+  "tokens": [
+   {
+    "n": 1,
+    "open": "<a href=\"https://instagram.com/example_pilot\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--amber);font-weight:700\">",
+    "close": "</a>",
+    "name": "Посилання"
+   }
+  ]
+ },
+ {
+  "key": "home.secreviews.h2_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secreviews",
+  "section": "secreviews",
+  "tag": "h2",
+  "what": "Заголовок",
+  "label": "Заголовок: Відгуки гостей",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secreviews.p_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secreviews",
+  "section": "secreviews",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Демо-проєкт: імена й відгуки вигадані, реальних гостей тут немає.",
+  "max_len": 100,
+  "tokens": []
+ },
+ {
+  "key": "home.secreviews.p_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secreviews",
+  "section": "secreviews",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: «Писали ввечері в п'ятницю, чи є місце на суботу – відповіли за 10 хвили…",
+  "max_len": 160,
+  "tokens": []
+ },
+ {
+  "key": "home.secreviews.div_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secreviews",
+  "section": "secreviews",
+  "tag": "div",
+  "what": "Напис",
+  "label": "Напис: О",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secreviews.b_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secreviews",
+  "section": "secreviews",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Оксана",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secreviews.span_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secreviews",
+  "section": "secreviews",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: святкували річницю",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secreviews.p_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secreviews",
+  "section": "secreviews",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: «Боялися, що поруч будуть інші хатинки з чужими голосами ввечері. Тут ді…",
+  "max_len": 140,
+  "tokens": []
+ },
+ {
+  "key": "home.secreviews.div_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secreviews",
+  "section": "secreviews",
+  "tag": "div",
+  "what": "Напис",
+  "label": "Напис: Т",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secreviews.b_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secreviews",
+  "section": "secreviews",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Тарас",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secreviews.span_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secreviews",
+  "section": "secreviews",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: компанія друзів",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secreviews.p_4",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secreviews",
+  "section": "secreviews",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: «Фото на сайті оновлені буквально того ж тижня – сніг на терасі був той…",
+  "max_len": 140,
+  "tokens": []
+ },
+ {
+  "key": "home.secreviews.div_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secreviews",
+  "section": "secreviews",
+  "tag": "div",
+  "what": "Напис",
+  "label": "Напис: М",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secreviews.b_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secreviews",
+  "section": "secreviews",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Марина",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.faq.h2_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.faq",
+  "section": "faq",
+  "tag": "h2",
+  "what": "Заголовок",
+  "label": "Заголовок: Питання, які виникають найчастіше",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.faq.summary_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.faq",
+  "section": "faq",
+  "tag": "summary",
+  "what": "Запитання",
+  "label": "Запитання: Що якщо я передумаю?",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.faq.p_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.faq",
+  "section": "faq",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: За 7+ днів до заїзду – повне повернення завдатку. За 3–6 днів – 50%. Мен…",
+  "max_len": 170,
+  "tokens": []
+ },
+ {
+  "key": "home.faq.summary_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.faq",
+  "section": "faq",
+  "tag": "summary",
+  "what": "Запитання",
+  "label": "Запитання: Чи можна з твариною?",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.faq.p_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.faq",
+  "section": "faq",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Так, у всіх трьох хатинках, за доплату 300 грн/ніч.",
+  "max_len": 80,
+  "tokens": []
+ },
+ {
+  "key": "home.faq.summary_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.faq",
+  "section": "faq",
+  "tag": "summary",
+  "what": "Запитання",
+  "label": "Запитання: Чи працює чан, якщо йде дощ?",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.faq.p_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.faq",
+  "section": "faq",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Так, чан і сауна під накриттям – дощ не заважає.",
+  "max_len": 80,
+  "tokens": []
+ },
+ {
+  "key": "home.faq.summary_4",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.faq",
+  "section": "faq",
+  "tag": "summary",
+  "what": "Запитання",
+  "label": "Запитання: Наскільки приватно між хатинками?",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.faq.p_4",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.faq",
+  "section": "faq",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: 150–220 метрів лісу й рельєфу – сусідню не видно і не чутно.",
+  "max_len": 90,
+  "tokens": []
+ },
+ {
+  "key": "home.faq.summary_5",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.faq",
+  "section": "faq",
+  "tag": "summary",
+  "what": "Запитання",
+  "label": "Запитання: Яка дорога взимку?",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.faq.p_5",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.faq",
+  "section": "faq",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Останні 300 м – лісова ґрунтовка, розчищаємо трактором. Позашляховик або…",
+  "max_len": 140,
+  "tokens": []
+ },
+ {
+  "key": "home.faq.summary_6",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.faq",
+  "section": "faq",
+  "tag": "summary",
+  "what": "Запитання",
+  "label": "Запитання: Чи є Wi-Fi у лісі?",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.faq.p_6",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.faq",
+  "section": "faq",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Так, Starlink у кожній хатинці.",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.faq.summary_7",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.faq",
+  "section": "faq",
+  "tag": "summary",
+  "what": "Запитання",
+  "label": "Запитання: Що входить у ціну?",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.faq.p_7",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.faq",
+  "section": "faq",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Чан, сауна, дрова, Wi-Fi, парковка, білизна, прибирання.",
+  "max_len": 90,
+  "tokens": []
+ },
+ {
+  "key": "home.faq.summary_8",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.faq",
+  "section": "faq",
+  "tag": "summary",
+  "what": "Запитання",
+  "label": "Запитання: Хто зустрічає на заїзді?",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.faq.p_8",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.faq",
+  "section": "faq",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Господарі – подружжя, яке власноруч приймає гостей.",
+  "max_len": 80,
+  "tokens": []
+ },
+ {
+  "key": "home.secfinal.h2_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secfinal",
+  "section": "secfinal",
+  "tag": "h2",
+  "what": "Заголовок",
+  "label": "Заголовок: Перевірте вільні дати",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secfinal.p_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secfinal",
+  "section": "secfinal",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Без дзвінків, без очікування відповіді.",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secfinal.a_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secfinal",
+  "section": "secfinal",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Забронювати зараз",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.secfinal.a_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secfinal",
+  "section": "secfinal",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Telegram",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.footer.h5_1",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.footer",
+  "section": "footer",
+  "tag": "h5",
+  "what": "Заголовок",
+  "label": "Заголовок: Плай і Пара",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.footer.p_1",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.footer",
+  "section": "footer",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Три хатинки в лісі. Жодних сусідів навколо. Урочище Плай-Смерічка, Верхо…",
+  "max_len": 130,
+  "tokens": []
+ },
+ {
+  "key": "shared.footer.h6_1",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.footer",
+  "section": "footer",
+  "tag": "h6",
+  "what": "Заголовок",
+  "label": "Заголовок: Контакти",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.footer.a_1",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.footer",
+  "section": "footer",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Telegram-бот",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.footer.a_2",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.footer",
+  "section": "footer",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: @example_pilot",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.footer.h6_2",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.footer",
+  "section": "footer",
+  "tag": "h6",
+  "what": "Заголовок",
+  "label": "Заголовок: Сайт",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.footer.a_3",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.footer",
+  "section": "footer",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Хатинки",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.footer.a_4",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.footer",
+  "section": "footer",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Бронювання",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.footer.a_5",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.footer",
+  "section": "footer",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: FAQ",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.footer.h6_3",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.footer",
+  "section": "footer",
+  "tag": "h6",
+  "what": "Заголовок",
+  "label": "Заголовок: Юридична інформація",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.footer.button_1",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.footer",
+  "section": "footer",
+  "tag": "button",
+  "what": "Кнопка",
+  "label": "Кнопка: Політика конфіденційності",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.footer.button_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.footer",
+  "section": "footer",
+  "tag": "button",
+  "what": "Кнопка",
+  "label": "Кнопка: Налаштування cookie",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.footer.span_1",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.footer",
+  "section": "footer",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: © 2026 Плай і Пара. Усі права захищені.",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.footer.span_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.footer",
+  "section": "footer",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Демо-проєкт: бренд, ціни, відгуки й рейтинг вигадані",
+  "max_len": 80,
+  "tokens": []
+ },
+ {
+  "key": "home.page.h3_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.page",
+  "section": "page",
+  "tag": "h3",
+  "what": "Заголовок",
+  "label": "Заголовок: Політика конфіденційності",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.page.p_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Ця сторінка описує, як «Плай і Пара» обробляє дані, які ви залишаєте під…",
+  "max_len": 140,
+  "tokens": []
+ },
+ {
+  "key": "home.page.h4_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.page",
+  "section": "page",
+  "tag": "h4",
+  "what": "Заголовок",
+  "label": "Заголовок: Які дані збираються",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.page.p_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Ім'я, контакт у Telegram, обрані дати й допослуги.",
+  "max_len": 80,
+  "tokens": []
+ },
+ {
+  "key": "home.page.h4_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.page",
+  "section": "page",
+  "tag": "h4",
+  "what": "Заголовок",
+  "label": "Заголовок: Навіщо",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.page.p_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Щоб підтвердити бронь і розрахувати завдаток. Дані не передаються третім…",
+  "max_len": 170,
+  "tokens": []
+ },
+ {
+  "key": "home.page.h4_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.page",
+  "section": "page",
+  "tag": "h4",
+  "what": "Заголовок",
+  "label": "Заголовок: Контакт",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.page.p_4",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Питання щодо своїх даних можна поставити в Telegram-чаті бронювання.",
+  "max_len": 110,
+  "tokens": []
+ },
+ {
+  "key": "home.page.p_5",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Сайт використовує cookie для аналітики відвідувань і роботи форми бронюв…",
+  "max_len": 120,
+  "tokens": []
+ },
+ {
+  "key": "home.page.button_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.page",
+  "section": "page",
+  "tag": "button",
+  "what": "Кнопка",
+  "label": "Кнопка: Прийняти",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.page.button_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.page",
+  "section": "page",
+  "tag": "button",
+  "what": "Кнопка",
+  "label": "Кнопка: Тільки необхідні",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.meta.ld_1",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.meta",
+  "section": "meta",
+  "tag": "script",
+  "what": "Для пошуковиків",
+  "label": "Для пошуковиків: Три хатинки з власним чаном і сауною в лісі, урочище Плай-Смер…",
+  "max_len": 130,
+  "tokens": []
+ },
+ {
+  "key": "home.meta.ld_2",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.meta",
+  "section": "meta",
+  "tag": "script",
+  "what": "Для пошуковиків",
+  "label": "Для пошуковиків: Верховинський район",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.meta.ld_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.meta",
+  "section": "meta",
+  "tag": "script",
+  "what": "Для пошуковиків",
+  "label": "Для пошуковиків: Івано-Франківська область",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat.js_1",
+  "pages": [
+   "index.html",
+   "smereka.html"
+  ],
+  "area": "shared.repeat",
+  "section": "page",
+  "tag": "script",
+  "what": "Опис фото",
+  "label": "Опис фото: Хатинка Смерека ззовні серед лісу",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat.js_2",
+  "pages": [
+   "index.html",
+   "smereka.html"
+  ],
+  "area": "shared.repeat",
+  "section": "page",
+  "tag": "script",
+  "what": "Опис фото",
+  "label": "Опис фото: Хатинка Смерека, інший ракурс",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat.js_3",
+  "pages": [
+   "index.html",
+   "smereka.html"
+  ],
+  "area": "shared.repeat",
+  "section": "page",
+  "tag": "script",
+  "what": "Опис фото",
+  "label": "Опис фото: Дерев'яний будинок хатинки Смерека в лісі",
+  "max_len": 70,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat.js_4",
+  "pages": [
+   "index.html",
+   "smereka.html"
+  ],
+  "area": "shared.repeat",
+  "section": "page",
+  "tag": "script",
+  "what": "Опис фото",
+  "label": "Опис фото: Чан хатинки Смерека серед лісу",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat.js_5",
+  "pages": [
+   "index.html",
+   "yalivets.html"
+  ],
+  "area": "shared.repeat",
+  "section": "page",
+  "tag": "script",
+  "what": "Опис фото",
+  "label": "Опис фото: Хатинка Ялівець ззовні серед лісу",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat.js_6",
+  "pages": [
+   "index.html",
+   "yalivets.html"
+  ],
+  "area": "shared.repeat",
+  "section": "page",
+  "tag": "script",
+  "what": "Опис фото",
+  "label": "Опис фото: Хатинка Ялівець, інший ракурс",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat.js_7",
+  "pages": [
+   "index.html",
+   "yalivets.html"
+  ],
+  "area": "shared.repeat",
+  "section": "page",
+  "tag": "script",
+  "what": "Опис фото",
+  "label": "Опис фото: Будинок хатинки Ялівець на галявині",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat.js_8",
+  "pages": [
+   "index.html",
+   "yalivets.html"
+  ],
+  "area": "shared.repeat",
+  "section": "page",
+  "tag": "script",
+  "what": "Опис фото",
+  "label": "Опис фото: Сауна хатинки Ялівець зсередини",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat.js_9",
+  "pages": [
+   "index.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat",
+  "section": "page",
+  "tag": "script",
+  "what": "Опис фото",
+  "label": "Опис фото: Хатинка Кедрина ззовні, велика тераса",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat.js_10",
+  "pages": [
+   "index.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat",
+  "section": "page",
+  "tag": "script",
+  "what": "Опис фото",
+  "label": "Опис фото: Хатинка Кедрина, інший ракурс",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat.js_11",
+  "pages": [
+   "index.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat",
+  "section": "page",
+  "tag": "script",
+  "what": "Опис фото",
+  "label": "Опис фото: Будинок хатинки Кедрина серед дерев",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat.js_12",
+  "pages": [
+   "index.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat",
+  "section": "page",
+  "tag": "script",
+  "what": "Опис фото",
+  "label": "Опис фото: Тераса з чаном хатинки Кедрина",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "smereka.meta.meta_1",
+  "pages": [
+   "smereka.html"
+  ],
+  "area": "smereka.meta",
+  "section": "meta",
+  "tag": "meta",
+  "what": "Для пошуковиків",
+  "label": "Для пошуковиків: Хатинка Смерека, для двох. Власний чан і сауна, від 3 200 грн/…",
+  "max_len": 120,
+  "tokens": []
+ },
+ {
+  "key": "smereka.page.aria_1",
+  "pages": [
+   "smereka.html"
+  ],
+  "area": "smereka.page",
+  "section": "page",
+  "tag": "button",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Закрити",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "smereka.meta.title_1",
+  "pages": [
+   "smereka.html"
+  ],
+  "area": "smereka.meta",
+  "section": "meta",
+  "tag": "title",
+  "what": "Заголовок",
+  "label": "Заголовок: Хатинка Смерека – для двох | Плай і Пара",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "smereka.page.p_1",
+  "pages": [
+   "smereka.html"
+  ],
+  "area": "smereka.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Плай і Пара / Хатинки / Смерека",
+  "max_len": 70,
+  "tokens": [
+   {
+    "n": 1,
+    "open": "<a href=\"index.html\">",
+    "close": "</a>",
+    "name": "Посилання"
+   },
+   {
+    "n": 2,
+    "open": "<a href=\"index.html#cabins\">",
+    "close": "</a>",
+    "name": "Посилання"
+   }
+  ]
+ },
+ {
+  "key": "smereka.page.h1_1",
+  "pages": [
+   "smereka.html"
+  ],
+  "area": "smereka.page",
+  "section": "page",
+  "tag": "h1",
+  "what": "Заголовок",
+  "label": "Заголовок: Хатинка Смерека",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "smereka.page.p_2",
+  "pages": [
+   "smereka.html"
+  ],
+  "area": "smereka.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: для двох",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "smereka.page.p_3",
+  "pages": [
+   "smereka.html"
+  ],
+  "area": "smereka.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Найкамерніша хатинка на двох, з видом на ліс просто з чана.",
+  "max_len": 90,
+  "tokens": []
+ },
+ {
+  "key": "smereka.page.b_1",
+  "pages": [
+   "smereka.html"
+  ],
+  "area": "smereka.page",
+  "section": "page",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: 2-3",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat_page.span_1",
+  "pages": [
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat_page",
+  "section": "page",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: гостей",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "smereka.page.b_2",
+  "pages": [
+   "smereka.html"
+  ],
+  "area": "smereka.page",
+  "section": "page",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: 3 200 грн",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat_page.span_2",
+  "pages": [
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat_page",
+  "section": "page",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: від ночі",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "smereka.page.b_3",
+  "pages": [
+   "smereka.html"
+  ],
+  "area": "smereka.page",
+  "section": "page",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: 4.9",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat_page.span_3",
+  "pages": [
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat_page",
+  "section": "page",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: рейтинг Google",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "smereka.page.h2_1",
+  "pages": [
+   "smereka.html"
+  ],
+  "area": "smereka.page",
+  "section": "page",
+  "tag": "h2",
+  "what": "Заголовок",
+  "label": "Заголовок: Фото хатинки Смерека",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat_page.h2_1",
+  "pages": [
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat_page",
+  "section": "page",
+  "tag": "h2",
+  "what": "Заголовок",
+  "label": "Заголовок: Про хатинку",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "smereka.page.p_4",
+  "pages": [
+   "smereka.html"
+  ],
+  "area": "smereka.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Найкамерніша з трьох хатинок – і найпопулярніша серед пар. Одна спальня,…",
+  "max_len": 310,
+  "tokens": []
+ },
+ {
+  "key": "smereka.page.b_4",
+  "pages": [
+   "smereka.html"
+  ],
+  "area": "smereka.page",
+  "section": "page",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Спальня",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "smereka.page.p_5",
+  "pages": [
+   "smereka.html"
+  ],
+  "area": "smereka.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Одне велике ліжко, вигляд на ліс",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat_page.b_1",
+  "pages": [
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat_page",
+  "section": "page",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Чан",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "smereka.page.p_6",
+  "pages": [
+   "smereka.html"
+  ],
+  "area": "smereka.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Дров'яний, під накриттям, до 4 людей",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat_page.b_2",
+  "pages": [
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat_page",
+  "section": "page",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Сауна",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "smereka.page.p_7",
+  "pages": [
+   "smereka.html"
+  ],
+  "area": "smereka.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Міні-сауна на 2-3 людини",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat_page.b_3",
+  "pages": [
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat_page",
+  "section": "page",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Тераса",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "smereka.page.p_8",
+  "pages": [
+   "smereka.html"
+  ],
+  "area": "smereka.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Закрита від вітру, з шезлонгами",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat_page.h3_1",
+  "pages": [
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat_page",
+  "section": "page",
+  "tag": "h3",
+  "what": "Заголовок",
+  "label": "Заголовок: Уже в ціні",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat_page.li_1",
+  "pages": [
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat_page",
+  "section": "page",
+  "tag": "li",
+  "what": "Пункт списку",
+  "label": "Пункт списку: Дрова для чана й сауни",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat_page.li_2",
+  "pages": [
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat_page",
+  "section": "page",
+  "tag": "li",
+  "what": "Пункт списку",
+  "label": "Пункт списку: Wi-Fi через Starlink",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat.li_1",
+  "pages": [
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat",
+  "section": "page",
+  "tag": "li",
+  "what": "Пункт списку",
+  "label": "Пункт списку: Парковка й постільна білизна",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat_page.li_3",
+  "pages": [
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat_page",
+  "section": "page",
+  "tag": "li",
+  "what": "Пункт списку",
+  "label": "Пункт списку: Прибирання перед заїздом",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat_page.h3_2",
+  "pages": [
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat_page",
+  "section": "page",
+  "tag": "h3",
+  "what": "Заголовок",
+  "label": "Заголовок: Кому підійде",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "smereka.page.p_9",
+  "pages": [
+   "smereka.html"
+  ],
+  "area": "smereka.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Пари, які хочуть тиші й приватності – без зайвих кімнат і зайвих людей н…",
+  "max_len": 120,
+  "tokens": []
+ },
+ {
+  "key": "smereka.page.a_1",
+  "pages": [
+   "smereka.html"
+  ],
+  "area": "smereka.page",
+  "section": "page",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: ← Хатинка",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "smereka.page.a_2",
+  "pages": [
+   "smereka.html"
+  ],
+  "area": "smereka.page",
+  "section": "page",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Хатинка Ялівець →",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "smereka.page.div_1",
+  "pages": [
+   "smereka.html"
+  ],
+  "area": "smereka.page",
+  "section": "page",
+  "tag": "div",
+  "what": "Напис",
+  "label": "Напис: від 3 200 грнза ніч, усе включено",
+  "max_len": 60,
+  "tokens": [
+   {
+    "n": 1,
+    "open": "<small>",
+    "close": "</small>",
+    "name": "Оформлення"
+   }
+  ]
+ },
+ {
+  "key": "shared.repeat_page.span_4",
+  "pages": [
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat_page",
+  "section": "page",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: База гостей",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat_page.span_5",
+  "pages": [
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat_page",
+  "section": "page",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Максимум гостей",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat_page.span_6",
+  "pages": [
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat_page",
+  "section": "page",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Доплата понад базу",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat_page.a_1",
+  "pages": [
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat_page",
+  "section": "page",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Перевірити вільні дати",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat_page.a_2",
+  "pages": [
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat_page",
+  "section": "page",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Написати в Telegram",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat.p_4",
+  "pages": [
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Завдаток 30% – бронь підтверджена одразу після оплати",
+  "max_len": 80,
+  "tokens": []
+ },
+ {
+  "key": "yalivets.meta.meta_1",
+  "pages": [
+   "yalivets.html"
+  ],
+  "area": "yalivets.meta",
+  "section": "meta",
+  "tag": "meta",
+  "what": "Для пошуковиків",
+  "label": "Для пошуковиків: Хатинка Ялівець, до чотирьох. Власний чан і сауна, від 4 500 г…",
+  "max_len": 130,
+  "tokens": []
+ },
+ {
+  "key": "yalivets.page.aria_1",
+  "pages": [
+   "yalivets.html"
+  ],
+  "area": "yalivets.page",
+  "section": "page",
+  "tag": "button",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Закрити",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "yalivets.meta.title_1",
+  "pages": [
+   "yalivets.html"
+  ],
+  "area": "yalivets.meta",
+  "section": "meta",
+  "tag": "title",
+  "what": "Заголовок",
+  "label": "Заголовок: Хатинка Ялівець – до чотирьох | Плай і Пара",
+  "max_len": 70,
+  "tokens": []
+ },
+ {
+  "key": "yalivets.page.p_1",
+  "pages": [
+   "yalivets.html"
+  ],
+  "area": "yalivets.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Плай і Пара / Хатинки / Ялівець",
+  "max_len": 70,
+  "tokens": [
+   {
+    "n": 1,
+    "open": "<a href=\"index.html\">",
+    "close": "</a>",
+    "name": "Посилання"
+   },
+   {
+    "n": 2,
+    "open": "<a href=\"index.html#cabins\">",
+    "close": "</a>",
+    "name": "Посилання"
+   }
+  ]
+ },
+ {
+  "key": "yalivets.page.h1_1",
+  "pages": [
+   "yalivets.html"
+  ],
+  "area": "yalivets.page",
+  "section": "page",
+  "tag": "h1",
+  "what": "Заголовок",
+  "label": "Заголовок: Хатинка Ялівець",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "yalivets.page.p_2",
+  "pages": [
+   "yalivets.html"
+  ],
+  "area": "yalivets.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: до чотирьох",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "yalivets.page.p_3",
+  "pages": [
+   "yalivets.html"
+  ],
+  "area": "yalivets.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Дві спальні й простора тераса для родини або компанії на вихідні.",
+  "max_len": 100,
+  "tokens": []
+ },
+ {
+  "key": "yalivets.page.b_1",
+  "pages": [
+   "yalivets.html"
+  ],
+  "area": "yalivets.page",
+  "section": "page",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: 4-5",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "yalivets.page.b_2",
+  "pages": [
+   "yalivets.html"
+  ],
+  "area": "yalivets.page",
+  "section": "page",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: 4 500 грн",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "yalivets.page.b_3",
+  "pages": [
+   "yalivets.html"
+  ],
+  "area": "yalivets.page",
+  "section": "page",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: 4.9",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "yalivets.page.h2_1",
+  "pages": [
+   "yalivets.html"
+  ],
+  "area": "yalivets.page",
+  "section": "page",
+  "tag": "h2",
+  "what": "Заголовок",
+  "label": "Заголовок: Фото хатинки Ялівець",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "yalivets.page.p_4",
+  "pages": [
+   "yalivets.html"
+  ],
+  "area": "yalivets.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Оптимальний варіант для родини або компанії друзів. Дві спальні, простор…",
+  "max_len": 300,
+  "tokens": []
+ },
+ {
+  "key": "shared.repeat_page.b_4",
+  "pages": [
+   "yalivets.html",
+   "kedryna.html"
+  ],
+  "area": "shared.repeat_page",
+  "section": "page",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Спальні",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "yalivets.page.p_5",
+  "pages": [
+   "yalivets.html"
+  ],
+  "area": "yalivets.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Дві спальні, розкладний диван у вітальні",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "yalivets.page.p_6",
+  "pages": [
+   "yalivets.html"
+  ],
+  "area": "yalivets.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Дров'яний, під накриттям, до 6 людей",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "yalivets.page.p_7",
+  "pages": [
+   "yalivets.html"
+  ],
+  "area": "yalivets.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: На 4-5 людей, з предбанником",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "yalivets.page.p_8",
+  "pages": [
+   "yalivets.html"
+  ],
+  "area": "yalivets.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Великий обідній стіл, мангал",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "yalivets.page.p_9",
+  "pages": [
+   "yalivets.html"
+  ],
+  "area": "yalivets.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Родини з дітьми або компанії з 3-4 друзів, яким потрібно трохи більше пр…",
+  "max_len": 120,
+  "tokens": []
+ },
+ {
+  "key": "yalivets.page.a_1",
+  "pages": [
+   "yalivets.html"
+  ],
+  "area": "yalivets.page",
+  "section": "page",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: ← Хатинка Смерека",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "yalivets.page.a_2",
+  "pages": [
+   "yalivets.html"
+  ],
+  "area": "yalivets.page",
+  "section": "page",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Хатинка Кедрина →",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "yalivets.page.div_1",
+  "pages": [
+   "yalivets.html"
+  ],
+  "area": "yalivets.page",
+  "section": "page",
+  "tag": "div",
+  "what": "Напис",
+  "label": "Напис: від 4 500 грнза ніч, усе включено",
+  "max_len": 60,
+  "tokens": [
+   {
+    "n": 1,
+    "open": "<small>",
+    "close": "</small>",
+    "name": "Оформлення"
+   }
+  ]
+ },
+ {
+  "key": "kedryna.meta.meta_1",
+  "pages": [
+   "kedryna.html"
+  ],
+  "area": "kedryna.meta",
+  "section": "meta",
+  "tag": "meta",
+  "what": "Для пошуковиків",
+  "label": "Для пошуковиків: Хатинка Кедрина, до шести. Власний чан і сауна, від 5 800 грн/…",
+  "max_len": 120,
+  "tokens": []
+ },
+ {
+  "key": "kedryna.page.aria_1",
+  "pages": [
+   "kedryna.html"
+  ],
+  "area": "kedryna.page",
+  "section": "page",
+  "tag": "button",
+  "what": "Підпис для читача екрана",
+  "label": "Підпис для читача екрана: Закрити",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "kedryna.meta.title_1",
+  "pages": [
+   "kedryna.html"
+  ],
+  "area": "kedryna.meta",
+  "section": "meta",
+  "tag": "title",
+  "what": "Заголовок",
+  "label": "Заголовок: Хатинка Кедрина – до шести | Плай і Пара",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "kedryna.page.p_1",
+  "pages": [
+   "kedryna.html"
+  ],
+  "area": "kedryna.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Плай і Пара / Хатинки / Кедрина",
+  "max_len": 70,
+  "tokens": [
+   {
+    "n": 1,
+    "open": "<a href=\"index.html\">",
+    "close": "</a>",
+    "name": "Посилання"
+   },
+   {
+    "n": 2,
+    "open": "<a href=\"index.html#cabins\">",
+    "close": "</a>",
+    "name": "Посилання"
+   }
+  ]
+ },
+ {
+  "key": "kedryna.page.h1_1",
+  "pages": [
+   "kedryna.html"
+  ],
+  "area": "kedryna.page",
+  "section": "page",
+  "tag": "h1",
+  "what": "Заголовок",
+  "label": "Заголовок: Хатинка Кедрина",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "kedryna.page.p_2",
+  "pages": [
+   "kedryna.html"
+  ],
+  "area": "kedryna.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: до шести",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "kedryna.page.p_3",
+  "pages": [
+   "kedryna.html"
+  ],
+  "area": "kedryna.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Найбільша хатинка з трьох – для великої компанії чи двох родин разом.",
+  "max_len": 110,
+  "tokens": []
+ },
+ {
+  "key": "kedryna.page.b_1",
+  "pages": [
+   "kedryna.html"
+  ],
+  "area": "kedryna.page",
+  "section": "page",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: 6-8",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "kedryna.page.b_2",
+  "pages": [
+   "kedryna.html"
+  ],
+  "area": "kedryna.page",
+  "section": "page",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: 5 800 грн",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "kedryna.page.b_3",
+  "pages": [
+   "kedryna.html"
+  ],
+  "area": "kedryna.page",
+  "section": "page",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: 4.9",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "kedryna.page.h2_1",
+  "pages": [
+   "kedryna.html"
+  ],
+  "area": "kedryna.page",
+  "section": "page",
+  "tag": "h2",
+  "what": "Заголовок",
+  "label": "Заголовок: Фото хатинки Кедрина",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "kedryna.page.p_4",
+  "pages": [
+   "kedryna.html"
+  ],
+  "area": "kedryna.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Найбільша хатинка – для великої компанії чи двох родин разом. Три спальн…",
+  "max_len": 270,
+  "tokens": []
+ },
+ {
+  "key": "kedryna.page.p_5",
+  "pages": [
+   "kedryna.html"
+  ],
+  "area": "kedryna.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Три спальні, до 8 людей з розкладними",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "kedryna.page.p_6",
+  "pages": [
+   "kedryna.html"
+  ],
+  "area": "kedryna.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Дров'яний, найбільший з трьох, до 8 людей",
+  "max_len": 70,
+  "tokens": []
+ },
+ {
+  "key": "kedryna.page.p_7",
+  "pages": [
+   "kedryna.html"
+  ],
+  "area": "kedryna.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: На 6 людей, з окремим душем",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "kedryna.page.p_8",
+  "pages": [
+   "kedryna.html"
+  ],
+  "area": "kedryna.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Найбільша, з мангальною зоною",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "kedryna.page.p_9",
+  "pages": [
+   "kedryna.html"
+  ],
+  "area": "kedryna.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Великі компанії друзів або дві родини, яким потрібно багато місця без ті…",
+  "max_len": 120,
+  "tokens": []
+ },
+ {
+  "key": "kedryna.page.a_1",
+  "pages": [
+   "kedryna.html"
+  ],
+  "area": "kedryna.page",
+  "section": "page",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: ← Хатинка Ялівець",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "kedryna.page.a_2",
+  "pages": [
+   "kedryna.html"
+  ],
+  "area": "kedryna.page",
+  "section": "page",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: Хатинка  →",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "kedryna.page.div_1",
+  "pages": [
+   "kedryna.html"
+  ],
+  "area": "kedryna.page",
+  "section": "page",
+  "tag": "div",
+  "what": "Напис",
+  "label": "Напис: від 5 800 грнза ніч, усе включено",
+  "max_len": 60,
+  "tokens": [
+   {
+    "n": 1,
+    "open": "<small>",
+    "close": "</small>",
+    "name": "Оформлення"
+   }
+  ]
+ },
+ {
+  "key": "contacts.meta.meta_1",
+  "pages": [
+   "contacts.html"
+  ],
+  "area": "contacts.meta",
+  "section": "meta",
+  "tag": "meta",
+  "what": "Для пошуковиків",
+  "label": "Для пошуковиків: Контакти хатинок «Плай і Пара»: телефон, Telegram, Instagram,…",
+  "max_len": 130,
+  "tokens": []
+ },
+ {
+  "key": "contacts.page.attr_1",
+  "pages": [
+   "contacts.html"
+  ],
+  "area": "contacts.page",
+  "section": "page",
+  "tag": "iframe",
+  "what": "Службовий напис",
+  "label": "Службовий напис: Карта розташування Плай і Пара",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "contacts.meta.title_1",
+  "pages": [
+   "contacts.html"
+  ],
+  "area": "contacts.meta",
+  "section": "meta",
+  "tag": "title",
+  "what": "Заголовок",
+  "label": "Заголовок: Контакти – Плай і Пара",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "contacts.page.h1_1",
+  "pages": [
+   "contacts.html"
+  ],
+  "area": "contacts.page",
+  "section": "page",
+  "tag": "h1",
+  "what": "Заголовок",
+  "label": "Заголовок: Контакти",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "contacts.page.p_1",
+  "pages": [
+   "contacts.html"
+  ],
+  "area": "contacts.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Пишіть у Telegram – відповідаємо швидше за все, зазвичай за 10-15 хвилин…",
+  "max_len": 140,
+  "tokens": []
+ },
+ {
+  "key": "contacts.page.b_1",
+  "pages": [
+   "contacts.html"
+  ],
+  "area": "contacts.page",
+  "section": "page",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Телефон",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "contacts.page.b_2",
+  "pages": [
+   "contacts.html"
+  ],
+  "area": "contacts.page",
+  "section": "page",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Telegram",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "contacts.page.a_1",
+  "pages": [
+   "contacts.html"
+  ],
+  "area": "contacts.page",
+  "section": "page",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: @example_pilot",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "contacts.page.b_3",
+  "pages": [
+   "contacts.html"
+  ],
+  "area": "contacts.page",
+  "section": "page",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Instagram",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "contacts.page.a_2",
+  "pages": [
+   "contacts.html"
+  ],
+  "area": "contacts.page",
+  "section": "page",
+  "tag": "a",
+  "what": "Кнопка чи посилання",
+  "label": "Кнопка чи посилання: @example_pilot",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "contacts.page.b_4",
+  "pages": [
+   "contacts.html"
+  ],
+  "area": "contacts.page",
+  "section": "page",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Адреса",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "contacts.page.span_1",
+  "pages": [
+   "contacts.html"
+  ],
+  "area": "contacts.page",
+  "section": "page",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Урочище Плай-Смерічка, Верховинський район, Івано-Франківська область",
+  "max_len": 110,
+  "tokens": []
+ },
+ {
+  "key": "contacts.page.b_5",
+  "pages": [
+   "contacts.html"
+  ],
+  "area": "contacts.page",
+  "section": "page",
+  "tag": "b",
+  "what": "Напис",
+  "label": "Напис: Заїзд / виїзд",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "contacts.page.span_2",
+  "pages": [
+   "contacts.html"
+  ],
+  "area": "contacts.page",
+  "section": "page",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: з 14:00 · до 12:00",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "contacts.page.p_2",
+  "pages": [
+   "contacts.html"
+  ],
+  "area": "contacts.page",
+  "section": "page",
+  "tag": "p",
+  "what": "Текст",
+  "label": "Текст: Точну точку й останні 300 м ґрунтовки надсилаємо в Telegram після підтве…",
+  "max_len": 130,
+  "tokens": []
+ }
+]

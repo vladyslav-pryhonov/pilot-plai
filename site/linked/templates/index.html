@@ -1,0 +1,1351 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>{{t:home.meta.title_1}}</title>
+<meta name="description" content="{{a:home.meta.meta_1}}">
+<meta property="og:title" content="{{a:home.meta.meta_2}}">
+<meta property="og:description" content="{{a:home.meta.meta_3}}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="uk_UA">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Cpath d='M8 0H44V36L36 44H0V8Z' fill='%23141B13'/%3E%3Crect x='8' y='8' width='28' height='7' fill='%23DDA23F'/%3E%3Crect x='8' y='15' width='7' height='19' fill='%23EDE6D6'/%3E%3Crect x='29' y='15' width='7' height='19' fill='%23EDE6D6'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LodgingBusiness","name":{{j:shared.header.strong_1}},"description":{{j:home.meta.ld_1}},"priceRange":"{{n:price.smereka}}-{{n:price.kedryna}} UAH","address":{"@type":"PostalAddress","addressLocality":{{j:home.meta.ld_2}},"addressRegion":{{j:home.meta.ld_3}},"addressCountry":"UA"}}
+</script>
+<link rel="preload" href="fonts/spectral-normal-600-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<style>
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{animation-duration:.001ms !important;transition-duration:.001ms !important}}
+::-webkit-scrollbar{width:12px}
+::-webkit-scrollbar-track{background:var(--dusk-deep)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--amber),var(--clay));border-radius:8px;border:2.5px solid var(--dusk-deep);box-shadow:inset 0 0 0 1px rgba(237,230,214,.15)}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,#EEC486,var(--amber))}
+body{font-family:'Onest',system-ui,sans-serif;background:var(--dusk-deep);color:var(--ink);line-height:1.6;font-size:1.05rem;-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+h1,h2,h3,h4{font-family:'Spectral',serif;font-weight:600;color:var(--dusk);line-height:1.14;letter-spacing:-.005em}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.cut{clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut))}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:2.5px solid var(--focus);outline-offset:3px}
+h1{font-size:clamp(2rem,4.2vw,3.1rem)}
+h2{font-size:clamp(1.6rem,3vw,2.3rem)}
+h3{font-size:1.3rem}
+.section-head{max-width:620px;margin-bottom:32px}
+.section-head p{color:var(--ink-soft);font-size:1.05rem;margin-top:10px;max-width:56ch}
+.lede{font-size:1.08rem;color:var(--ink-soft);max-width:52ch}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 28px;font-weight:700;font-size:.98rem;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut));transition:transform .18s ease,background .18s ease,border-color .18s ease;white-space:nowrap}
+.btn-primary{background:var(--amber);color:var(--dusk-deep)}
+.btn-primary:hover{background:var(--amber-deep);transform:translateY(-2px)}
+.btn-secondary{background:transparent;color:var(--dusk);border:1.5px solid var(--dusk)}
+.btn-secondary:hover{background:var(--dusk);color:var(--paper);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--paper);border:1.5px solid rgba(237,230,214,.5)}
+.btn-ghost:hover{background:rgba(237,230,214,.12);border-color:var(--paper)}
+.btn-sm{padding:11px 20px;font-size:.9rem}
+@media(hover:none){.btn:hover{transform:none}}
+/* Onest трохи ширший за системний sans: на найвужчих екранах (≤360px) кнопки з довгим підписом не вилазять за картку */
+@media(max-width:360px){.btn{padding-inline:20px}.btn-sm{padding-inline:14px}}
+
+/* ===== ШАПКА ===== */
+header.site{position:sticky;top:0;z-index:100;background:rgba(237,230,214,.85);backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid rgba(213,198,168,.4);transition:box-shadow .25s ease,background .25s ease}
+header.site.scrolled{background:rgba(237,230,214,.94)}
+header.site.scrolled{box-shadow:0 10px 26px -20px rgba(20,27,19,.6)}
+.nav-row{display:flex;align-items:center;justify-content:space-between;height:var(--header-h);gap:20px}
+.logo{display:flex;align-items:center;gap:11px}
+.logo-text{display:flex;flex-direction:column;line-height:1}
+.logo-text strong{font-family:'Spectral',serif;font-size:1.25rem;color:var(--dusk);font-weight:600}
+.logo-text span{font-size:.75rem;color:var(--dusk)}
+nav.primary{display:flex;gap:26px}
+nav.primary a{font-size:.92rem;font-weight:600;color:var(--ink-soft);padding:6px 0;border-bottom:2px solid transparent}
+nav.primary a:hover{color:var(--dusk);border-color:var(--amber)}
+.head-actions{display:flex;align-items:center;gap:12px}
+.tel-link{display:flex;align-items:center;gap:8px;font-weight:700;font-size:.92rem;color:var(--dusk)}
+.icon-btn{width:38px;height:38px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--paper-deep);transition:background .2s}
+.icon-btn:hover{background:var(--clay-light);color:var(--dusk-deep)}
+.burger{display:none;width:44px;height:44px;align-items:center;justify-content:center;border-radius:50%}
+.burger:hover{background:var(--paper-deep)}
+@media(max-width:960px){nav.primary{display:none}.tel-link span{display:none}.burger{display:flex}.head-actions .icon-btn{display:none}.head-actions .btn-primary{display:none}}
+#mobileNav{display:none;flex-direction:column;background:var(--paper);border-bottom:1px solid var(--paper-line);padding:8px 24px 20px}
+#mobileNav.open{display:flex}
+#mobileNav a{padding:12px 0;font-weight:700;border-bottom:1px solid var(--paper-line)}
+
+/* ===== СПІЛЬНИЙ ФІКСОВАНИЙ ФОН ===== */
+#bgFixed{position:fixed;inset:0;z-index:0;overflow:hidden;background:var(--dusk-deep)}
+.bg-layer{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .3s ease;transform:scale(1.02)}
+.bg-layer.active{opacity:1;animation:bgdrift 50s ease-in-out infinite alternate}
+#bgFixed::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(20,27,19,0) 40%,rgba(20,27,19,.38) 100%),linear-gradient(180deg,rgba(20,27,19,.12),rgba(20,27,19,.32));z-index:1}
+@keyframes bgdrift{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.08) translate(-1%,-1%)}}
+
+/* ===== "ПЛАВАЮЧА" СЕКЦІЯ + КОНТЕНТ-КАРТКА ===== */
+.float-section{position:relative;z-index:2;min-height:150vh}
+.float-section.short{min-height:130vh}
+.float-wrap{position:relative;z-index:2}
+@media(min-width:761px){
+  .float-wrap{position:sticky;top:var(--header-h);height:calc(100vh - var(--header-h));height:calc(100svh - var(--header-h));display:block;pointer-events:none;padding:40px 0}
+  .float-wrap .wrap{min-height:100%;display:flex;align-items:center}
+  .float-wrap .content-card{max-height:none}
+  #secFinal .float-wrap{position:static;height:auto;padding:110px 0}
+  #secFinal{min-height:auto}
+}
+.content-card{
+  pointer-events:auto;position:relative;background:rgba(20,27,19,.84);color:var(--paper);
+  width:100%;padding:clamp(28px,4vw,48px);
+  clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut));
+  will-change:transform,opacity;transform-origin:left center;
+}
+.content-card.compact{max-width:640px}
+.hero-wrap{padding-top:110px !important;padding-bottom:56px !important}
+.hero-wrap .wrap{align-items:flex-start !important}
+@media(max-width:760px){.hero-wrap{padding-top:60px !important}}
+#secHero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,27,19,.78) 0%,rgba(20,27,19,.15) 50%,transparent 65%);z-index:1;pointer-events:none}
+.hero-content{background:none !important;padding:0 !important;margin:0 !important;max-width:680px;position:relative;z-index:2;clip-path:none !important}
+.hero-content h1{text-shadow:0 3px 18px rgba(20,27,19,.5)}
+.hero-content .lede{text-shadow:0 2px 10px rgba(20,27,19,.6)}
+.content-card h1,.content-card h2,.content-card h3,.content-card h4{color:var(--paper)}
+.content-card .section-head p{color:#D6CDBB}
+@media(max-width:760px){
+  .float-section,.float-section.short{min-height:auto;padding:64px 0}
+  .content-card{max-width:94%;margin:0 auto}
+}
+
+.float-section.no-photo .content-card{background:var(--paper-deep);color:var(--ink)}
+.float-section.no-photo .content-card h1,.float-section.no-photo .content-card h2,.float-section.no-photo .content-card h3,.float-section.no-photo .content-card h4{color:var(--dusk)}
+.float-section.no-photo .content-card .section-head p{color:var(--ink-soft)}
+
+/* ===== СУЦІЛЬНІ (не плаваючі) СЕКЦІЇ ===== */
+.solid-card{position:relative;z-index:3;background:var(--paper)}
+.solid-block{padding:86px 0}
+@media(max-width:720px){.solid-block{padding:56px 0}}
+.solid-block.bg-paper-deep{background:var(--paper-deep)}
+.fade-in{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.fade-in.in-view{opacity:1;transform:translateY(0)}
+section[id]{scroll-margin-top:88px}
+#why,#checkin,#gallery,#reviews{scroll-margin-top:88px}
+
+/* ===== БРОНЮВАННЯ v3 ===== */
+.cabin-pills{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.cabin-pill{padding:12px 20px;border:1.5px solid var(--paper-line);background:var(--card);text-align:left;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+.cabin-pill b{display:block;font-size:.92rem;font-weight:700}
+.cabin-pill span{display:block;font-size:.78rem;color:var(--ink-faint);margin-top:1px}
+.cabin-pill.active{background:var(--dusk-deep);border-color:var(--dusk-deep)}
+.cabin-pill.active b{color:var(--paper)}
+.cabin-pill.active span{color:#C7BBA4}
+.cabin-pill:hover:not(.active){border-color:var(--clay-light)}
+
+.booking-grid-v3{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch}
+@media(max-width:860px){.booking-grid-v3{grid-template-columns:1fr}}
+
+.cal-widget{background:var(--card);border:1px solid var(--paper-line);padding:24px 26px;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut));display:flex;flex-direction:column}
+@media(max-width:480px){.cal-widget{padding:18px 14px}.cal-day{font-size:.8rem}}
+.quick-picks{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.quick-pick{padding:8px 14px;font-size:.78rem;font-weight:700;background:var(--stone-tint);border:1px solid var(--paper-line);clip-path:polygon(6px 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%,0 6px)}
+.quick-pick:hover{background:var(--amber);color:var(--dusk-deep);border-color:var(--amber)}
+.cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.cal-nav-btn{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--paper-deep)}
+.cal-nav-btn:hover{background:var(--clay-light);color:var(--dusk-deep)}
+.cal-month-label{font-family:'Spectral',serif;font-weight:600;font-size:1.02rem;color:var(--dusk)}
+.cal-dow{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;margin-bottom:4px}
+.cal-dow span{text-align:center;font-size:.75rem;font-weight:700;color:var(--ink-faint)}
+.cal-dow span.weekend{color:#8A5E10}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
+.cal-day{aspect-ratio:1/1;border:1.5px solid transparent;background:var(--paper-deep);font-size:.84rem;font-weight:700;color:var(--ink);display:flex;align-items:center;justify-content:center;border-radius:50%;cursor:pointer;position:relative}
+.cal-day.weekend{border-color:rgba(221,162,63,.4)}
+.cal-day.free:hover{background:var(--amber);color:var(--dusk-deep)}
+.cal-day.past{color:var(--paper-line);cursor:default;pointer-events:none;background:transparent;font-weight:600;font-size:.76rem}
+.cal-day.busy{color:#93412A;text-decoration:line-through;cursor:default;pointer-events:none;background:rgba(147,65,42,.14);font-weight:600}
+.cal-day.sel-start,.cal-day.sel-end{background:var(--amber);color:var(--dusk-deep);border-color:var(--amber)}
+.cal-day.sel-range{background:rgba(221,162,63,.24);border-radius:0;border-color:transparent}
+.cal-day.sel-start{border-radius:50% 0 0 50%}
+.cal-day.sel-end{border-radius:0 50% 50% 0}
+.cal-legend{display:flex;gap:16px;margin-top:14px;flex-wrap:wrap;font-size:.78rem;color:var(--ink-faint)}
+.cal-legend span{display:flex;align-items:center;gap:7px}
+.cal-legend i.swatch{width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:.75rem;font-weight:700;color:var(--ink)}
+.cal-legend i.free{background:var(--paper-deep)}
+.cal-legend i.busy{color:#93412A;text-decoration:line-through;background:rgba(147,65,42,.14);font-weight:600}
+.cal-legend i.past{color:var(--paper-line);font-size:.75rem}
+.cal-legend i.sel{background:var(--amber);color:var(--dusk-deep)}
+.cal-range-text{margin-top:auto;padding-top:14px;font-size:.88rem;font-weight:700;color:var(--dusk);border-top:1px dashed var(--paper-line)}
+
+.booking-summary{background:var(--dusk-deep);color:var(--paper);padding:24px 26px;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut));display:flex;flex-direction:column}
+.guest-field{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px;padding-bottom:16px;border-bottom:1px solid rgba(237,230,214,.18)}
+.guest-field label{font-weight:700;font-size:.92rem;color:#D6CDBB}
+.arrival-link{font-family:'Onest',system-ui,sans-serif;font-weight:700;font-size:1.05rem;color:var(--amber);display:flex;align-items:center;gap:8px}
+.arrival-link span{font-family:'Onest',system-ui,sans-serif;font-weight:600;font-size:.75rem;color:#C7BBA4}
+.arrival-link:hover span{color:var(--amber)}
+.stepper{display:flex;align-items:center;gap:14px}
+.stepper button{width:32px;height:32px;border-radius:50%;background:rgba(237,230,214,.12);font-size:1.15rem;font-weight:700;color:var(--paper)}
+.stepper button:hover{background:var(--amber);color:var(--dusk-deep)}
+.stepper span{font-weight:700;font-size:1.05rem;min-width:18px;text-align:center}
+.addons{display:flex;flex-direction:column;gap:9px;margin-bottom:18px}
+.addon{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;border:1.5px solid rgba(237,230,214,.18);cursor:pointer;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+.addon:hover{border-color:var(--amber)}
+.addon-left{display:flex;align-items:center;gap:10px}
+.addon input{width:18px;height:18px;accent-color:var(--amber)}
+.addon-name{font-weight:700;font-size:.88rem}
+.addon-price{font-size:.8rem;color:#C7BBA4}
+.total-box{border-top:2px dashed rgba(237,230,214,.22);padding-top:16px;margin-top:auto}
+.total-row{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:7px;font-size:.9rem;color:#D6CDBB}
+.total-row.final{font-size:1.05rem;font-weight:800;color:var(--paper)}
+.total-row span:last-child{font-family:'Onest',system-ui,sans-serif;font-weight:600}
+.deposit-note{font-size:.8rem;color:#C7BBA4;margin-top:8px;margin-bottom:18px}
+.booking-summary .btn{width:100%}
+.form-msg{margin-top:12px;font-size:.86rem;padding:11px 13px;display:none;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+.form-msg.show{display:block}
+.form-msg.ok{background:rgba(220,227,208,.9);color:#39471F}
+.lead-magnet-mini{margin-top:16px;padding-top:16px;border-top:1px solid rgba(237,230,214,.18);font-size:.82rem;color:#C7BBA4}
+.lead-magnet-mini a{color:var(--amber);font-weight:700;border-bottom:1px solid rgba(221,162,63,.5)}
+
+/* ===== ХАТИНКИ ===== */
+.cabins-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+@media(max-width:960px){.cabins-grid{grid-template-columns:1fr;max-width:460px;margin:0 auto}}
+.cabin-card{background:var(--card);border:1px solid var(--paper-line);overflow:hidden;display:flex;flex-direction:column;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut))}
+.cabin-photo{position:relative;aspect-ratio:4/3;overflow:hidden;cursor:pointer;display:block}
+.cabin-photo img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.cabin-card:hover .cabin-photo img{transform:scale(1.06)}
+.cabin-photo .view-tag{position:absolute;bottom:12px;left:12px;background:rgba(20,27,19,.76);color:var(--paper);padding:7px 13px;font-size:.8rem;font-weight:700;display:flex;align-items:center;gap:6px;clip-path:polygon(6px 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%,0 6px)}
+.cabin-body{padding:22px 20px 24px;display:flex;flex-direction:column;gap:9px;flex:1}
+.cabin-meta{font-size:.88rem;color:var(--ink-faint)}
+.cabin-price{font-family:'Onest',system-ui,sans-serif;font-size:1.4rem;font-weight:600;color:var(--dusk);margin-top:4px}
+.cabin-price small{font-family:'Onest',system-ui,sans-serif;font-size:.75rem;font-weight:700;color:var(--ink-faint);display:block}
+.cabin-extra{font-size:.84rem;color:var(--ink-faint)}
+.cabin-body .btn{margin-top:auto}
+
+/* ===== ЩО ВХОДИТЬ v4 – зрозуміла двоколонка ===== */
+.incl-wrap{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:640px){.incl-wrap{grid-template-columns:1fr}}
+.incl-col{background:rgba(237,230,214,.08);border:1px solid rgba(237,230,214,.2);padding:28px 26px;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut))}
+.incl-col h3{font-family:'Spectral',serif;font-size:1.35rem;font-weight:600;color:var(--paper);margin-bottom:20px}
+.incl-col ul{list-style:none;display:flex;flex-direction:column;gap:14px}
+.incl-yes li{display:flex;align-items:center;gap:11px;font-size:1.02rem;color:#D6CDBB}
+.incl-no li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:1rem;color:#D6CDBB;padding-bottom:12px;border-bottom:1px dashed rgba(237,230,214,.2)}
+.incl-no li:last-child{border-bottom:none;padding-bottom:0}
+.incl-no li b{font-family:'Onest',system-ui,sans-serif;color:var(--amber);font-weight:700;white-space:nowrap}
+
+/* ===== ЧОМУ МИ (картки) ===== */
+.why-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:start}
+@media(max-width:760px){.why-layout{grid-template-columns:1fr;gap:30px}}
+.why-layout .ic{width:44px;height:44px;border-radius:50%;background:rgba(237,230,214,.12);display:flex;align-items:center;justify-content:center;color:var(--amber);flex-shrink:0}
+.why-layout .ic-lg{width:56px;height:56px}
+.why-lead h3{font-size:clamp(1.5rem,2.6vw,2rem);margin:18px 0 10px}
+.why-lead p{color:#D6CDBB;max-width:38ch}
+.why-link{display:inline-block;margin-top:18px;font-weight:700;color:var(--amber);border-bottom:1.5px solid rgba(221,162,63,.5);padding-bottom:2px}
+.why-link:hover{border-color:var(--amber)}
+.why-list{list-style:none;display:grid}
+.why-list li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;align-items:start;padding:18px 0;border-top:1px solid rgba(237,230,214,.18)}
+.why-list li:first-child{border-top:0;padding-top:0}
+.why-list b{display:block;font-size:1.05rem;color:var(--paper);line-height:1.3}
+.why-list span:not(.ic){display:block;font-size:.92rem;color:#D6CDBB;margin-top:3px}
+
+/* ===== ЗАЇЗД: КРОКИ + heat-demo ===== */
+.checkin-grid{display:flex;gap:44px;align-items:stretch}
+@media(max-width:760px){.checkin-grid{flex-direction:column;gap:24px}}
+/* minmax(0,1fr): колонки завжди рівні. З «1fr 1fr» (= minmax(auto,1fr)) довге слово («Підтвердження») розтягувало ліву колонку й виштовхувало праву за межі картки */
+.steps-v2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:18px;flex:1}
+.step-v2{min-width:0;background:rgba(237,230,214,.07);border:1px solid rgba(237,230,214,.18);padding:22px 20px;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut))}
+.step-v2 .num{font-family:'Onest',system-ui,sans-serif;font-size:2.1rem;font-weight:700;color:var(--amber);line-height:1;margin-bottom:8px}
+.step-v2 b{display:block;font-size:1.1rem;margin-bottom:5px;overflow-wrap:anywhere;hyphens:auto}
+.step-v2 p{font-size:.88rem;color:#D6CDBB;line-height:1.3;overflow-wrap:anywhere}
+@media(max-width:760px){
+  .steps-v2{gap:12px}
+  .step-v2{padding:16px 14px}
+  .step-v2 .num{font-size:1.7rem;margin-bottom:6px}
+  .step-v2 b{font-size:.95rem}
+  .step-v2 p{font-size:.82rem}
+  #cardCheckin{padding:24px 18px}
+}
+@media(max-width:400px){
+  .step-v2{padding:14px 12px}
+  .step-v2 b{font-size:.88rem}
+}
+
+.heat-demo{background:rgba(237,230,214,.06);border:1px solid rgba(237,230,214,.2);padding:22px 22px 20px;text-align:center;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut));display:flex;flex-direction:column;justify-content:center;flex:1}
+.heat-demo h3{font-family:'Spectral',serif;font-weight:600;margin-bottom:3px;font-size:1.1rem}
+.heat-demo>p{font-size:.82rem;color:#D6CDBB;margin-bottom:28px}
+.warm-timeline{margin-bottom:16px}
+.wt-track{position:relative;height:5px;background:rgba(237,230,214,.16);border-radius:4px;margin:46px 26px 0;cursor:pointer}
+.wt-input{position:absolute;left:27.27%;width:72.73%;top:50%;transform:translateY(-50%);height:34px;margin:0;padding:0;-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer;opacity:0;z-index:5}
+.wt-input::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px}
+.wt-input::-moz-range-thumb{width:34px;height:34px;border:none;background:transparent}
+.wt-arrival{cursor:pointer}
+.wt-arrival:hover .ic,.wt-arrival:hover{filter:brightness(1.1)}
+.wt-label{position:absolute;bottom:150%;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:1px;white-space:nowrap}
+.wt-label b{font-family:'Onest',system-ui,sans-serif;font-size:.75rem;font-weight:700;color:#D6CDBB;text-transform:uppercase;letter-spacing:.02em}
+.wt-label span{font-family:'Onest',system-ui,sans-serif;font-size:.82rem;font-weight:700;color:var(--paper)}
+.wt-window{position:absolute;top:0;height:100%;background:linear-gradient(90deg,var(--clay),var(--amber));border-radius:4px;transition:left .3s ease,width .3s ease;pointer-events:none}
+.wt-marker{position:absolute;top:50%;left:0;transform:translate(-50%,-50%);width:25px;height:25px;border-radius:50%;background:var(--dusk-deep);border:2.5px solid var(--amber);display:flex;align-items:center;justify-content:center;color:var(--amber);transition:left .3s ease;pointer-events:none}
+.wt-arrival{background:var(--amber);border-color:var(--paper);color:var(--dusk-deep)}
+.wt-scale{display:flex;justify-content:space-between;font-size:.75rem;color:#D6CDBB;margin-top:20px;padding:0 4px}
+.dial-explain{font-size:.83rem;color:#D6CDBB;margin-bottom:14px;line-height:1.5}
+input[type=range]{-webkit-appearance:none;width:100%;height:6px;background:rgba(237,230,214,.2);outline:none}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--amber);border:4px solid var(--dusk-deep);cursor:pointer}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--amber);border:4px solid var(--dusk-deep);cursor:pointer}
+.heat-cta{width:100%}
+/* Підписи «розпалюємо» і «заїзд – тягніть» стоять на відстані 3 год, але вміщаються лише 60–70 px: накладались. Підпис заїзду переносимо під маркер */
+.wt-arrival .wt-label{bottom:auto;top:calc(100% + 8px)}
+.wt-scale{margin-top:64px}
+
+/* ===== ЦІЛІ ДОТИКУ (≥44 px; вигляд не змінюється) ===== */
+.wt-input[type=range]{height:44px}
+.cal-nav-btn,.stepper button,.arrival-link{position:relative}
+.cal-nav-btn::after,.stepper button::after{content:"";position:absolute;inset:-7px}
+.stepper button::after{inset:-6px}
+.arrival-link::after{content:"";position:absolute;inset:-9px -4px}
+@media(max-width:760px),(pointer:coarse){
+  .quick-pick{display:inline-flex;align-items:center;min-height:44px;padding-block:0}
+  .addon{min-height:44px}
+  .cal-widget{padding-inline:12px}
+  .cal-grid{gap:1px}
+}
+
+/* ===== ПРИВАТНІСТЬ ===== */
+.privacy-wrap{display:grid;grid-template-columns:.85fr 1.15fr;grid-template-areas:"text map" "btn map";gap:26px;align-items:start}
+@media(max-width:760px){.privacy-wrap{grid-template-columns:1fr;grid-template-areas:"text" "map" "btn";gap:20px}}
+.map-card{background:var(--card);border:1px solid var(--paper-line);padding:18px;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut));position:relative}
+.map-svg{width:100%;height:auto;display:block}
+.map-caption{font-size:.8rem;color:var(--ink-faint);margin-top:8px;text-align:center}
+.ripple{transform-origin:center;animation:ripple 4.5s ease-out infinite}
+.ripple.r2{animation-delay:1.5s}
+.ripple.r3{animation-delay:3s}
+@keyframes ripple{0%{opacity:.55;transform:scale(.35)}70%{opacity:0}100%{opacity:0;transform:scale(1)}}
+.cabin-dot{cursor:pointer}
+.dist-label{font-size:13px;fill:var(--ink-soft);font-family:'Onest',system-ui,sans-serif;font-weight:700}
+.map-popup{position:absolute;display:none;background:var(--dusk-deep);color:var(--paper);padding:12px 16px;z-index:20;min-width:150px;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px);box-shadow:0 14px 30px -12px rgba(0,0,0,.5)}
+.map-popup.show{display:block}
+.map-popup b{display:block;font-family:'Spectral',serif;font-size:1rem;margin-bottom:2px}
+.map-popup span{font-size:.78rem;color:#C7BBA4;display:block;margin-bottom:8px}
+.road-block{margin-top:12px;padding:12px 14px;background:var(--card);border:1px solid var(--paper-line);display:flex;gap:12px;align-items:center;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut))}
+.road-block svg{flex-shrink:0}
+.road-block p{font-size:.88rem;color:var(--ink-soft)}
+
+/* ===== ГАЛЕРЕЯ (суцільна секція) ===== */
+.masonry{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,130px);gap:12px}
+.masonry img{width:100%;height:100%;object-fit:cover;cursor:pointer;transition:opacity .2s;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+.masonry img:hover{opacity:.88}
+.masonry img:nth-child(1){grid-column:1/3;grid-row:1/3}
+.masonry img:nth-child(2){grid-column:3/4;grid-row:1/2}
+.masonry img:nth-child(3){grid-column:4/5;grid-row:1/2}
+.masonry img:nth-child(4){grid-column:3/4;grid-row:2/4}
+.masonry img:nth-child(5){grid-column:4/5;grid-row:2/3}
+.masonry img:nth-child(6){grid-column:1/2;grid-row:3/4}
+.masonry img:nth-child(7){grid-column:2/3;grid-row:3/4}
+.masonry img:nth-child(8){grid-column:4/5;grid-row:3/4}
+@media(max-width:640px){
+  .masonry{grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(6,120px)}
+  .masonry img:nth-child(1){grid-column:1/3;grid-row:1/3}
+  .masonry img:nth-child(2){grid-column:1/2;grid-row:3/4}
+  .masonry img:nth-child(3){grid-column:2/3;grid-row:3/4}
+  .masonry img:nth-child(4){grid-column:1/2;grid-row:4/6}
+  .masonry img:nth-child(5){grid-column:2/3;grid-row:4/5}
+  .masonry img:nth-child(6){grid-column:2/3;grid-row:5/6}
+  .masonry img:nth-child(7){grid-column:1/2;grid-row:6/7}
+  .masonry img:nth-child(8){grid-column:2/3;grid-row:6/7}
+}
+.ig-block{margin-top:22px;padding:18px 22px;background:var(--dusk-deep);color:var(--paper);display:flex;align-items:center;gap:14px;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut))}
+.ig-block p{font-size:.85rem;color:#C7BBA4}
+.ig-block b{display:block;font-family:'Spectral',serif;font-weight:600;margin-bottom:2px}
+
+/* ===== ВІДГУКИ ===== */
+.hero-note{margin-top:26px;font-size:.9rem;letter-spacing:.01em;color:#E1D8C4;text-shadow:0 2px 10px rgba(20,27,19,.6)}
+.reviews-trust{display:flex;align-items:center;gap:8px;margin-bottom:26px;font-size:.94rem;color:#D6CDBB}
+.reviews-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:860px){.reviews-cards{grid-template-columns:1fr;max-width:460px;margin:0 auto}}
+.review-card{background:var(--card);border:1px solid var(--paper-line);padding:18px 20px;display:flex;flex-direction:column;gap:11px;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut))}
+.review-quote{font-size:.9rem;color:var(--ink-soft)}
+.review-who{display:flex;align-items:center;gap:10px;border-top:1px solid var(--paper-line);padding-top:11px}
+.review-who b{color:var(--ink)}
+.review-who span span{color:var(--ink-faint)}
+.review-who .avatar{width:34px;height:34px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;background:var(--dusk);color:var(--amber);font-weight:700;font-size:.85rem}
+.review-who b{font-size:.82rem;display:block}
+.review-who span{font-size:.75rem;color:#D6CDBB;display:block}
+
+/* ===== FAQ ===== */
+.faq-list{display:flex;flex-direction:column;gap:0;max-width:800px}
+.faq-item{border-bottom:1px solid var(--paper-line)}
+.faq-item summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 4px;cursor:pointer;font-weight:700;font-size:1.14rem;color:var(--dusk)}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-plus{width:26px;height:26px;flex-shrink:0;position:relative}
+.faq-plus::before,.faq-plus::after{content:"";position:absolute;background:var(--dusk)}
+.faq-plus::before{width:16px;height:2.5px;top:50%;left:50%;transform:translate(-50%,-50%)}
+.faq-plus::after{width:2.5px;height:16px;top:50%;left:50%;transform:translate(-50%,-50%);transition:transform .2s ease}
+.faq-item[open] .faq-plus::after{transform:translate(-50%,-50%) rotate(90deg)}
+.faq-item p{padding:0 4px 24px;color:var(--ink-soft);font-size:.98rem;max-width:64ch}
+
+/* ===== ФУТЕР ===== */
+footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;padding:56px 0 26px;border-top:1px solid rgba(237,230,214,.1)}
+.footer-logo{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:36px;padding-bottom:36px;border-bottom:1px solid rgba(237,230,214,.12)}
+@media(max-width:820px){.footer-grid{grid-template-columns:1fr 1fr;row-gap:30px}}
+@media(max-width:480px){.footer-grid{grid-template-columns:1fr}}
+.footer-grid p{font-size:.86rem;line-height:1.7}
+.footer-col h6{color:var(--paper);font-size:.84rem;font-weight:700;margin-bottom:12px}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:9px;font-size:.86rem}
+.footer-col a:hover{color:var(--paper)}
+.footer-social{display:flex;gap:10px;margin-top:14px}
+.footer-bottom{display:flex;justify-content:space-between;padding-top:20px;font-size:.78rem;flex-wrap:wrap;gap:10px}
+
+/* ===== МОДАЛКИ ===== */
+.modal-overlay{position:fixed;inset:0;background:rgba(19,15,10,.84);z-index:300;display:none;align-items:center;justify-content:center;padding:24px}
+.modal-overlay.open{display:flex}
+.modal-close{position:absolute;top:22px;right:26px;width:44px;height:44px;border-radius:50%;background:rgba(237,230,214,.12);color:var(--paper);display:flex;align-items:center;justify-content:center}
+.modal-close:hover{background:rgba(237,230,214,.24)}
+.lightbox-img{max-width:min(900px,90vw);max-height:80vh;object-fit:contain;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+.lightbox-nav{position:absolute;top:50%;transform:translateY(-50%);width:50px;height:50px;border-radius:50%;background:rgba(237,230,214,.12);color:var(--paper);display:flex;align-items:center;justify-content:center}
+.lightbox-nav:hover{background:rgba(237,230,214,.24)}
+.lightbox-nav.prev{left:16px}
+.lightbox-nav.next{right:16px}
+.lightbox-caption{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#D6CDBB;font-size:.86rem}
+.policy-modal{max-width:620px;max-height:80vh;overflow-y:auto;background:var(--paper);padding:36px clamp(22px,4vw,44px);position:relative;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut))}
+.policy-modal h4{font-size:1rem;margin:20px 0 8px;color:var(--dusk)}
+.policy-modal p{font-size:.9rem;color:var(--ink-soft);margin-bottom:9px}
+.policy-modal .modal-close{position:sticky;top:0;margin-left:auto;background:var(--paper-deep);color:var(--ink)}
+
+#cookieBanner{position:fixed;left:20px;right:20px;bottom:20px;max-width:540px;margin:0 auto;background:var(--dusk-deep);color:var(--paper);padding:20px 22px;z-index:250;box-shadow:0 20px 50px -18px rgba(0,0,0,.5);display:none;gap:14px;flex-direction:column;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut))}
+#cookieBanner.show{display:flex}
+#cookieBanner p{font-size:.86rem;color:#D6CDBB}
+.cookie-actions{display:flex;gap:12px;flex-wrap:wrap}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--amber);color:var(--dusk-deep);padding:12px 20px;z-index:400;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+.skip-link:focus{left:20px;top:20px}
+</style>
+<noscript><style>.fade-in{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+<a href="#hero" class="skip-link">{{t:home.page.a_1}}</a>
+
+<div id="bgFixed">
+  <img width="1900" height="1267" class="bg-layer active" data-bg="hero" src="img/1531057228999-1900.webp" alt="{{a:home.page.alt_1}}" fetchpriority="high">
+  <img width="1900" height="1267" class="bg-layer" data-bg="forest" src="img/1544039161-b0-1900.webp" alt="{{a:home.page.alt_2}}" fetchpriority="low" decoding="async">
+  <img width="1900" height="2845" class="bg-layer" data-bg="reviews" src="img/1601919297600-1900.webp" alt="{{a:home.page.alt_3}}" fetchpriority="low" decoding="async">
+  <img width="1900" height="1389" class="bg-layer" data-bg="final" src="img/1486707471592-1900.webp" alt="{{a:home.page.alt_4}}" fetchpriority="low" decoding="async">
+</div>
+
+<header class="site" id="siteHeader">
+  <div class="wrap nav-row">
+    <a href="#hero" class="logo" aria-label="{{a:shared.header.aria_1}}">
+      <svg width="34" height="34" viewBox="0 0 44 44" aria-hidden="true">
+        <defs><linearGradient id="lgH" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2E3E2C"/><stop offset="100%" stop-color="#141B13"/></linearGradient></defs>
+        <path d="M8 0H44V36L36 44H0V8Z" fill="url(#lgH)"/>
+        <rect x="8" y="8" width="28" height="7" fill="#DDA23F"/>
+        <rect x="8" y="15" width="7" height="19" fill="#EDE6D6"/>
+        <rect x="29" y="15" width="7" height="19" fill="#EDE6D6"/>
+      </svg>
+      <span class="logo-text"><strong>{{t:shared.header.strong_1}}</strong><span>{{t:shared.header.span_1}}</span></span>
+    </a>
+    <nav class="primary" aria-label="{{a:shared.header.aria_2}}">
+      <a href="#cabins">{{t:shared.header.a_1}}</a>
+      <a href="#gallery">{{t:shared.header.a_2}}</a>
+      <a href="#reviews">{{t:shared.header.a_3}}</a>
+      <a href="#faq">{{t:shared.header.a_4}}</a>
+      <a href="contacts.html">{{t:shared.header.a_5}}</a>
+    </nav>
+    <div class="head-actions">
+      <a href="tel:+380000000000" class="tel-link" aria-label="{{a:shared.header.aria_3}}">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span>+380 00 000 00 00</span>
+      </a>
+      <a href="https://t.me/example_pilot" class="icon-btn" aria-label="{{a:home.header.aria_1}}" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.94 4.6 18.6 20.3c-.25 1.1-.9 1.38-1.83.86l-5.06-3.73-2.44 2.35c-.27.27-.5.5-1.02.5l.37-5.18L18.3 6.4c.4-.36-.09-.56-.62-.2L6.9 13.1l-5.02-1.57c-1.1-.34-1.11-1.1.23-1.63L20.6 3.14c.9-.34 1.7.22 1.34 1.46z"/></svg>
+      </a>
+      <a href="#booking" class="btn btn-primary btn-sm">{{t:shared.header.a_6}}</a>
+      <button class="burger" id="burgerBtn" aria-label="{{a:shared.header.aria_4}}" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileNav">
+    <a href="#cabins">{{t:shared.header.a_1}}</a><a href="#gallery">{{t:shared.header.a_2}}</a><a href="#reviews">{{t:shared.header.a_3}}</a><a href="#faq">{{t:shared.header.a_4}}</a><a href="contacts.html">{{t:shared.header.a_5}}</a><a href="https://t.me/example_pilot" target="_blank" rel="noopener">{{t:shared.header.a_7}}</a>
+    <a href="#booking" class="btn btn-primary btn-sm" style="margin-top:12px;text-align:center">{{t:shared.header.a_6}}</a>
+  </div>
+</header>
+
+<main id="hero">
+
+<!-- 1 · ПЛАВАЮЧА · HERO -->
+<section class="float-section short" style="--z:1" id="secHero" data-bg-group="hero">
+  <div class="float-wrap hero-wrap">
+    <div class="wrap">
+      <div class="content-card hero-content">
+        <h1>{{t:home.sechero.h1_1}}</h1>
+        <p class="lede" style="color:#E7DFCB;margin-top:14px;max-width:46ch">{{t:home.sechero.p_1}}</p>
+        <div style="display:inline-flex;flex-direction:column;gap:2px;margin-top:22px;padding:13px 18px;background:rgba(20,27,19,.55);backdrop-filter:blur(2px);border:1px solid rgba(221,162,63,.55)" class="cut">
+          <b style="font-family:'Onest',system-ui,sans-serif;font-size:1.3rem;color:var(--amber);font-weight:600">{{t:home.sechero.b_1}}</b>
+          <small style="color:#E7DFCB;font-size:.78rem">{{t:home.sechero.small_1}}</small>
+        </div>
+        <div style="display:flex;align-items:center;gap:14px;margin-top:22px;flex-wrap:wrap">
+          <a href="#booking" class="btn btn-primary">{{t:home.sechero.a_1}}</a>
+          <a href="https://t.me/example_pilot" target="_blank" rel="noopener" class="btn btn-ghost">{{t:home.sechero.a_2}}</a>
+        </div>
+        <p class="hero-note">{{t:home.sechero.p_2}}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · СУЦІЛЬНА · ХАТИНКИ -->
+<div class="solid-card" style="--z:2">
+  <section class="solid-block bg-paper-deep" id="cabins">
+    <div class="wrap">
+      <div class="section-head fade-in"><h2>{{t:home.cabins.h2_1}}</h2><p>{{t:home.cabins.p_1}}</p></div>
+      <div class="cabins-grid fade-in">
+        <article class="cabin-card">
+          <a class="cabin-photo" href="smereka.html" aria-label="{{a:home.cabins.aria_1}}">
+            <img loading="lazy" decoding="async" width="900" height="675" src="img/1595521624992-900c.webp" alt="{{a:shared.repeat.alt_1}}">
+            <span class="view-tag"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#EDE6D6" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>{{t:home.cabins.span_1}}</span>
+          </a>
+          <div class="cabin-body">
+            <h3>{{t:home.cabins.h3_1}}</h3>
+            <p class="cabin-meta">{{t:home.cabins.p_2}}</p>
+            <p class="cabin-price">{{t:home.cabins.p_3}}</p>
+            <p class="cabin-extra">{{t:shared.repeat.p_1}}</p>
+            <button class="btn btn-secondary btn-sm book-cabin" data-cabin="smereka">{{t:home.cabins.button_1}}</button>
+          </div>
+        </article>
+        <article class="cabin-card">
+          <a class="cabin-photo" href="yalivets.html" aria-label="{{a:home.cabins.aria_2}}">
+            <img loading="lazy" decoding="async" width="900" height="675" src="img/1531057228999-900c.webp" alt="{{a:shared.repeat.alt_2}}">
+            <span class="view-tag"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#EDE6D6" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>{{t:home.cabins.span_2}}</span>
+          </a>
+          <div class="cabin-body">
+            <h3>{{t:home.cabins.h3_2}}</h3>
+            <p class="cabin-meta">{{t:home.cabins.p_4}}</p>
+            <p class="cabin-price">{{t:home.cabins.p_5}}</p>
+            <p class="cabin-extra">{{t:shared.repeat.p_2}}</p>
+            <button class="btn btn-secondary btn-sm book-cabin" data-cabin="yalivets">{{t:home.cabins.button_2}}</button>
+          </div>
+        </article>
+        <article class="cabin-card">
+          <a class="cabin-photo" href="kedryna.html" aria-label="{{a:home.cabins.aria_3}}">
+            <img loading="lazy" decoding="async" width="900" height="675" src="img/1449158743715-900c.webp" alt="{{a:shared.repeat.alt_3}}">
+            <span class="view-tag"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#EDE6D6" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>{{t:home.cabins.span_3}}</span>
+          </a>
+          <div class="cabin-body">
+            <h3>{{t:home.cabins.h3_3}}</h3>
+            <p class="cabin-meta">{{t:home.cabins.p_6}}</p>
+            <p class="cabin-price">{{t:home.cabins.p_7}}</p>
+            <p class="cabin-extra">{{t:shared.repeat.p_3}}</p>
+            <button class="btn btn-secondary btn-sm book-cabin" data-cabin="kedryna">{{t:home.cabins.button_3}}</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · СУЦІЛЬНА · БРОНЮВАННЯ -->
+  <section class="solid-block" id="booking">
+    <div class="wrap">
+      <div class="section-head fade-in">
+        <h2>{{t:home.contact.h2_1}}</h2>
+        <p>{{t:home.contact.p_1}}</p>
+      </div>
+
+      <div class="cabin-pills fade-in" id="cabinPills">
+        <button type="button" class="cabin-pill active" data-cabin="smereka"><b>{{t:home.contact.b_1}}</b><span>{{t:home.contact.span_1}}</span></button>
+        <button type="button" class="cabin-pill" data-cabin="yalivets"><b>{{t:home.contact.b_2}}</b><span>{{t:home.contact.span_2}}</span></button>
+        <button type="button" class="cabin-pill" data-cabin="kedryna"><b>{{t:home.contact.b_3}}</b><span>{{t:home.contact.span_3}}</span></button>
+      </div>
+
+      <div class="booking-grid-v3 fade-in">
+        <div class="cal-widget">
+          <div class="quick-picks">
+            <button type="button" class="quick-pick" id="pickWeekend">{{t:home.contact.button_1}}</button>
+            <button type="button" class="quick-pick" id="pickWeek">{{t:home.contact.button_2}}</button>
+          </div>
+          <div class="cal-head">
+            <button type="button" class="cal-nav-btn" id="calPrev" aria-label="{{a:home.contact.aria_1}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+            <div class="cal-month-label" id="calMonthLabel">–</div>
+            <button type="button" class="cal-nav-btn" id="calNext" aria-label="{{a:home.contact.aria_2}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+          </div>
+          <div class="cal-dow"><span>{{t:home.contact.span_4}}</span><span>{{t:home.contact.span_5}}</span><span>{{t:home.contact.span_6}}</span><span>{{t:home.contact.span_7}}</span><span class="weekend">{{t:home.contact.span_8}}</span><span class="weekend">{{t:home.contact.span_9}}</span><span>{{t:home.contact.span_10}}</span></div>
+          <div class="cal-grid" id="calGrid" role="group" aria-label="{{a:home.contact.aria_3}}"></div>
+          <div class="cal-legend">
+            <span>{{t:home.contact.span_11}}</span>
+            <span>{{t:home.contact.span_12}}</span>
+            <span>{{t:home.contact.span_13}}</span>
+            <span>{{t:home.contact.span_14}}</span>
+          </div>
+          <div class="cal-range-text" id="calRangeText" aria-live="polite">{{t:home.contact.div_1}}</div>
+        </div>
+
+        <div class="booking-summary">
+          <div class="guest-field">
+            <label>{{t:home.contact.label_1}}</label>
+            <a href="#checkin" class="arrival-link" id="arrivalTimeDisplay">{{t:home.contact.a_1}}</a>
+          </div>
+          <div class="guest-field">
+            <label>{{t:home.contact.label_2}}</label>
+            <div class="stepper">
+              <button type="button" id="guestMinus" aria-label="{{a:home.contact.aria_4}}">−</button>
+              <span id="guestVal">2</span>
+              <button type="button" id="guestPlus" aria-label="{{a:home.contact.aria_5}}">+</button>
+            </div>
+          </div>
+          <div class="addons">
+            <label class="addon"><span class="addon-left"><input type="checkbox" class="addon-check" data-price="{{n:price.transfer}}"><span class="addon-name">{{t:home.contact.span_15}}</span></span><span class="addon-price">{{t:home.contact.span_16}}</span></label>
+            <label class="addon"><span class="addon-left"><input type="checkbox" class="addon-check" data-price="{{n:price.breakfast}}"><span class="addon-name">{{t:home.contact.span_17}}</span></span><span class="addon-price">{{t:home.contact.span_18}}</span></label>
+            <label class="addon"><span class="addon-left"><input type="checkbox" class="addon-check" data-price="{{n:price.firewood}}"><span class="addon-name">{{t:home.contact.span_19}}</span></span><span class="addon-price">{{t:home.contact.span_20}}</span></label>
+            <label class="addon"><span class="addon-left"><input type="checkbox" class="addon-check" data-price="{{n:price.late_checkout}}"><span class="addon-name">{{t:home.contact.span_21}}</span></span><span class="addon-price">{{t:home.contact.span_22}}</span></label>
+          </div>
+          <div class="total-box">
+            <div class="total-row"><span>{{t:home.contact.span_23}}</span><span id="lineNights">–</span></div>
+            <div class="total-row"><span>{{t:home.contact.span_24}}</span><span id="lineGuests">{{t:home.contact.span_25}}</span></div>
+            <div class="total-row"><span>{{t:home.contact.span_26}}</span><span id="lineAddons">{{t:home.contact.span_27}}</span></div>
+            <div class="total-row final"><span>{{t:home.contact.span_28}}</span><span id="lineTotal">{{t:home.contact.span_29}}</span></div>
+            <p class="deposit-note">{{t:home.contact.p_2}}</p>
+            <button type="button" id="bookSubmit" class="btn btn-primary">{{t:home.contact.button_3}}</button>
+            <div class="form-msg" id="formMsg" role="status"></div>
+            <div class="lead-magnet-mini">
+              {{t:home.contact.div_2}}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- 4 · ПЛАВАЮЧА · ЩО ВХОДИТЬ -->
+<section class="float-section" style="--z:3" id="secIncluded" data-bg-group="forest">
+  <div class="float-wrap">
+    <div class="wrap">
+      <div class="content-card">
+        <div class="section-head"><h2>{{t:home.secincluded.h2_1}}</h2><p>{{t:home.secincluded.p_1}}</p></div>
+        <div class="incl-wrap">
+          <div class="incl-col incl-yes">
+            <h3>{{t:home.secincluded.h3_1}}</h3>
+            <ul>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#DDA23F" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg>{{t:home.secincluded.li_1}}</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#DDA23F" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg>{{t:home.secincluded.li_2}}</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#DDA23F" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg>{{t:home.secincluded.li_3}}</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#DDA23F" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg>{{t:home.secincluded.li_4}}</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#DDA23F" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg>{{t:home.secincluded.li_5}}</li>
+            </ul>
+          </div>
+          <div class="incl-col incl-no">
+            <h3>{{t:home.secincluded.h3_2}}</h3>
+            <ul>
+              <li><span>{{t:home.secincluded.span_1}}</span><b>{{t:home.secincluded.b_1}}</b></li>
+              <li><span>{{t:home.secincluded.span_2}}</span><b>{{t:home.secincluded.b_2}}</b></li>
+              <li><span>{{t:home.secincluded.span_3}}</span><b>{{t:home.secincluded.b_3}}</b></li>
+              <li><span>{{t:home.secincluded.span_4}}</span><b>{{t:home.secincluded.b_4}}</b></li>
+            </ul>
+          </div>
+        </div>
+        <a href="#booking" class="btn btn-primary" style="margin-top:20px">{{t:home.secincluded.a_1}}</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- 5 · ПЛАВАЮЧА · ЧОМУ МИ -->
+<section class="float-section" style="--z:4" id="secWhy" data-bg-group="forest">
+  <div class="float-wrap">
+    <div class="wrap">
+      <div class="content-card">
+        <div class="section-head"><h2 id="why">{{t:home.secwhy.h2_1}}</h2></div>
+        <div class="why-layout">
+          <div class="why-lead">
+            <span class="ic ic-lg"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg></span>
+            <h3>{{t:home.secwhy.h3_1}}</h3>
+            <p>{{t:home.secwhy.p_1}}</p>
+            <a class="why-link" href="#checkin">{{t:home.secwhy.a_1}}</a>
+          </div>
+          <ul class="why-list">
+            <li><span class="ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 8 9h3l-4 7h4l-1 6h4l-1-6h4l-4-7h3z"/></svg></span><div><b>{{t:home.secwhy.b_1}}</b><span>{{t:home.secwhy.span_1}}</span></div></li>
+            <li><span class="ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-6 9 6v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21V12h6v9"/></svg></span><div><b>{{t:home.secwhy.b_2}}</b><span>{{t:home.secwhy.span_2}}</span></div></li>
+            <li><span class="ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="4"/></svg></span><div><b>{{t:home.secwhy.b_3}}</b><span>{{t:home.secwhy.span_3}}</span></div></li>
+            <li><span class="ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8.5a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0M8.5 15.5a6 6 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/></svg></span><div><b>{{t:home.secwhy.b_4}}</b><span>{{t:home.secwhy.span_4}}</span></div></li>
+            <li><span class="ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><div><b>{{t:home.secwhy.b_5}}</b><span>{{t:home.secwhy.span_5}}</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · ПЛАВАЮЧА · ЗАЇЗД -->
+<section class="float-section" style="--z:5" id="secCheckin" data-bg-group="forest">
+  <div class="float-wrap">
+    <div class="wrap">
+      <div class="content-card" id="cardCheckin">
+        <div class="section-head"><h2 id="checkin">{{t:home.seccheckin.h2_1}}</h2></div>
+        <div class="checkin-grid">
+          <div class="steps-v2">
+            <div class="step-v2"><div class="num">{{t:home.seccheckin.div_1}}</div><b>{{t:home.seccheckin.b_1}}</b><p>{{t:home.seccheckin.p_1}}</p></div>
+            <div class="step-v2"><div class="num">{{t:home.seccheckin.div_2}}</div><b>{{t:home.seccheckin.b_2}}</b><p>{{t:home.seccheckin.p_2}}</p></div>
+            <div class="step-v2"><div class="num">{{t:home.seccheckin.div_3}}</div><b>{{t:home.seccheckin.b_3}}</b><p>{{t:home.seccheckin.p_3}}</p></div>
+            <div class="step-v2"><div class="num">{{t:home.seccheckin.div_4}}</div><b>{{t:home.seccheckin.b_4}}</b><p>{{t:home.seccheckin.p_4}}</p></div>
+          </div>
+          <div class="heat-demo">
+            <h3>{{t:home.seccheckin.h3_1}}</h3>
+            <p>{{t:home.seccheckin.p_5}}</p>
+            <div class="warm-timeline">
+              <div class="wt-track">
+                <div class="wt-window" id="wtWindow"></div>
+                <div class="wt-marker wt-fire" id="wtFireMarker">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+                  <span class="wt-label"><b>{{t:home.seccheckin.b_5}}</b><span id="wtFireLabel">{{t:home.seccheckin.span_1}}</span></span>
+                </div>
+                <div class="wt-marker wt-arrival" id="wtArrivalMarker">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 9l9-6 9 6v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21V12h6v9"/></svg>
+                  <span class="wt-label"><b>{{t:home.seccheckin.b_6}}</b><span id="wtArrivalLabel">{{t:home.seccheckin.span_2}}</span></span>
+                </div>
+                <input type="range" id="timeSlider" min="14" max="22" value="18" step="1" class="wt-input" aria-label="{{a:home.seccheckin.aria_1}}">
+              </div>
+              <div class="wt-scale"><span>{{t:home.seccheckin.span_3}}</span><span>{{t:home.seccheckin.span_4}}</span></div>
+            </div>
+            <p class="dial-explain">{{t:home.seccheckin.p_6}}</p>
+            <a href="#booking" class="btn btn-primary btn-sm heat-cta" id="heatCtaBtn">{{t:home.seccheckin.a_1}}</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · ПЛАВАЮЧА (без фото) · ПРИВАТНІСТЬ -->
+<section class="float-section" style="--z:6" id="privacy" data-bg-group="forest">
+  <div class="float-wrap">
+    <div class="wrap">
+      <div class="content-card">
+        <div class="privacy-wrap">
+          <div style="grid-area:text">
+            <div class="section-head" style="margin-bottom:16px">
+              <h2>{{t:home.privacy.h2_1}}</h2>
+              <p>{{t:home.privacy.p_1}}</p>
+            </div>
+            <div class="road-block">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6B4A32" stroke-width="1.8"><path d="M4 20 9 4h2l-2 16z"/><path d="M20 20 15 4h-2l2 16z"/></svg>
+              <p>{{t:home.privacy.p_2}}</p>
+            </div>
+          </div>
+          <div class="map-card" style="grid-area:map">
+          <svg class="map-svg" viewBox="0 0 420 230" role="img" aria-label="{{a:home.privacy.aria_1}}">
+              <defs>
+                <radialGradient id="mapBg" cx="45%" cy="40%" r="75%">
+                  <stop offset="0%" stop-color="#E6E8DE"/>
+                  <stop offset="100%" stop-color="#D6D9CB"/>
+                </radialGradient>
+                <filter id="hutShadow" x="-50%" y="-50%" width="200%" height="200%">
+                  <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#141B13" flood-opacity="0.35"/>
+                </filter>
+                <g id="pine"><path d="M0 14L4 4L8 14Z" fill="#8FA579"/><path d="M0 9L4 0L8 9Z" fill="#9CAF88"/><rect x="3" y="14" width="2" height="3" fill="#7A6B54"/></g>
+                <g id="hut" filter="url(#hutShadow)"><path d="M-6 2L0-5L6 2V7H-6Z" fill="#212B20"/><rect x="-1.5" y="2" width="3" height="5" fill="#DDA23F"/></g>
+              </defs>
+              <rect x="0" y="0" width="420" height="230" fill="url(#mapBg)"/>
+              <g opacity="0.4" stroke="#C3C7B6" stroke-width="1" fill="none">
+                <path d="M20 24q180 -14 380 12"/><path d="M10 98q200 -12 400 8"/><path d="M15 172q190 -10 395 6"/>
+              </g>
+              <path d="M0 206 Q60 182 90 157 T170 115" fill="none" stroke="#B49A78" stroke-width="6" stroke-linecap="round" opacity="0.65"/>
+              <path d="M0 206 Q60 182 90 157 T170 115" fill="none" stroke="#C7B191" stroke-width="1.6" stroke-dasharray="1 8" stroke-linecap="round"/>
+              <text x="20" y="197" class="dist-label" transform="rotate(-28 20 197)">траса 300&#160;м</text>
+              <use href="#pine" x="24" y="18" transform="scale(0.9)"/><use href="#pine" x="150" y="10"/><use href="#pine" x="340" y="14" transform="scale(1.1)"/>
+              <use href="#pine" x="385" y="42"/><use href="#pine" x="15" y="165" transform="scale(0.8)"/><use href="#pine" x="370" y="170" transform="scale(0.95)"/>
+              <use href="#pine" x="260" y="207"/><use href="#pine" x="100" y="212" transform="scale(0.8)"/><use href="#pine" x="330" y="118" transform="scale(0.7)"/>
+              <use href="#pine" x="60" y="58" transform="scale(0.7)"/>
+
+              <g class="ripple r1"><circle cx="110" cy="91" r="41" fill="none" stroke="#DDA23F" stroke-width="1.6"/></g>
+              <g class="cabin-dot" tabindex="0" role="button" aria-label="{{a:home.privacy.aria_2}}" data-cabin="smereka" data-x="110" data-y="91"><circle cx="110" cy="91" r="42" fill="transparent"/><use href="#hut" x="110" y="91"/><text x="110" y="74" text-anchor="middle" class="dist-label">Смерека</text></g>
+              <g class="ripple r2"><circle cx="300" cy="73" r="47" fill="none" stroke="#DDA23F" stroke-width="1.6"/></g>
+              <g class="cabin-dot" tabindex="0" role="button" aria-label="{{a:home.privacy.aria_3}}" data-cabin="yalivets" data-x="300" data-y="73"><circle cx="300" cy="73" r="42" fill="transparent"/><use href="#hut" x="300" y="73"/><text x="300" y="56" text-anchor="middle" class="dist-label">Ялівець</text></g>
+              <g class="ripple r3"><circle cx="210" cy="175" r="44" fill="none" stroke="#DDA23F" stroke-width="1.6"/></g>
+              <g class="cabin-dot" tabindex="0" role="button" aria-label="{{a:home.privacy.aria_4}}" data-cabin="kedryna" data-x="210" data-y="175"><circle cx="210" cy="175" r="42" fill="transparent"/><use href="#hut" x="210" y="175"/><text x="210" y="158" text-anchor="middle" class="dist-label">Кедрина</text></g>
+
+              <line x1="110" y1="91" x2="300" y2="73" stroke="#A65B3E" stroke-width="1.2" stroke-dasharray="3 3"/><text x="205" y="75" text-anchor="middle" class="dist-label">≈ 210 м</text>
+              <line x1="110" y1="91" x2="210" y2="175" stroke="#A65B3E" stroke-width="1.2" stroke-dasharray="3 3"/><text x="130" y="138" text-anchor="middle" class="dist-label">≈ 180 м</text>
+              <line x1="300" y1="73" x2="210" y2="175" stroke="#A65B3E" stroke-width="1.2" stroke-dasharray="3 3"/><text x="290" y="128" text-anchor="middle" class="dist-label">≈ 220 м</text>
+
+              <g transform="translate(384,206)" opacity="0.85">
+                <circle r="12" fill="none" stroke="#7A6D5C" stroke-width="1"/>
+                <path d="M0 -8L3 1L0 -1L-3 1Z" fill="#A65B3E"/>
+                <text y="-14" text-anchor="middle" class="dist-label" font-size="8">Пн</text>
+              </g>
+              <g transform="translate(30,217)">
+                <line x1="0" y1="0" x2="30" y2="0" stroke="#7A6D5C" stroke-width="1.3"/>
+                <line x1="0" y1="-3" x2="0" y2="3" stroke="#7A6D5C" stroke-width="1.3"/>
+                <line x1="30" y1="-3" x2="30" y2="3" stroke="#7A6D5C" stroke-width="1.3"/>
+                <text x="15" y="-6" text-anchor="middle" class="dist-label" font-size="8">50 м</text>
+              </g>
+          </svg>
+          <div class="map-popup" id="mapPopup"><b id="popupName"></b><span id="popupPrice"></span><a href="#booking" class="btn btn-primary btn-sm" id="popupBtn" style="width:100%">{{t:home.privacy.a_1}}</a></div>
+          <p class="map-caption">{{t:home.privacy.p_3}}</p>
+          </div>
+          <a href="#booking" class="btn btn-primary btn-sm" style="grid-area:btn;margin-top:0;justify-self:start">{{t:home.privacy.a_2}}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · СУЦІЛЬНА · ГАЛЕРЕЯ -->
+<div class="solid-card" style="--z:7">
+  <section class="solid-block" id="gallery">
+    <div class="wrap">
+      <div class="section-head fade-in"><h2>{{t:home.gallery.h2_1}}</h2><p>{{t:home.gallery.p_1}}</p></div>
+      <div class="masonry fade-in">
+        <img loading="lazy" decoding="async" width="700" height="1246" tabindex="0" role="button" data-full="img/1535629097462-1600.webp" src="img/1535629097462-700.webp" alt="{{a:home.gallery.alt_1}}">
+        <img loading="lazy" decoding="async" width="500" height="750" tabindex="0" role="button" data-full="img/1719910449648-1600.webp" src="img/1719910449648-500.webp" alt="{{a:home.gallery.alt_2}}">
+        <img loading="lazy" decoding="async" width="500" height="333" tabindex="0" role="button" data-full="img/1712659606957-1600.webp" src="img/1712659606957-500.webp" alt="{{a:home.gallery.alt_3}}">
+        <img loading="lazy" decoding="async" width="500" height="750" tabindex="0" role="button" data-full="img/1660735698223-1600.webp" src="img/1660735698223-500.webp" alt="{{a:home.gallery.alt_4}}">
+        <img loading="lazy" decoding="async" width="500" height="303" tabindex="0" role="button" data-full="img/1596816812090-1600.webp" src="img/1596816812090-500.webp" alt="{{a:home.gallery.alt_5}}">
+        <img loading="lazy" decoding="async" width="700" height="1050" tabindex="0" role="button" data-full="img/1518107784960-1600.webp" src="img/1518107784960-700.webp" alt="{{a:home.gallery.alt_6}}">
+        <img loading="lazy" decoding="async" width="500" height="333" tabindex="0" role="button" data-full="img/1728404259075-1600.webp" src="img/1728404259075-500.webp" alt="{{a:home.gallery.alt_7}}">
+        <img loading="lazy" decoding="async" width="700" height="467" tabindex="0" role="button" data-full="img/1762657858798-1600.webp" src="img/1762657858798-700.webp" alt="{{a:home.gallery.alt_8}}">
+      </div>
+      <div class="ig-block fade-in">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#EDE6D6" stroke-width="1.6" style="flex-shrink:0"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>
+        <div><b>{{t:home.gallery.b_1}}</b><p>{{t:home.gallery.p_2}}</p></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- 9 · ПЛАВАЮЧА · ВІДГУКИ -->
+<section class="float-section" style="--z:8" id="secReviews" data-bg-group="reviews">
+  <div class="float-wrap">
+    <div class="wrap">
+      <div class="content-card">
+        <div class="section-head"><h2 id="reviews">{{t:home.secreviews.h2_1}}</h2></div>
+        <p class="reviews-trust">{{t:home.secreviews.p_1}}</p>
+        <div class="reviews-cards">
+          <div class="review-card">
+            <p class="review-quote">{{t:home.secreviews.p_2}}</p>
+            <div class="review-who"><div class="avatar" aria-hidden="true">{{t:home.secreviews.div_1}}</div><span><b>{{t:home.secreviews.b_1}}</b><span>{{t:home.secreviews.span_1}}</span></span></div>
+          </div>
+          <div class="review-card">
+            <p class="review-quote">{{t:home.secreviews.p_3}}</p>
+            <div class="review-who"><div class="avatar" aria-hidden="true">{{t:home.secreviews.div_2}}</div><span><b>{{t:home.secreviews.b_2}}</b><span>{{t:home.secreviews.span_2}}</span></span></div>
+          </div>
+          <div class="review-card">
+            <p class="review-quote">{{t:home.secreviews.p_4}}</p>
+            <div class="review-who"><div class="avatar" aria-hidden="true">{{t:home.secreviews.div_3}}</div><span><b>{{t:home.secreviews.b_3}}</b></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · СУЦІЛЬНА · FAQ -->
+<div class="solid-card" style="--z:9">
+  <section class="solid-block" id="faq">
+    <div class="wrap">
+      <div class="section-head fade-in"><h2>{{t:home.faq.h2_1}}</h2></div>
+      <div class="faq-list fade-in">
+        <details class="faq-item" open><summary>{{t:home.faq.summary_1}}<span class="faq-plus"></span></summary><p>{{t:home.faq.p_1}}</p></details>
+        <details class="faq-item"><summary>{{t:home.faq.summary_2}}<span class="faq-plus"></span></summary><p>{{t:home.faq.p_2}}</p></details>
+        <details class="faq-item"><summary>{{t:home.faq.summary_3}}<span class="faq-plus"></span></summary><p>{{t:home.faq.p_3}}</p></details>
+        <details class="faq-item"><summary>{{t:home.faq.summary_4}}<span class="faq-plus"></span></summary><p>{{t:home.faq.p_4}}</p></details>
+        <details class="faq-item"><summary>{{t:home.faq.summary_5}}<span class="faq-plus"></span></summary><p>{{t:home.faq.p_5}}</p></details>
+        <details class="faq-item"><summary>{{t:home.faq.summary_6}}<span class="faq-plus"></span></summary><p>{{t:home.faq.p_6}}</p></details>
+        <details class="faq-item"><summary>{{t:home.faq.summary_7}}<span class="faq-plus"></span></summary><p>{{t:home.faq.p_7}}</p></details>
+        <details class="faq-item"><summary>{{t:home.faq.summary_8}}<span class="faq-plus"></span></summary><p>{{t:home.faq.p_8}}</p></details>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- 11 · ПЛАВАЮЧА (без continuous transform) · ФІНАЛЬНИЙ CTA -->
+<section class="float-section short" style="--z:10" id="secFinal" data-bg-group="final">
+  <div class="float-wrap">
+    <div class="wrap" style="display:flex;justify-content:center">
+      <div class="content-card compact" id="finalCard" style="text-align:center">
+        <h2 style="margin-bottom:10px;font-size:clamp(1.5rem,3vw,2rem)">{{t:home.secfinal.h2_1}}</h2>
+        <p class="lede" style="color:#D6CDBB;margin:0 auto 22px">{{t:home.secfinal.p_1}}</p>
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+          <a href="#booking" class="btn btn-primary">{{t:home.secfinal.a_1}}</a>
+          <a href="https://t.me/example_pilot" target="_blank" rel="noopener" class="btn btn-ghost">{{t:home.secfinal.a_2}}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer style="--z:11">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <svg width="30" height="30" viewBox="0 0 44 44" aria-hidden="true"><path d="M8 0H44V36L36 44H0V8Z" fill="rgba(237,230,214,.1)"/><rect x="8" y="8" width="28" height="7" fill="#DDA23F"/><rect x="8" y="15" width="7" height="19" fill="#EDE6D6"/><rect x="29" y="15" width="7" height="19" fill="#EDE6D6"/></svg>
+          <h5 style="font-family:'Spectral',serif;color:var(--paper);font-weight:600;font-size:1.15rem">{{t:shared.footer.h5_1}}</h5>
+        </div>
+        <p>{{t:shared.footer.p_1}}</p>
+        <div class="footer-social">
+          <a href="https://t.me/example_pilot" target="_blank" rel="noopener" class="icon-btn" style="background:rgba(237,230,214,.1);color:var(--paper)" aria-label="Telegram"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M21.94 4.6 18.6 20.3c-.25 1.1-.9 1.38-1.83.86l-5.06-3.73-2.44 2.35c-.27.27-.5.5-1.02.5l.37-5.18L18.3 6.4c.4-.36-.09-.56-.62-.2L6.9 13.1l-5.02-1.57c-1.1-.34-1.11-1.1.23-1.63L20.6 3.14c.9-.34 1.7.22 1.34 1.46z"/></svg></a>
+          <a href="https://instagram.com/example_pilot" target="_blank" rel="noopener" class="icon-btn" style="background:rgba(237,230,214,.1);color:var(--paper)" aria-label="Instagram"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col"><h6>{{t:shared.footer.h6_1}}</h6><ul><li><a href="tel:+380000000000">+380 00 000 00 00</a></li><li><a href="https://t.me/example_pilot" target="_blank" rel="noopener">{{t:shared.footer.a_1}}</a></li><li><a href="https://instagram.com/example_pilot" target="_blank" rel="noopener">{{t:shared.footer.a_2}}</a></li></ul></div>
+      <div class="footer-col"><h6>{{t:shared.footer.h6_2}}</h6><ul><li><a href="#cabins">{{t:shared.footer.a_3}}</a></li><li><a href="#booking">{{t:shared.footer.a_4}}</a></li><li><a href="#faq">{{t:shared.footer.a_5}}</a></li><li><a href="contacts.html">{{t:shared.footer.h6_1}}</a></li></ul></div>
+      <div class="footer-col"><h6>{{t:shared.footer.h6_3}}</h6><ul><li><button id="openPolicy" style="text-align:left">{{t:shared.footer.button_1}}</button></li><li><button id="openCookieSettings" style="text-align:left">{{t:home.footer.button_1}}</button></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>{{t:shared.footer.span_1}}</span><span>{{t:home.footer.span_1}}</span></div>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="lightboxOverlay" role="dialog" aria-modal="true" aria-label="{{a:shared.repeat_page.aria_1}}">
+  <button class="modal-close" id="lightboxClose" aria-label="{{a:home.page.aria_1}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="lightbox-nav prev" id="lightboxPrev" aria-label="{{a:home.page.aria_2}}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 18l-6-6 6-6"/></svg></button>
+  <img class="lightbox-img" id="lightboxImg" src="" alt="">
+  <button class="lightbox-nav next" id="lightboxNext" aria-label="{{a:home.page.aria_3}}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 18l6-6-6-6"/></svg></button>
+  <div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+
+<div class="modal-overlay" id="policyOverlay" role="dialog" aria-modal="true" aria-label="{{a:home.page.aria_4}}">
+  <div class="policy-modal">
+    <button class="modal-close" id="policyClose" aria-label="{{a:home.page.aria_5}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <h3>{{t:home.page.h3_1}}</h3>
+    <p>{{t:home.page.p_1}}</p>
+    <h4>{{t:home.page.h4_1}}</h4><p>{{t:home.page.p_2}}</p>
+    <h4>{{t:home.page.h4_2}}</h4><p>{{t:home.page.p_3}}</p>
+    <h4>{{t:home.page.h4_3}}</h4><p>{{t:home.page.p_4}}</p>
+  </div>
+</div>
+
+<div id="cookieBanner">
+  <p>{{t:home.page.p_5}}</p>
+  <div class="cookie-actions">
+    <button class="btn btn-primary btn-sm" id="cookieAccept">{{t:home.page.button_1}}</button>
+    <button class="btn btn-secondary btn-sm" id="cookieReject">{{t:home.page.button_2}}</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ===== модалки: фокус, Escape, утримання Tab у вікні ===== */
+  var lastFocus = null;
+  function openModal(overlay, focusEl){
+    lastFocus = document.activeElement;
+    overlay.classList.add('open');
+    var target = focusEl || overlay.querySelector('button');
+    if(target) target.focus();
+  }
+  function closeModal(overlay){
+    overlay.classList.remove('open');
+    if(lastFocus && lastFocus.focus){ lastFocus.focus(); }
+  }
+  document.addEventListener('keydown', function(e){
+    var openEl = document.querySelector('.modal-overlay.open');
+    if(!openEl) return;
+    if(e.key === 'Escape'){ closeModal(openEl); return; }
+    if(e.key !== 'Tab') return;
+    var f = openEl.querySelectorAll('button,a[href],[tabindex]:not([tabindex="-1"])');
+    if(!f.length) return;
+    var first = f[0], last = f[f.length-1];
+    if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+    else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+  });
+
+  var header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', function(){ header.classList.toggle('scrolled', window.scrollY > 8); }, {passive:true});
+  var burger = document.getElementById('burgerBtn');
+  var mobileNav = document.getElementById('mobileNav');
+  burger.addEventListener('click', function(){ var open = mobileNav.classList.toggle('open'); burger.setAttribute('aria-expanded', open); });
+  mobileNav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ mobileNav.classList.remove('open'); }); });
+
+  /* ===== fade-in для суцільних секцій ===== */
+  if('IntersectionObserver' in window){
+    var fadeIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting) en.target.classList.add('in-view'); });
+    }, {threshold:0.12});
+    document.querySelectorAll('.fade-in').forEach(function(el){ fadeIO.observe(el); });
+  } else {
+    document.querySelectorAll('.fade-in').forEach(function(el){ el.classList.add('in-view'); });
+  }
+  /* ===== мобільна поява плаваючих карток (на десктопі цим керує безперервний скрол-цикл нижче) ===== */
+  if(!window.matchMedia('(min-width:761px)').matches && 'IntersectionObserver' in window){
+    var cardIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.style.transition = 'opacity .5s ease, transform .5s ease';
+          en.target.style.opacity = '1'; en.target.style.transform = 'translateY(0)';
+          cardIO.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.1});
+    document.querySelectorAll('.float-section .content-card:not(.hero-content)').forEach(function(card){
+      card.style.opacity = '0'; card.style.transform = 'translateY(24px)';
+      cardIO.observe(card);
+    });
+  }
+  var bgLayers = document.querySelectorAll('.bg-layer');
+  var lastBgGroup = 'hero';
+  function setBgGroup(group){
+    if(group === lastBgGroup) return;
+    lastBgGroup = group;
+    bgLayers.forEach(function(img){ img.classList.toggle('active', img.getAttribute('data-bg')===group); });
+  }
+
+  /* ===== ПЛАВАЮЧІ КОНТЕНТ-КАРТКИ: вхід "з глибини" / вихід "в глибину" ===== */
+  var isDesktop = window.matchMedia('(min-width:761px)').matches;
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if(isDesktop && !reduceMotion){
+    var HEADER_H = 74;
+    var BG_LEAD = 1.15; /* фон перемикається із великим випередженням – ще до прибуття на секцію */
+    /* карток, що беруть участь у трансформації (фінальна – без transform, але фон їй теж треба вмикати) */
+    var floatSections = Array.from(document.querySelectorAll('.float-section:not(#secFinal)'));
+    var allBgSections = Array.from(document.querySelectorAll('[data-bg-group]')); /* включно з фінальною – для перемикання фону */
+    var stackEls = Array.from(document.querySelectorAll('.float-section, .solid-card, footer'));
+    function clamp01(v){ return Math.max(0, Math.min(1, v)); }
+    function ease(p){ return p*p*p*(p*(p*6-15)+10); } /* smootherstep – ще плавніший старт і фініш, ніж smoothstep */
+    function updateShrink(){
+      var vh = window.innerHeight;
+      var lead = vh*BG_LEAD;
+
+      /* 1) фон: перемикається заздалегідь, поки секція ще наближається, а не коли вже прибула */
+      var activeGroup = null;
+      allBgSections.forEach(function(sec){
+        var rect = sec.getBoundingClientRect();
+        if(rect.top <= HEADER_H + lead){
+          activeGroup = sec.getAttribute('data-bg-group');
+        }
+      });
+      if(activeGroup) setBgGroup(activeGroup);
+
+      /* 2) трансформація контент-карток */
+      var reads = floatSections.map(function(sec){
+        var card = sec.querySelector('.content-card');
+        var idx = stackEls.indexOf(sec);
+        var next = stackEls[idx+1];
+        return { card: card, rect: sec.getBoundingClientRect(), nextRect: next ? next.getBoundingClientRect() : null };
+      });
+      reads.forEach(function(r){
+        if(!r.card) return;
+        var enterProgress = 1;
+        if(r.rect.top > HEADER_H){
+          var dist = r.rect.top - HEADER_H;
+          enterProgress = ease(1 - clamp01(dist / (vh*0.4)));
+        }
+        var scale, ty, op;
+        if(enterProgress < 1){
+          scale = 0.82 + 0.18*enterProgress;
+          ty = (1-enterProgress) * 80;
+          op = 0.05 + 0.95*enterProgress;
+        } else {
+          var exitProgress = 0;
+          if(r.nextRect){ exitProgress = ease(clamp01(1 - (r.nextRect.top / vh))); }
+          scale = 1 - exitProgress*0.26;
+          ty = -exitProgress*90;
+          op = 1 - exitProgress*0.95;
+        }
+        r.card.style.transform = 'translateY('+ty.toFixed(1)+'px) scale('+scale.toFixed(3)+')';
+        r.card.style.opacity = op.toFixed(2);
+      });
+    }
+    var ticking = false;
+    window.addEventListener('scroll', function(){
+      if(!ticking){ requestAnimationFrame(function(){ updateShrink(); ticking=false; }); ticking=true; }
+    }, {passive:true});
+    window.addEventListener('resize', function(){ requestAnimationFrame(updateShrink); }, {passive:true});
+    updateShrink();
+  } else if('IntersectionObserver' in window){
+    /* мобільна версія / reduced-motion: без безперервного циклу скролу, тому фон перемикаємо через IntersectionObserver із випередженням (rootMargin розширює зону спрацювання вниз, щоб фото встигло змінитись ДО прокрутки до секції) */
+    var bgIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var group = en.target.getAttribute('data-bg-group');
+          if(group) setBgGroup(group);
+        }
+      });
+    }, {rootMargin: '0px 0px 45% 0px', threshold: 0});
+    document.querySelectorAll('[data-bg-group]').forEach(function(el){ bgIO.observe(el); });
+  }
+  /* фінальна картка: тільки одноразова поява, без continuous-transform */
+  if('IntersectionObserver' in window){
+    var finalIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.style.transition = 'opacity .6s ease, transform .6s ease';
+          en.target.style.opacity = '1'; en.target.style.transform = 'translateY(0) scale(1)';
+        }
+      });
+    }, {threshold:0.2});
+    var fc = document.getElementById('finalCard');
+    fc.style.opacity='0'; fc.style.transform='translateY(30px) scale(0.95)';
+    finalIO.observe(fc);
+  }
+
+  /* ===== ХАТИНКИ / LIGHTBOX ===== */
+  var CABINS = {
+    smereka:{price:{{n:price.smereka}}, base:2, max:3, photos:[
+      {src:'img/1595521624992-1400.webp', alt:'{{s:shared.repeat.js_1|sq}}'},
+      {src:'img/1518107784960-1400.webp', alt:'{{s:shared.repeat.js_2|sq}}'},
+      {src:'img/1609319172668-1400.webp', alt:"{{s:shared.repeat.js_3|dq}}"},
+      {src:'img/1713270232684-1400.webp', alt:'{{s:shared.repeat.js_4|sq}}'}
+    ]},
+    yalivets:{price:{{n:price.yalivets}}, base:4, max:5, photos:[
+      {src:'img/1531057228999-1400.webp', alt:'{{s:shared.repeat.js_5|sq}}'},
+      {src:'img/1621543597540-1400.webp', alt:'{{s:shared.repeat.js_6|sq}}'},
+      {src:'img/1627402865589-1400.webp', alt:'{{s:shared.repeat.js_7|sq}}'},
+      {src:'img/1717356495389-1400.webp', alt:'{{s:shared.repeat.js_8|sq}}'}
+    ]},
+    kedryna:{price:{{n:price.kedryna}}, base:6, max:8, photos:[
+      {src:'img/1449158743715-1400.webp', alt:'{{s:shared.repeat.js_9|sq}}'},
+      {src:'img/1515592559813-1400.webp', alt:'{{s:shared.repeat.js_10|sq}}'},
+      {src:'img/1595877244574-1400.webp', alt:'{{s:shared.repeat.js_11|sq}}'},
+      {src:'img/1668461363398-1400.webp', alt:'{{s:shared.repeat.js_12|sq}}'}
+    ]}
+  };
+  var lbOverlay = document.getElementById('lightboxOverlay');
+  var lbImg = document.getElementById('lightboxImg');
+  var lbCaption = document.getElementById('lightboxCaption');
+  var currentGallery = []; var currentIndex = 0;
+  function openLightbox(cabinKey){ currentGallery = CABINS[cabinKey].photos; currentIndex = 0; showLightboxPhoto(); openModal(lbOverlay, document.getElementById('lightboxClose')); }
+  function showLightboxPhoto(){ var p = currentGallery[currentIndex]; lbImg.src = p.src; lbImg.alt = p.alt; lbCaption.textContent = (currentIndex+1)+' / '+currentGallery.length; }
+  document.querySelectorAll('.masonry img').forEach(function(img){
+    function open(){
+      currentGallery = [{src: img.getAttribute('data-full') || img.src, alt: img.alt}];
+      currentIndex = 0; showLightboxPhoto(); openModal(lbOverlay, document.getElementById('lightboxClose'));
+    }
+    img.addEventListener('click', open);
+    img.addEventListener('keydown', function(e){ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); open(); } });
+  });
+  document.getElementById('lightboxPrev').addEventListener('click', function(){ currentIndex=(currentIndex-1+currentGallery.length)%currentGallery.length; showLightboxPhoto(); });
+  document.getElementById('lightboxNext').addEventListener('click', function(){ currentIndex=(currentIndex+1)%currentGallery.length; showLightboxPhoto(); });
+  document.getElementById('lightboxClose').addEventListener('click', function(){ closeModal(lbOverlay); });
+  lbOverlay.addEventListener('click', function(e){ if(e.target === lbOverlay) closeModal(lbOverlay); });
+  document.addEventListener('keydown', function(e){
+    if(!lbOverlay.classList.contains('open')) return;
+    if(e.key==='ArrowLeft') document.getElementById('lightboxPrev').click();
+    if(e.key==='ArrowRight') document.getElementById('lightboxNext').click();
+  });
+
+  /* ===== БРОНЮВАННЯ ===== */
+  var CABIN_NAMES = {smereka:'Смерека', yalivets:'Ялівець', kedryna:'Кедрина'};
+  var selectedCabin = 'smereka';
+  var guestCount = 2;
+  var addonChecks = document.querySelectorAll('.addon-check');
+
+  function setCabin(key){
+    selectedCabin = key;
+    document.querySelectorAll('.cabin-pill').forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-cabin')===key); });
+    recalc();
+  }
+  document.querySelectorAll('.cabin-pill').forEach(function(btn){
+    btn.addEventListener('click', function(){ setCabin(btn.getAttribute('data-cabin')); });
+  });
+  document.querySelectorAll('.book-cabin').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      setCabin(btn.getAttribute('data-cabin'));
+      document.getElementById('booking').scrollIntoView({behavior:'smooth', block:'start'});
+    });
+  });
+
+  document.getElementById('guestMinus').addEventListener('click', function(){ guestCount = Math.max(1, guestCount-1); recalc(); });
+  document.getElementById('guestPlus').addEventListener('click', function(){ guestCount = Math.min(8, guestCount+1); recalc(); });
+
+  /* --- календар --- */
+  var MONTHS = ['Січень','Лютий','Березень','Квітень','Травень','Червень','Липень','Серпень','Вересень','Жовтень','Листопад','Грудень'];
+  var MONTHS_GEN = ['січня','лютого','березня','квітня','травня','червня','липня','серпня','вересня','жовтня','листопада','грудня'];
+  var today = new Date(); today.setHours(0,0,0,0);
+  var busySet = {};
+  [3,4,9,10,11,17,22,23,24,31].forEach(function(o){ var d = new Date(today); d.setDate(d.getDate()+o); busySet[dateKey(d)] = true; });
+  function dateKey(d){ return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate(); }
+  var calViewYear = today.getFullYear();
+  var calViewMonth = today.getMonth();
+  var selStart = null, selEnd = null;
+
+  function renderCalendar(){
+    var grid = document.getElementById('calGrid');
+    grid.innerHTML = '';
+    var first = new Date(calViewYear, calViewMonth, 1);
+    var startDow = (first.getDay()+6)%7;
+    var daysInMonth = new Date(calViewYear, calViewMonth+1, 0).getDate();
+    document.getElementById('calMonthLabel').textContent = MONTHS[calViewMonth]+' '+calViewYear;
+    for(var i=0;i<startDow;i++){ grid.appendChild(document.createElement('span')); }
+    for(var day=1; day<=daysInMonth; day++){
+      (function(day){
+        var d = new Date(calViewYear, calViewMonth, day);
+        var dow = (d.getDay()+6)%7;
+        var key = dateKey(d);
+        var cell = document.createElement('button');
+        cell.type='button'; cell.textContent = day; cell.className='cal-day';
+        if(dow===4 || dow===5) cell.classList.add('weekend');
+        var isPast = d < today;
+        var isBusy = !!busySet[key];
+        cell.setAttribute('aria-label', day+' '+MONTHS_GEN[calViewMonth]+' '+calViewYear+(isPast ? ', минуло' : (isBusy ? ', зайнято' : ', вільно')));
+        if(isPast || isBusy){
+          cell.classList.add(isPast ? 'past' : 'busy');
+          cell.disabled = true;
+        } else {
+          cell.classList.add('free');
+          var isSel = (selStart && d.getTime()===selStart.getTime()) || (selEnd && d.getTime()===selEnd.getTime());
+          cell.setAttribute('aria-pressed', isSel ? 'true' : 'false');
+          if(selStart && d.getTime()===selStart.getTime()) cell.classList.add('sel-start');
+          if(selEnd && d.getTime()===selEnd.getTime()) cell.classList.add('sel-end');
+          if(selStart && selEnd && d>selStart && d<selEnd) cell.classList.add('sel-range');
+          cell.addEventListener('click', function(){ pickDate(d); });
+        }
+        grid.appendChild(cell);
+      })(day);
+    }
+  }
+  function pickDate(d){
+    if(!selStart || (selStart && selEnd)){ selStart=d; selEnd=null; }
+    else if(d.getTime() > selStart.getTime()){
+      var hasBusy=false; var cur=new Date(selStart);
+      while(cur.getTime() < d.getTime()){ cur.setDate(cur.getDate()+1); if(busySet[dateKey(cur)]){ hasBusy=true; break; } }
+      if(hasBusy){ selStart=d; selEnd=null; } else { selEnd=d; }
+    } else { selStart=d; selEnd=null; }
+    renderCalendar(); updateRangeText(); recalc();
+  }
+  function goTo(d){
+    calViewYear = d.getFullYear(); calViewMonth = d.getMonth();
+    renderCalendar();
+  }
+  function fmtDate(d){ return d.getDate()+' '+MONTHS[d.getMonth()].slice(0,3).toLowerCase(); }
+  function updateRangeText(){
+    var txt = document.getElementById('calRangeText');
+    if(selStart && selEnd){
+      var nights = Math.round((selEnd-selStart)/86400000);
+      txt.textContent = fmtDate(selStart)+' – '+fmtDate(selEnd)+' · '+nights+' ноч.';
+    } else if(selStart){
+      txt.textContent = fmtDate(selStart)+' – оберіть дату виїзду';
+    } else {
+      txt.textContent = 'Оберіть дати заїзду й виїзду';
+    }
+  }
+  document.getElementById('calPrev').addEventListener('click', function(){ calViewMonth--; if(calViewMonth<0){calViewMonth=11;calViewYear--;} renderCalendar(); });
+  document.getElementById('calNext').addEventListener('click', function(){ calViewMonth++; if(calViewMonth>11){calViewMonth=0;calViewYear++;} renderCalendar(); });
+
+  /* перший вільний проміжок: усі дні від заїзду до виїзду (включно) вільні й не в минулому, як того вимагає календар */
+  function findFreeRange(from, nights, fridayOnly, limitDays){
+    var d = new Date(from);
+    for(var i=0; i<limitDays; i++, d.setDate(d.getDate()+1)){
+      if(fridayOnly && ((d.getDay()+6)%7) !== 4) continue;
+      var ok = true, c = new Date(d);
+      for(var n=0; n<=nights; n++){
+        if(c < today || busySet[dateKey(c)]){ ok = false; break; }
+        c.setDate(c.getDate()+1);
+      }
+      if(ok){ var out = new Date(d); out.setDate(out.getDate()+nights); return [new Date(d), out]; }
+    }
+    return null;
+  }
+  function applyRange(r){
+    if(!r) return false;
+    selStart = r[0]; selEnd = r[1];
+    goTo(r[0]); updateRangeText(); recalc();
+    return true;
+  }
+  document.getElementById('pickWeekend').addEventListener('click', function(){
+    applyRange(findFreeRange(today, 2, true, 120));
+  });
+  document.getElementById('pickWeek').addEventListener('click', function(){
+    var tomorrow = new Date(today); tomorrow.setDate(tomorrow.getDate()+1);
+    /* 7 ночей у найближчі 3 тижні; якщо такого вікна нема – найближчі 3 ночі, а далі хоча б одна */
+    if(!applyRange(findFreeRange(tomorrow, 7, false, 21)) && !applyRange(findFreeRange(tomorrow, 3, false, 60))) applyRange(findFreeRange(tomorrow, 1, false, 60));
+  });
+
+  renderCalendar(); updateRangeText();
+
+  function recalc(){
+    var info = CABINS[selectedCabin];
+    guestCount = Math.min(guestCount, info.max);
+    guestCount = Math.max(guestCount, 1);
+    document.getElementById('guestVal').textContent = guestCount;
+    var nights = (selStart && selEnd) ? Math.round((selEnd-selStart)/86400000) : 0;
+    var extraGuests = Math.max(0, guestCount - info.base);
+    var addonsTotal = 0;
+    addonChecks.forEach(function(c){ if(c.checked) addonsTotal += parseInt(c.getAttribute('data-price'),10); });
+    var roomTotal = info.price * nights;
+    var guestFee = extraGuests * {{n:price.guest}} * nights;
+    var total = roomTotal + guestFee + addonsTotal;
+    var deposit = Math.round(total * 0.3);
+    document.getElementById('lineNights').textContent = nights ? (info.price.toLocaleString('uk-UA')+' грн × '+nights+' ніч.') : '–';
+    document.getElementById('lineGuests').textContent = guestFee.toLocaleString('uk-UA') + ' грн';
+    document.getElementById('lineAddons').textContent = addonsTotal.toLocaleString('uk-UA') + ' грн';
+    document.getElementById('lineTotal').textContent = total.toLocaleString('uk-UA') + ' грн';
+    document.getElementById('lineDeposit').textContent = deposit.toLocaleString('uk-UA') + ' грн';
+  }
+  addonChecks.forEach(function(c){ c.addEventListener('change', recalc); });
+  recalc();
+
+  var arrivalTime = 18;
+  document.getElementById('bookSubmit').addEventListener('click', function(){
+    var msg = document.getElementById('formMsg');
+    if(!selStart || !selEnd){
+      msg.textContent = 'Оберіть дати заїзду й виїзду в календарі.'; msg.className='form-msg show'; msg.style.background='rgba(241,217,204,.9)'; msg.style.color='#7A3A1E'; return;
+    }
+    msg.textContent = 'Дані прийняті – з часом заїзду о '+pad2(arrivalTime)+':00. Переходьте в Telegram – там менеджер надішле посилання на оплату завдатку.';
+    msg.className = 'form-msg show ok';
+  });
+
+  /* ===== HEAT-DEMO: часова шкала розпалювання (без фальшивої "живої" температури) ===== */
+  var slider = document.getElementById('timeSlider');
+  var heatCtaBtn = document.getElementById('heatCtaBtn');
+  var arrivalTimeDisplay = document.getElementById('arrivalTimeDisplay');
+  var wtWindow = document.getElementById('wtWindow');
+  var wtFireMarker = document.getElementById('wtFireMarker');
+  var wtArrivalMarker = document.getElementById('wtArrivalMarker');
+  var wtFireLabel = document.getElementById('wtFireLabel');
+  var wtArrivalLabel = document.getElementById('wtArrivalLabel');
+  var WT_MIN = 11, WT_MAX = 22; /* діапазон шкали годин на таймлайні */
+  function pad2(n){ return (n<10?'0':'')+n; }
+  function pct(hour){ return ((hour-WT_MIN)/(WT_MAX-WT_MIN))*100; }
+  function updateHeat(){
+    var v = parseInt(slider.value,10);
+    arrivalTime = v;
+    var startV = v-3;
+    var pFire = pct(startV), pArrival = pct(v);
+    wtFireMarker.style.left = pFire+'%';
+    wtArrivalMarker.style.left = pArrival+'%';
+    wtWindow.style.left = pFire+'%';
+    wtWindow.style.width = (pArrival-pFire)+'%';
+    wtFireLabel.textContent = pad2(startV)+':00';
+    wtArrivalLabel.textContent = pad2(v)+':00';
+    heatCtaBtn.textContent = 'Забронювати на '+pad2(v)+':00';
+    arrivalTimeDisplay.innerHTML = pad2(v)+':00<span>змінити</span>';
+  }
+  slider.addEventListener('input', updateHeat);
+  updateHeat();
+
+  /* ===== КАРТА: клік на хатинку -> попап з ціною і бронюванням ===== */
+  var mapPopup = document.getElementById('mapPopup');
+  var popupName = document.getElementById('popupName');
+  var popupPrice = document.getElementById('popupPrice');
+  var popupBtn = document.getElementById('popupBtn');
+  document.querySelectorAll('.cabin-dot').forEach(function(dot){
+    dot.addEventListener('keydown', function(e){ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); dot.dispatchEvent(new MouseEvent('click', {bubbles:true})); } });
+    dot.addEventListener('click', function(){
+      var key = dot.getAttribute('data-cabin');
+      var info = CABINS[key];
+      popupName.textContent = CABIN_NAMES[key];
+      popupPrice.textContent = 'від '+info.price.toLocaleString('uk-UA')+' грн/ніч';
+      popupBtn.onclick = function(){ setCabin(key); };
+      var x = parseFloat(dot.getAttribute('data-x'));
+      var y = parseFloat(dot.getAttribute('data-y'));
+      var pct_x = (x/420*100).toFixed(1);
+      var pct_y = (y/230*100).toFixed(1);
+      mapPopup.style.left = 'calc('+pct_x+'% + 10px)';
+      mapPopup.style.top = 'calc('+pct_y+'% - 20px)';
+      mapPopup.classList.add('show');
+    });
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.cabin-dot') && !e.target.closest('.map-popup')) mapPopup.classList.remove('show');
+  });
+
+  /* ===== COOKIE / POLICY ===== */
+  var cookieBanner = document.getElementById('cookieBanner');
+  try{ if(!localStorage.getItem('plaiipara_cookie_choice')) cookieBanner.classList.add('show'); }catch(e){}
+  function setCookieChoice(v){ try{ localStorage.setItem('plaiipara_cookie_choice', v); }catch(e){} cookieBanner.classList.remove('show'); }
+  document.getElementById('cookieAccept').addEventListener('click', function(){ setCookieChoice('all'); });
+  document.getElementById('cookieReject').addEventListener('click', function(){ setCookieChoice('necessary'); });
+  document.getElementById('openCookieSettings').addEventListener('click', function(){ cookieBanner.classList.add('show'); });
+
+  var policyOverlay = document.getElementById('policyOverlay');
+  document.getElementById('openPolicy').addEventListener('click', function(){ openModal(policyOverlay, document.getElementById('policyClose')); });
+  document.getElementById('policyClose').addEventListener('click', function(){ closeModal(policyOverlay); });
+  policyOverlay.addEventListener('click', function(e){ if(e.target===policyOverlay) closeModal(policyOverlay); });
+
+})();
+</script>
+</body>
+</html>
