@@ -86,11 +86,15 @@ export function formatRef(key, format, sources) {
   return format === 'nick' ? nick : bad();
 }
 
+// Ціна, строк чи контакт, а не напис сторінки з такою самою назвою: «contacts.phone» так, а «contacts.page.h1_1»
+// (текст на сторінці «Контакти») ні. Ціни й строки в базі це числа, написи рядки.
+const isValue = (key, value) => (key.startsWith('contacts.') ? /^contacts\.[a-z0-9_]+$/.test(key) : /^(price|terms)\./.test(key) && typeof value !== 'string');
+
 // Значення з бази -> джерела для посилань. Абонементи нумеруються за порядком, як картки на сайті.
 export function sourcesFrom(values) {
   const out = {};
   for (const [key, value] of Object.entries(values)) {
-    if (/^(price|terms|contacts)\./.test(key) && value !== null && value !== undefined) out[key] = value;
+    if (value !== null && value !== undefined && isValue(key, value)) out[key] = value;
   }
   (values['support.plans'] ?? []).forEach((plan, i) => {
     for (const part of ['name', 'price', 'hours', 'response']) out[`plan.${i + 1}.${part}`] = plan[part];
