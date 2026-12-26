@@ -1697,6 +1697,71 @@
   ]
  },
  {
+  "key": "home.contact.span_30",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Ім'я",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_31",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Телефон",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_32",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: або Telegram",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.span_33",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "span",
+  "what": "Напис",
+  "label": "Напис: Згоден на обробку даних",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.button_4",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "button",
+  "what": "Кнопка",
+  "label": "Кнопка: Політика",
+  "max_len": 60,
+  "tokens": []
+ },
+ {
   "key": "home.contact.button_3",
   "pages": [
    "index.html"
@@ -1707,6 +1772,19 @@
   "what": "Кнопка",
   "label": "Кнопка: Забронювати ці дати",
   "max_len": 60,
+  "tokens": []
+ },
+ {
+  "key": "home.contact.div_3",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.contact",
+  "section": "contact",
+  "tag": "div",
+  "what": "Напис",
+  "label": "Напис: Заявку отримано. Напишемо чи зателефонуємо й надішлемо реквізити для зав…",
+  "max_len": 120,
   "tokens": []
  },
  {

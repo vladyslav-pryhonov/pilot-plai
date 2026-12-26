@@ -196,6 +196,30 @@ section[id]{scroll-margin-top:88px}
 .form-msg{margin-top:12px;font-size:.86rem;padding:11px 13px;display:none;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
 .form-msg.show{display:block}
 .form-msg.ok{background:rgba(220,227,208,.9);color:#39471F}
+.book-form{display:flex;flex-direction:column;gap:12px}
+.book-form[hidden]{display:none}
+.book-form [data-lead-captcha]:empty{display:none}
+.book-field{display:block}
+.book-field span{display:block;font-size:.82rem;font-weight:700;color:#D6CDBB;margin-bottom:5px}
+.book-field input{width:100%;box-sizing:border-box;min-height:46px;padding:11px 14px;font:inherit;font-size:1rem;color:var(--paper);background:rgba(237,230,214,.08);border:1.5px solid rgba(237,230,214,.24);border-radius:0;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+.book-field input:hover{border-color:rgba(237,230,214,.45)}
+.book-field input:focus-visible{outline:none;border-color:var(--amber);box-shadow:inset 0 0 0 1.5px var(--amber)}
+.book-field input[aria-invalid="true"]{border-color:#E59A7C;box-shadow:inset 0 0 0 1.5px #E59A7C}
+.book-field input:-webkit-autofill{-webkit-text-fill-color:var(--paper);-webkit-box-shadow:inset 0 0 0 40px #2B3327}
+.book-contacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.book-consent{display:flex;flex-wrap:wrap;align-items:center;column-gap:8px;font-size:.84rem;color:#D6CDBB}
+.book-consent label{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
+.book-consent input{width:18px;height:18px;margin:0;accent-color:var(--amber)}
+.book-consent input[aria-invalid="true"]{outline:2px solid #E59A7C;outline-offset:2px}
+.book-link{min-height:44px;color:var(--amber);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.book-form .form-msg{margin-top:0}
+.form-msg[data-state]:not(:empty){display:block}
+.form-msg[data-state="error"]{background:rgba(241,217,204,.95);color:#7A3A1E}
+.form-msg[data-state="info"]{background:rgba(237,230,214,.12);color:var(--paper)}
+.book-done{margin-top:0}
+/* з формою права колонка вища: календар не розтягуємо порожнім, а тримаємо перед очима */
+@media(min-width:861px){.booking-grid-v3 .cal-widget{align-self:start;position:sticky;top:96px}}
+.book-done:not([hidden]){display:block}
 .lead-magnet-mini{margin-top:16px;padding-top:16px;border-top:1px solid rgba(237,230,214,.18);font-size:.82rem;color:#C7BBA4}
 .lead-magnet-mini a{color:var(--amber);font-weight:700;border-bottom:1px solid rgba(221,162,63,.5)}
 
@@ -594,8 +618,32 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
             <div class="total-row"><span>{{t:home.contact.span_26}}</span><span id="lineAddons">{{t:home.contact.span_27}}</span></div>
             <div class="total-row final"><span>{{t:home.contact.span_28}}</span><span id="lineTotal">{{t:home.contact.span_29}}</span></div>
             <p class="deposit-note">{{t:home.contact.p_2}}</p>
-            <button type="button" id="bookSubmit" class="btn btn-primary">{{t:home.contact.button_3}}</button>
-            <div class="form-msg" id="formMsg" role="status"></div>
+            <form class="book-form" id="bookForm" novalidate data-lead
+                  data-endpoint="https://bpbcoudfeyegupqlnije.supabase.co/functions/v1/lead"
+                  data-sitekey="0x4AAAAAAHDAX6NrvZjnSY5c" data-consent="2026-12" data-done="#bookDone">
+              <label class="book-field"><span>{{t:home.contact.span_30}}</span><input name="name" autocomplete="name"></label>
+              <div class="book-contacts">
+                <label class="book-field"><span>{{t:home.contact.span_31}}</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel"></label>
+                <label class="book-field"><span>{{t:home.contact.span_32}}</span><input name="telegram" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+              </div>
+              <input type="hidden" name="service">
+              <input type="hidden" data-detail="checkin">
+              <input type="hidden" data-detail="checkout">
+              <input type="hidden" data-detail="nights">
+              <input type="hidden" data-detail="guests">
+              <input type="hidden" data-detail="arrival">
+              <input type="hidden" data-detail="addons">
+              <input type="hidden" data-detail="total">
+              <div hidden><input name="website" tabindex="-1" autocomplete="off"></div>
+              <div class="book-consent">
+                <label><input type="checkbox" name="consent"><span>{{t:home.contact.span_33}}</span></label>
+                <button type="button" class="book-link" id="consentPolicy">{{t:home.contact.button_4}}</button>
+              </div>
+              <div data-lead-captcha></div>
+              <div class="form-msg" id="formMsg" data-lead-status role="status"></div>
+              <button type="submit" id="bookSubmit" class="btn btn-primary">{{t:home.contact.button_3}}</button>
+            </form>
+            <div class="form-msg ok book-done" id="bookDone" hidden>{{t:home.contact.div_3}}</div>
             <div class="lead-magnet-mini">
               {{t:home.contact.div_2}}
             </div>
@@ -1268,14 +1316,28 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
   recalc();
 
   var arrivalTime = 18;
-  document.getElementById('bookSubmit').addEventListener('click', function(){
+  /* Заявку шле js/lead.js. Тут лише те, чого він не знає: без дат не шлемо, а обране в календарі кладемо в приховані поля.
+     capture + stopImmediatePropagation: цей обробник мусить спрацювати перед обробником lead.js. */
+  var bookForm = document.getElementById('bookForm');
+  bookForm.addEventListener('submit', function(e){
     var msg = document.getElementById('formMsg');
     if(!selStart || !selEnd){
-      msg.textContent = 'Оберіть дати заїзду й виїзду в календарі.'; msg.className='form-msg show'; msg.style.background='rgba(241,217,204,.9)'; msg.style.color='#7A3A1E'; return;
+      e.preventDefault(); e.stopImmediatePropagation();
+      msg.textContent = 'Оберіть дати заїзду й виїзду в календарі.'; msg.dataset.state = 'error';
+      return;
     }
-    msg.textContent = 'Дані прийняті – з часом заїзду о '+pad2(arrivalTime)+':00. Переходьте в Telegram – там менеджер надішле посилання на оплату завдатку.';
-    msg.className = 'form-msg show ok';
-  });
+    function day(d){ return pad2(d.getDate())+'.'+pad2(d.getMonth()+1)+'.'+d.getFullYear(); }
+    function put(key, value){ bookForm.querySelector('[data-detail="'+key+'"]').value = value; }
+    bookForm.elements.service.value = selectedCabin;
+    put('checkin', day(selStart));
+    put('checkout', day(selEnd));
+    put('nights', String(Math.round((selEnd-selStart)/86400000)));
+    put('guests', String(guestCount));
+    put('arrival', pad2(arrivalTime)+':00');
+    put('addons', Array.prototype.filter.call(addonChecks, function(c){ return c.checked; })
+      .map(function(c){ return c.parentNode.querySelector('.addon-name').textContent; }).join(', '));
+    put('total', document.getElementById('lineTotal').textContent);
+  }, true);
 
   /* ===== HEAT-DEMO: часова шкала розпалювання (без фальшивої "живої" температури) ===== */
   var slider = document.getElementById('timeSlider');
@@ -1342,10 +1404,12 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
 
   var policyOverlay = document.getElementById('policyOverlay');
   document.getElementById('openPolicy').addEventListener('click', function(){ openModal(policyOverlay, document.getElementById('policyClose')); });
+  document.getElementById('consentPolicy').addEventListener('click', function(){ openModal(policyOverlay, document.getElementById('policyClose')); });
   document.getElementById('policyClose').addEventListener('click', function(){ closeModal(policyOverlay); });
   policyOverlay.addEventListener('click', function(e){ if(e.target===policyOverlay) closeModal(policyOverlay); });
 
 })();
 </script>
+<script type="module" src="js/lead.js"></script>
 </body>
 </html>

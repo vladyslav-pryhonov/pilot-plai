@@ -2,13 +2,15 @@
 //   node scripts/publish-build.mjs <дані.json> <тека зі статичними файлами> <тека фото зі сховища> <тека-вихід> [--noindex]
 // Нічого конкретного про сайт тут нема: шаблони, карти й поля лежать поруч у site/, тож той самий збирач годиться
 // кожному клієнту. Будь-яка вада зупиняє все, і на сайті лишається попереднє.
-import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { copyFileSync, cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
-import { dirname, join, resolve } from 'node:path';
+import { dirname, join, resolve, sep } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { checkPages, listSite } from './live-files.mjs';
 import { planMedia } from './media-build.mjs';
 import { missingImages, siteSources } from './og-cards.mjs';
+import { findSecrets } from './secrets-check.mjs';
 import { formatRef, renderPage, sourcesFrom, withSame } from './site-render.mjs';
 
 const here = new URL('../', import.meta.url);
@@ -97,6 +99,20 @@ export function buildPages(root, payload, { noindex = false, place = null, curre
   return place ? new Map([...files].map(([name, text]) => [name, placeSite(text, place)])) : files;
 }
 
+// Справжній сайт клієнта (spec/SPEC-publish-live.md): його теку копіюємо файл за файлом, як є; сторінки з полями
+// складаються з шаблонів. Невідомий файл чи сторінка зупиняють збірку, а не зникають.
+function copySite(source, out, live, rendered) {
+  const { files } = listSite(source, live);
+  checkPages(source, files, live);
+  if ([...rendered].sort().join() !== Object.keys(live.pages).sort().join()) fail('Шаблони й перелік сторінок різні: підключіть сайт знову');
+  for (const file of files.filter((name) => !Object.hasOwn(live.pages, name))) {
+    mkdirSync(dirname(join(out, file)), { recursive: true });
+    copyFileSync(join(source, file), join(out, file));
+  }
+}
+const walk = (dir, parent = '') => readdirSync(join(dir, parent), { withFileTypes: true })
+  .flatMap((e) => (e.isDirectory() ? walk(dir, `${parent}${e.name}/`) : [`${parent}${e.name}`]));
+
 // Запуск у репозиторії сайту: сторінки, фото, картинки для соцмереж, version.json.
 function main(args) {
   const noindex = args.includes('--noindex');
@@ -105,13 +121,18 @@ function main(args) {
   const payload = JSON.parse(readFileSync(dataFile, 'utf8'));
   const place = existsSync(new URL('site/publish.json', here)) ? json(here, 'site/publish.json') : null;
   const files = buildPages(here, payload, { noindex: noindex || Boolean(place?.noindex), place });
+  const live = place?.live ?? null;
   const out = resolve(outDir);
+  const source = resolve(assets);
+  // теку виходу прибираємо перед збіркою, тож вона не може бути самою текою сайту чи містити її
+  if (source === out || source.startsWith(out + sep)) fail('Тека виходу не може містити теку сайту');
   rmSync(out, { recursive: true, force: true });
   // статичні файли без сторінок і старих картинок для соцмереж: їх складаємо самі, інакше стара ціна лишилась би файлом.
   // CNAME не переносимо ніколи (пілот не має забрати чужий домен). Сайт без своїх карток лишає картинки як є.
   const cards = json(here, 'site/og.json').length > 0;
   const skip = cards ? /\.html$|(^|[\\/])CNAME$|[\\/]og-[^\\/]+\.jpg$/ : /\.html$|(^|[\\/])CNAME$/;
-  cpSync(resolve(assets), out, { recursive: true, filter: (path) => !skip.test(path) });
+  if (live) copySite(source, out, live, files.keys());
+  else cpSync(source, out, { recursive: true, filter: (path) => !skip.test(path) });
   const node = (script, list) => {
     const run = spawnSync(process.execPath, [fileURLToPath(new URL(script, import.meta.url)), ...list], { stdio: 'inherit' });
     if (run.status !== 0) fail(`Не вдалось: ${script}`);
@@ -143,6 +164,10 @@ function main(args) {
   for (const [name, text] of files) {
     const missing = missingImages(text, images);
     if (missing.length) fail(`${name}: немає картинки ${missing.join(', ')}`);
+  }
+  if (live) {
+    const secrets = findSecrets(out, walk(out));
+    if (secrets.length) fail(`У сайті секрет (${secrets[0].kind}) у ${secrets[0].file}: публікацію зупинено`);
   }
   writeFileSync(join(out, 'version.json'), JSON.stringify({ release: payload.release, publication: payload.publication }));
   console.log(`Зібрано: ${files.size} файлів, версія ${payload.release}`);
