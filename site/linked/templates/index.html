@@ -857,18 +857,11 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
         <div class="section-head"><h2 id="reviews">{{t:home.secreviews.h2_1}}</h2></div>
         <p class="reviews-trust">{{t:home.secreviews.p_1}}</p>
         <div class="reviews-cards">
-          <div class="review-card">
-            <p class="review-quote">{{t:home.secreviews.p_2}}</p>
-            <div class="review-who"><div class="avatar" aria-hidden="true">{{t:home.secreviews.div_1}}</div><span><b>{{t:home.secreviews.b_1}}</b><span>{{t:home.secreviews.span_1}}</span></span></div>
-          </div>
-          <div class="review-card">
-            <p class="review-quote">{{t:home.secreviews.p_3}}</p>
-            <div class="review-who"><div class="avatar" aria-hidden="true">{{t:home.secreviews.div_2}}</div><span><b>{{t:home.secreviews.b_2}}</b><span>{{t:home.secreviews.span_2}}</span></span></div>
-          </div>
-          <div class="review-card">
-            <p class="review-quote">{{t:home.secreviews.p_4}}</p>
-            <div class="review-who"><div class="avatar" aria-hidden="true">{{t:home.secreviews.div_3}}</div><span><b>{{t:home.secreviews.b_3}}</b></span></div>
-          </div>
+          {{each:home.reviews_list}}<div class="review-card">
+            <p class="review-quote">{{i:text}}</p>
+            <div class="review-who"><div class="avatar" aria-hidden="true">{{letter:name}}</div><span><b>{{i:name}}</b>{{opt:note}}<span>{{i:note}}</span>{{/opt}}</span></div>
+          </div>{{sep}}
+          {{/each}}
         </div>
       </div>
     </div>
@@ -881,14 +874,8 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
     <div class="wrap">
       <div class="section-head fade-in"><h2>{{t:home.faq.h2_1}}</h2></div>
       <div class="faq-list fade-in">
-        <details class="faq-item" open><summary>{{t:home.faq.summary_1}}<span class="faq-plus"></span></summary><p>{{t:home.faq.p_1}}</p></details>
-        <details class="faq-item"><summary>{{t:home.faq.summary_2}}<span class="faq-plus"></span></summary><p>{{t:home.faq.p_2}}</p></details>
-        <details class="faq-item"><summary>{{t:home.faq.summary_3}}<span class="faq-plus"></span></summary><p>{{t:home.faq.p_3}}</p></details>
-        <details class="faq-item"><summary>{{t:home.faq.summary_4}}<span class="faq-plus"></span></summary><p>{{t:home.faq.p_4}}</p></details>
-        <details class="faq-item"><summary>{{t:home.faq.summary_5}}<span class="faq-plus"></span></summary><p>{{t:home.faq.p_5}}</p></details>
-        <details class="faq-item"><summary>{{t:home.faq.summary_6}}<span class="faq-plus"></span></summary><p>{{t:home.faq.p_6}}</p></details>
-        <details class="faq-item"><summary>{{t:home.faq.summary_7}}<span class="faq-plus"></span></summary><p>{{t:home.faq.p_7}}</p></details>
-        <details class="faq-item"><summary>{{t:home.faq.summary_8}}<span class="faq-plus"></span></summary><p>{{t:home.faq.p_8}}</p></details>
+        {{each:home.faq_list}}<details class="faq-item" open><summary>{{i:question}}<span class="faq-plus"></span></summary><p>{{i:answer}}</p></details>{{rest}}<details class="faq-item"><summary>{{i:question}}<span class="faq-plus"></span></summary><p>{{i:answer}}</p></details>{{sep}}
+        {{/each}}
       </div>
     </div>
   </section>

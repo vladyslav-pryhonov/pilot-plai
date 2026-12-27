@@ -2691,147 +2691,41 @@
   "tokens": []
  },
  {
-  "key": "home.secreviews.p_2",
+  "key": "home.reviews_list",
+  "type": "list",
+  "label": "Відгуки гостей",
   "pages": [
    "index.html"
   ],
   "area": "home.secreviews",
   "section": "secreviews",
-  "tag": "p",
-  "what": "Текст",
-  "label": "Текст: «Писали ввечері в п'ятницю, чи є місце на суботу – відповіли за 10 хвили…",
-  "max_len": 160,
-  "tokens": []
- },
- {
-  "key": "home.secreviews.div_1",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secreviews",
-  "section": "secreviews",
-  "tag": "div",
-  "what": "Напис",
-  "label": "Напис: О",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.secreviews.b_1",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secreviews",
-  "section": "secreviews",
-  "tag": "b",
-  "what": "Напис",
-  "label": "Напис: Оксана",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.secreviews.span_1",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secreviews",
-  "section": "secreviews",
-  "tag": "span",
-  "what": "Напис",
-  "label": "Напис: святкували річницю",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.secreviews.p_3",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secreviews",
-  "section": "secreviews",
-  "tag": "p",
-  "what": "Текст",
-  "label": "Текст: «Боялися, що поруч будуть інші хатинки з чужими голосами ввечері. Тут ді…",
-  "max_len": 140,
-  "tokens": []
- },
- {
-  "key": "home.secreviews.div_2",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secreviews",
-  "section": "secreviews",
-  "tag": "div",
-  "what": "Напис",
-  "label": "Напис: Т",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.secreviews.b_2",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secreviews",
-  "section": "secreviews",
-  "tag": "b",
-  "what": "Напис",
-  "label": "Напис: Тарас",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.secreviews.span_2",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secreviews",
-  "section": "secreviews",
-  "tag": "span",
-  "what": "Напис",
-  "label": "Напис: компанія друзів",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.secreviews.p_4",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secreviews",
-  "section": "secreviews",
-  "tag": "p",
-  "what": "Текст",
-  "label": "Текст: «Фото на сайті оновлені буквально того ж тижня – сніг на терасі був той…",
-  "max_len": 140,
-  "tokens": []
- },
- {
-  "key": "home.secreviews.div_3",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secreviews",
-  "section": "secreviews",
-  "tag": "div",
-  "what": "Напис",
-  "label": "Напис: М",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.secreviews.b_3",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secreviews",
-  "section": "secreviews",
-  "tag": "b",
-  "what": "Напис",
-  "label": "Напис: Марина",
-  "max_len": 60,
-  "tokens": []
+  "tokens": [],
+  "min_items": 1,
+  "max_items": 12,
+  "item_schema": [
+   {
+    "key": "text",
+    "label": "Відгук",
+    "type": "text",
+    "required": true,
+    "max_len": 600,
+    "multiline": false
+   },
+   {
+    "key": "name",
+    "label": "Ім'я",
+    "type": "text",
+    "required": true,
+    "max_len": 160
+   },
+   {
+    "key": "note",
+    "label": "Примітка",
+    "type": "text",
+    "required": false,
+    "max_len": 160
+   }
+  ]
  },
  {
   "key": "home.faq.h2_1",
@@ -2847,212 +2741,34 @@
   "tokens": []
  },
  {
-  "key": "home.faq.summary_1",
+  "key": "home.faq_list",
+  "type": "list",
+  "label": "Питання й відповіді",
   "pages": [
    "index.html"
   ],
   "area": "home.faq",
   "section": "faq",
-  "tag": "summary",
-  "what": "Запитання",
-  "label": "Запитання: Що якщо я передумаю?",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.faq.p_1",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.faq",
-  "section": "faq",
-  "tag": "p",
-  "what": "Текст",
-  "label": "Текст: За 7+ днів до заїзду – повне повернення завдатку. За 3–6 днів – 50%. Мен…",
-  "max_len": 170,
-  "tokens": []
- },
- {
-  "key": "home.faq.summary_2",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.faq",
-  "section": "faq",
-  "tag": "summary",
-  "what": "Запитання",
-  "label": "Запитання: Чи можна з твариною?",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.faq.p_2",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.faq",
-  "section": "faq",
-  "tag": "p",
-  "what": "Текст",
-  "label": "Текст: Так, у всіх трьох хатинках, за доплату 300 грн/ніч.",
-  "max_len": 80,
-  "tokens": []
- },
- {
-  "key": "home.faq.summary_3",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.faq",
-  "section": "faq",
-  "tag": "summary",
-  "what": "Запитання",
-  "label": "Запитання: Чи працює чан, якщо йде дощ?",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.faq.p_3",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.faq",
-  "section": "faq",
-  "tag": "p",
-  "what": "Текст",
-  "label": "Текст: Так, чан і сауна під накриттям – дощ не заважає.",
-  "max_len": 80,
-  "tokens": []
- },
- {
-  "key": "home.faq.summary_4",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.faq",
-  "section": "faq",
-  "tag": "summary",
-  "what": "Запитання",
-  "label": "Запитання: Наскільки приватно між хатинками?",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.faq.p_4",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.faq",
-  "section": "faq",
-  "tag": "p",
-  "what": "Текст",
-  "label": "Текст: 150–220 метрів лісу й рельєфу – сусідню не видно і не чутно.",
-  "max_len": 90,
-  "tokens": []
- },
- {
-  "key": "home.faq.summary_5",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.faq",
-  "section": "faq",
-  "tag": "summary",
-  "what": "Запитання",
-  "label": "Запитання: Яка дорога взимку?",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.faq.p_5",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.faq",
-  "section": "faq",
-  "tag": "p",
-  "what": "Текст",
-  "label": "Текст: Останні 300 м – лісова ґрунтовка, розчищаємо трактором. Позашляховик або…",
-  "max_len": 140,
-  "tokens": []
- },
- {
-  "key": "home.faq.summary_6",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.faq",
-  "section": "faq",
-  "tag": "summary",
-  "what": "Запитання",
-  "label": "Запитання: Чи є Wi-Fi у лісі?",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.faq.p_6",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.faq",
-  "section": "faq",
-  "tag": "p",
-  "what": "Текст",
-  "label": "Текст: Так, Starlink у кожній хатинці.",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.faq.summary_7",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.faq",
-  "section": "faq",
-  "tag": "summary",
-  "what": "Запитання",
-  "label": "Запитання: Що входить у ціну?",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.faq.p_7",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.faq",
-  "section": "faq",
-  "tag": "p",
-  "what": "Текст",
-  "label": "Текст: Чан, сауна, дрова, Wi-Fi, парковка, білизна, прибирання.",
-  "max_len": 90,
-  "tokens": []
- },
- {
-  "key": "home.faq.summary_8",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.faq",
-  "section": "faq",
-  "tag": "summary",
-  "what": "Запитання",
-  "label": "Запитання: Хто зустрічає на заїзді?",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.faq.p_8",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.faq",
-  "section": "faq",
-  "tag": "p",
-  "what": "Текст",
-  "label": "Текст: Господарі – подружжя, яке власноруч приймає гостей.",
-  "max_len": 80,
-  "tokens": []
+  "tokens": [],
+  "min_items": 1,
+  "max_items": 20,
+  "item_schema": [
+   {
+    "key": "question",
+    "label": "Питання",
+    "type": "text",
+    "required": true,
+    "max_len": 160
+   },
+   {
+    "key": "answer",
+    "label": "Відповідь",
+    "type": "text",
+    "required": true,
+    "max_len": 600,
+    "multiline": false
+   }
+  ]
  },
  {
   "key": "home.secfinal.h2_1",
