@@ -928,7 +928,7 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
     <p>{{t:home.page.p_1}}</p>
     <h4>{{t:home.page.h4_1}}</h4><p>{{t:home.page.p_2}}</p>
     <h4>{{t:home.page.h4_2}}</h4><p>{{t:home.page.p_3}}</p>
-    <h4>{{t:home.page.h4_3}}</h4><p>{{t:home.page.p_4}}</p>
+    {{show:settings.ga4}}<p>Після вашої згоди сайт вмикає Google Analytics: Google отримує дані про відвідування, щоб ми могли їх рахувати.</p>{{/show}}{{show:settings.pixel}}<p>Після вашої згоди сайт вмикає Meta Pixel: компанія Meta отримує дані про відвідування, щоб ми могли оцінювати й налаштовувати рекламу.</p>{{/show}}{{show:settings.plerdy_code}}{{show:settings.plerdy_user}}<p>Після вашої згоди сайт вмикає Plerdy: сервіс записує дії на сторінках (кліки, прокручування, перебіг візиту), щоб ми могли зробити сайт зручнішим.</p>{{/show}}{{/show}}<h4>{{t:home.page.h4_3}}</h4><p>{{t:home.page.p_4}}</p>
   </div>
 </div>
 
@@ -1390,5 +1390,5 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
 })();
 </script>
 <script type="module" src="js/lead.js"></script>
-{{show:home.banner_on}}<script src="js/banner.js" defer></script>{{/show}}</body>
+{{show:home.banner_on}}<script src="js/banner.js" defer></script>{{/show}}{{show:settings.ga4}}<script src="js/counters.js" defer data-consent-key="plaiipara_cookie_choice" data-consent-value="all" data-consent-button="cookieAccept" data-ga4="{{a:settings.ga4}}"></script>{{/show}}{{show:settings.pixel}}<script src="js/counters.js" defer data-consent-key="plaiipara_cookie_choice" data-consent-value="all" data-consent-button="cookieAccept" data-pixel="{{a:settings.pixel}}"></script>{{/show}}{{show:settings.plerdy_code}}{{show:settings.plerdy_user}}<script src="js/counters.js" defer data-consent-key="plaiipara_cookie_choice" data-consent-value="all" data-consent-button="cookieAccept" data-plerdy="{{a:settings.plerdy_code}}" data-plerdy-user="{{a:settings.plerdy_user}}"></script>{{/show}}{{/show}}</body>
 </html>

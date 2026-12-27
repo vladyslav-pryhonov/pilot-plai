@@ -248,9 +248,23 @@ export function applyShow(template, values) {
   return out + template.slice(at);
 }
 
+// Номери сервісів (поля зі зразком) збірка звіряє ще раз: чужий рядок на сторінку не потрапить. Пара заповнюється
+// лише разом. Текст помилки бачить власник у кабінеті.
+function checkNumbers(fields, values) {
+  for (const f of fields) {
+    const value = f.pattern ? values[f.key] : null;
+    if (value === null || value === undefined || value === '') continue;
+    if (typeof value !== 'string' || !new RegExp(`^(?:${f.pattern})$`).test(value)) throw new Error(`«${f.label}»: неправильний номер`);
+    if (f.together && !values[f.together]) throw new Error(`«${f.label}»: працює лише разом із другим номером. Впишіть обидва або приберіть обидва.`);
+  }
+}
+
 export function renderPage(source, fields, own, sources = {}) {
   const byKey = new Map(fields.map((f) => [f.key, f]));
   const values = linkedValues(fields, own);
+  // порожнє необов'язкове поле база в документ не кладе зовсім: для збірки це порожній рядок
+  for (const f of fields) if (f.required === false && f.type !== 'list' && (values[f.key] ?? null) === null) values[f.key] = '';
+  checkNumbers(fields, values);
   const template = applyShow(source, values);
   // шаблон ділиться на звичайні шматки й списки: вставлене з пунктів удруге не читається
   const parts = template.split(EACH);

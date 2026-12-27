@@ -285,5 +285,5 @@ footer{background:var(--dusk-deep);color:#C7BBA4;padding:56px 0 26px;border-top:
   });
 })();
 </script>
-{{show:home.banner_on}}<script src="js/banner.js" defer></script>{{/show}}</body>
+{{show:home.banner_on}}<script src="js/banner.js" defer></script>{{/show}}{{show:settings.ga4}}<script src="js/counters.js" defer data-consent-key="plaiipara_cookie_choice" data-consent-value="all" data-consent-button="cookieAccept" data-ga4="{{a:settings.ga4}}"></script>{{/show}}{{show:settings.pixel}}<script src="js/counters.js" defer data-consent-key="plaiipara_cookie_choice" data-consent-value="all" data-consent-button="cookieAccept" data-pixel="{{a:settings.pixel}}"></script>{{/show}}{{show:settings.plerdy_code}}{{show:settings.plerdy_user}}<script src="js/counters.js" defer data-consent-key="plaiipara_cookie_choice" data-consent-value="all" data-consent-button="cookieAccept" data-plerdy="{{a:settings.plerdy_code}}" data-plerdy-user="{{a:settings.plerdy_user}}"></script>{{/show}}{{/show}}</body>
 </html>

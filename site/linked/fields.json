@@ -4610,5 +4610,115 @@
   "section": "faq",
   "tokens": [],
   "example": "Показано / Сховано"
+ },
+ {
+  "key": "settings.ga4",
+  "label": "Google Analytics",
+  "pattern": "G-[A-Z0-9]{6,12}",
+  "max_len": 14,
+  "example": "G-AB12CD34EF",
+  "help": "Google Analytics, «Потоки даних», «Ідентифікатор вимірювання». Порожнє: вимкнено. Після ввімкнення перевірте в політиці речення про третіх осіб і текст банера про cookie.",
+  "type": "token",
+  "required": false,
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.settings",
+  "section": "settings",
+  "title": "Аналітика й реклама",
+  "tokens": [],
+  "group": {
+   "key": "shared_settings",
+   "label": "Аналітика й реклама",
+   "write_cap": "settings.edit",
+   "category": "shared"
+  }
+ },
+ {
+  "key": "settings.pixel",
+  "label": "Meta Pixel",
+  "pattern": "[0-9]{10,20}",
+  "max_len": 20,
+  "example": "123456789012345",
+  "help": "Meta Events Manager, «Ідентифікатор набору даних»: лише цифри. Порожнє: вимкнено. Після ввімкнення перевірте в політиці речення про третіх осіб і текст банера про cookie.",
+  "type": "token",
+  "required": false,
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.settings",
+  "section": "settings",
+  "title": "Аналітика й реклама",
+  "tokens": [],
+  "group": {
+   "key": "shared_settings",
+   "label": "Аналітика й реклама",
+   "write_cap": "settings.edit",
+   "category": "shared"
+  }
+ },
+ {
+  "key": "settings.plerdy_code",
+  "label": "Plerdy: код сайту",
+  "pattern": "[0-9a-f]{32}",
+  "max_len": 32,
+  "example": "0123456789abcdef0123456789abcdef",
+  "together": "settings.plerdy_user",
+  "help": "У коді встановлення Plerdy це _site_hash_code. Працює лише разом із номером користувача.",
+  "type": "token",
+  "required": false,
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.settings",
+  "section": "settings",
+  "title": "Аналітика й реклама",
+  "tokens": [],
+  "group": {
+   "key": "shared_settings",
+   "label": "Аналітика й реклама",
+   "write_cap": "settings.edit",
+   "category": "shared"
+  }
+ },
+ {
+  "key": "settings.plerdy_user",
+  "label": "Plerdy: номер користувача",
+  "pattern": "[0-9]{1,10}",
+  "max_len": 10,
+  "example": "12345",
+  "together": "settings.plerdy_code",
+  "help": "У тому самому коді це _suid. Plerdy записує дії гостей на сторінках. Після ввімкнення перевірте в політиці речення про третіх осіб і текст банера про cookie.",
+  "type": "token",
+  "required": false,
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "shared.settings",
+  "section": "settings",
+  "title": "Аналітика й реклама",
+  "tokens": [],
+  "group": {
+   "key": "shared_settings",
+   "label": "Аналітика й реклама",
+   "write_cap": "settings.edit",
+   "category": "shared"
+  }
  }
 ]
