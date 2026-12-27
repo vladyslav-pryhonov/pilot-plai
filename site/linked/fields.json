@@ -1917,69 +1917,26 @@
   "tokens": []
  },
  {
-  "key": "home.secincluded.li_1",
+  "key": "home.included_list",
+  "type": "list",
+  "label": "Входить у вартість",
   "pages": [
    "index.html"
   ],
   "area": "home.secincluded",
   "section": "secincluded",
-  "tag": "li",
-  "what": "Пункт списку",
-  "label": "Пункт списку: Чан і сауна, дрова для обох",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.secincluded.li_2",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secincluded",
-  "section": "secincluded",
-  "tag": "li",
-  "what": "Пункт списку",
-  "label": "Пункт списку: Wi-Fi через Starlink",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.secincluded.li_3",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secincluded",
-  "section": "secincluded",
-  "tag": "li",
-  "what": "Пункт списку",
-  "label": "Пункт списку: Парковка",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.secincluded.li_4",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secincluded",
-  "section": "secincluded",
-  "tag": "li",
-  "what": "Пункт списку",
-  "label": "Пункт списку: Постільна білизна і рушники",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.secincluded.li_5",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secincluded",
-  "section": "secincluded",
-  "tag": "li",
-  "what": "Пункт списку",
-  "label": "Пункт списку: Прибирання",
-  "max_len": 60,
-  "tokens": []
+  "tokens": [],
+  "min_items": 1,
+  "max_items": 10,
+  "item_schema": [
+   {
+    "key": "text",
+    "label": "Що входить",
+    "type": "text",
+    "required": true,
+    "max_len": 80
+   }
+  ]
  },
  {
   "key": "home.secincluded.h3_2",
@@ -2164,134 +2121,41 @@
   "tokens": []
  },
  {
-  "key": "home.secwhy.b_1",
+  "key": "home.why_list",
+  "type": "list",
+  "label": "Чому гості обирають нас",
   "pages": [
    "index.html"
   ],
   "area": "home.secwhy",
   "section": "secwhy",
-  "tag": "b",
-  "what": "Напис",
-  "label": "Напис: Лише 3 хатинки на весь ліс",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.secwhy.span_1",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secwhy",
-  "section": "secwhy",
-  "tag": "span",
-  "what": "Напис",
-  "label": "Напис: Кожна на своїй галявині.",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.secwhy.b_2",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secwhy",
-  "section": "secwhy",
-  "tag": "b",
-  "what": "Напис",
-  "label": "Напис: Приймаємо самі, без рецепції",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.secwhy.span_2",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secwhy",
-  "section": "secwhy",
-  "tag": "span",
-  "what": "Напис",
-  "label": "Напис: Дрова, чан, сауна – усе робимо ми.",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.secwhy.b_3",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secwhy",
-  "section": "secwhy",
-  "tag": "b",
-  "what": "Напис",
-  "label": "Напис: Фото оновлюємо щотижня",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.secwhy.span_3",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secwhy",
-  "section": "secwhy",
-  "tag": "span",
-  "what": "Напис",
-  "label": "Напис: Бачите ліс таким, яким він є зараз.",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.secwhy.b_4",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secwhy",
-  "section": "secwhy",
-  "tag": "b",
-  "what": "Напис",
-  "label": "Напис: Стабільний Wi-Fi у лісі",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.secwhy.span_4",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secwhy",
-  "section": "secwhy",
-  "tag": "span",
-  "what": "Напис",
-  "label": "Напис: Starlink у кожній хатинці.",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.secwhy.b_5",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secwhy",
-  "section": "secwhy",
-  "tag": "b",
-  "what": "Напис",
-  "label": "Напис: Умови скасування",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.secwhy.span_5",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.secwhy",
-  "section": "secwhy",
-  "tag": "span",
-  "what": "Напис",
-  "label": "Напис: Повне повернення за 7+ днів.",
-  "max_len": 60,
-  "tokens": []
+  "tokens": [],
+  "min_items": 1,
+  "max_items": 8,
+  "item_schema": [
+   {
+    "key": "icon",
+    "label": "Значок",
+    "type": "token",
+    "required": false,
+    "max_len": 20,
+    "pattern": "check|pine|house|camera|wifi|terms"
+   },
+   {
+    "key": "title",
+    "label": "Заголовок",
+    "type": "text",
+    "required": true,
+    "max_len": 60
+   },
+   {
+    "key": "text",
+    "label": "Пояснення",
+    "type": "text",
+    "required": true,
+    "max_len": 120
+   }
+  ]
  },
  {
   "key": "home.seccheckin.h2_1",
@@ -2307,165 +2171,33 @@
   "tokens": []
  },
  {
-  "key": "home.seccheckin.div_1",
+  "key": "home.steps_list",
+  "type": "list",
+  "label": "Кроки заїзду",
   "pages": [
    "index.html"
   ],
   "area": "home.seccheckin",
   "section": "seccheckin",
-  "tag": "div",
-  "what": "Напис",
-  "label": "Напис: 01",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.seccheckin.b_1",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.seccheckin",
-  "section": "seccheckin",
-  "tag": "b",
-  "what": "Напис",
-  "label": "Напис: Дати й опції",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.seccheckin.p_1",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.seccheckin",
-  "section": "seccheckin",
-  "tag": "p",
-  "what": "Текст",
-  "label": "Текст: Календар одразу показує суму.",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.seccheckin.div_2",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.seccheckin",
-  "section": "seccheckin",
-  "tag": "div",
-  "what": "Напис",
-  "label": "Напис: 02",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.seccheckin.b_2",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.seccheckin",
-  "section": "seccheckin",
-  "tag": "b",
-  "what": "Напис",
-  "label": "Напис: Завдаток 30%",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.seccheckin.p_2",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.seccheckin",
-  "section": "seccheckin",
-  "tag": "p",
-  "what": "Текст",
-  "label": "Текст: LiqPay, посилання в Telegram.",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.seccheckin.div_3",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.seccheckin",
-  "section": "seccheckin",
-  "tag": "div",
-  "what": "Напис",
-  "label": "Напис: 03",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.seccheckin.b_3",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.seccheckin",
-  "section": "seccheckin",
-  "tag": "b",
-  "what": "Напис",
-  "label": "Напис: Підтвердження",
-  "max_len": 60,
-  "tokens": [
+  "tokens": [],
+  "min_items": 2,
+  "max_items": 6,
+  "item_schema": [
    {
-    "n": 1,
-    "open": "&shy;"
+    "key": "title",
+    "label": "Назва кроку",
+    "type": "text",
+    "required": true,
+    "max_len": 40
+   },
+   {
+    "key": "text",
+    "label": "Пояснення",
+    "type": "text",
+    "required": true,
+    "max_len": 90
    }
   ]
- },
- {
-  "key": "home.seccheckin.p_3",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.seccheckin",
-  "section": "seccheckin",
-  "tag": "p",
-  "what": "Текст",
-  "label": "Текст: Статус міняється одразу.",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.seccheckin.div_4",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.seccheckin",
-  "section": "seccheckin",
-  "tag": "div",
-  "what": "Напис",
-  "label": "Напис: 04",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.seccheckin.b_4",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.seccheckin",
-  "section": "seccheckin",
-  "tag": "b",
-  "what": "Напис",
-  "label": "Напис: Гарячий чан",
-  "max_len": 60,
-  "tokens": []
- },
- {
-  "key": "home.seccheckin.p_4",
-  "pages": [
-   "index.html"
-  ],
-  "area": "home.seccheckin",
-  "section": "seccheckin",
-  "tag": "p",
-  "what": "Текст",
-  "label": "Текст: Топимо під ваш час.",
-  "max_len": 60,
-  "tokens": []
  },
  {
   "key": "home.seccheckin.h3_1",

@@ -18,7 +18,7 @@ export const REF = /\{((?:price|terms|contacts|plan)(?:\.[a-z0-9_]+)+)(?:\|([a-z
 export const KEPT = /\{=([^{}]{1,200})\}/g;
 const PART = new RegExp(`${KEPT.source}|${REF.source}`, 'g');
 
-const escapeText = (value) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\u00a0/g, '&nbsp;');
+const escapeText = (value) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\u00a0/g, '&nbsp;').replace(/\u00ad/g, '&shy;');
 const escapeAttr = (value) => escapeText(value).replace(/"/g, '&quot;');
 // «<» у JSON-LD записуємо як \u003c, щоб «</script>» у тексті не закрило скрипт.
 const escapeJson = (value) => JSON.stringify(value).replace(/</g, '\\u003c');
@@ -184,13 +184,24 @@ function linkedValues(fields, values) {
 
 // ---------- списки: відгуки, питання (spec/SPEC-lists.md) ----------
 // {{each:ключ}}перший пункт{{rest}}решта{{sep}}проміжок{{/each}}. Усередині пункту: {{i:поле}} текст, {{ij:поле}} рядок
-// JSON-LD, {{letter:поле}} перша літера, {{opt:поле}}…{{/opt}} частина, якої нема без значення.
+// JSON-LD, {{letter:поле}} перша літера, {{opt:поле}}…{{/opt}} частина, якої нема без значення, {{number:2}} номер
+// пункту за місцем, {{pick:поле}}{{=назва}}…{{/pick}} один із шматків шаблону за назвою (перший типовий).
 const EACH = /\{\{each:([a-z0-9_.]+)\}\}([\s\S]*?)\{\{\/each\}\}/g;
-const PIECE = /\{\{opt:([a-z0-9_]+)\}\}([\s\S]*?)\{\{\/opt\}\}|\{\{(i|ij|letter):([a-z0-9_]+)\}\}/g;
+const PIECE = /\{\{opt:([a-z0-9_]+)\}\}([\s\S]*?)\{\{\/opt\}\}|\{\{(i|ij|letter):([a-z0-9_]+)\}\}|\{\{number:([1-9])\}\}|\{\{pick:([a-z0-9_]+)\}\}([\s\S]*?)\{\{\/pick\}\}/g;
 
-function renderItem(template, item, sources) {
-  return template.replace(PIECE, (all, optional, inner, kind, field) => {
-    if (optional) return item[optional] ? renderItem(inner, item, sources) : '';
+// Значення вибирає лише назву з тих, що вже є в шаблоні: саме воно на сторінку не потрапляє.
+function pickPiece(value, choices) {
+  const [, ...parts] = choices.split(/\{\{=([a-z0-9_]+)\}\}/);
+  const wanted = value || parts[0];
+  for (let i = 0; i < parts.length; i += 2) if (parts[i] === wanted) return parts[i + 1];
+  throw new Error(`Пункт списку: такого значка нема («${String(wanted).slice(0, 30)}»)`);
+}
+
+function renderItem(template, item, sources, index) {
+  return template.replace(PIECE, (all, optional, inner, kind, field, width, picked, choices) => {
+    if (optional) return item[optional] ? renderItem(inner, item, sources, index) : '';
+    if (width) return String(index + 1).padStart(Number(width), '0');
+    if (picked) return pickPiece(item[picked], choices);
     const value = item[field] ?? '';
     if (typeof value !== 'string') throw new Error(`Пункт списку: «${field}» не текст`);
     if (kind === 'ij') return escapeJson(resolve(value, sources));
@@ -204,7 +215,7 @@ function renderList(key, body, values, sources) {
   if (!Array.isArray(list)) throw new Error(`Немає значення для списку ${key}`);
   const [shapes, sep = ''] = body.split('{{sep}}');
   const [first, rest = first] = shapes.split('{{rest}}');
-  return list.map((item, i) => renderItem(i ? rest : first, item, sources)).join(sep);
+  return list.map((item, i) => renderItem(i ? rest : first, item, sources, i)).join(sep);
 }
 
 // ---------- показати чи сховати (spec/SPEC-blocks.md) ----------
