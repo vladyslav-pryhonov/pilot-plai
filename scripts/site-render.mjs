@@ -14,6 +14,10 @@ const MARK = /\{\{([tajvqnloms]):([a-z0-9_.]+)(?:\|([a-z0-9-]+))?\}\}/g;
 const TOKEN = /\{(\/?)(\d+)(\/?)\}/g;
 export const REF = /\{((?:price|terms|contacts|plan)(?:\.[a-z0-9_]+)+)(?:\|([a-z-]+))?\}/g;
 
+// «Це інша сума» (spec/SPEC-studio-finish.md): людина сказала, що тут не наше значення. На сайт іде сам текст.
+export const KEPT = /\{=([^{}]{1,200})\}/g;
+const PART = new RegExp(`${KEPT.source}|${REF.source}`, 'g');
+
 const escapeText = (value) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\u00a0/g, '&nbsp;');
 const escapeAttr = (value) => escapeText(value).replace(/"/g, '&quot;');
 // «<» у JSON-LD записуємо як \u003c, щоб «</script>» у тексті не закрило скрипт.
@@ -106,8 +110,8 @@ export function sourcesFrom(values) {
 function literal(text, sources, escape) {
   let out = '';
   let at = 0;
-  for (const m of text.matchAll(REF)) {
-    out += escape(text.slice(at, m.index)) + escape(formatRef(m[1], m[2] ?? '', sources));
+  for (const m of text.matchAll(PART)) {
+    out += escape(text.slice(at, m.index)) + escape(m[1] ?? formatRef(m[2], m[3] ?? '', sources));
     at = m.index + m[0].length;
   }
   return out + escape(text.slice(at));

@@ -11,7 +11,7 @@ import { checkPages, listSite } from './live-files.mjs';
 import { planMedia } from './media-build.mjs';
 import { missingImages, siteSources } from './og-cards.mjs';
 import { findSecrets } from './secrets-check.mjs';
-import { formatRef, renderPage, sourcesFrom, withSame } from './site-render.mjs';
+import { formatRef, KEPT, renderPage, sourcesFrom, withSame } from './site-render.mjs';
 
 const here = new URL('../', import.meta.url);
 const read = (root, path) => readFileSync(new URL(path, root), 'utf8');
@@ -61,6 +61,9 @@ export function staleValues(files, values, live, currency = '$') {
   return found;
 }
 
+// Лишене людиною як є («інша сума») перевірці старих значень не показуємо: замість нього крапка, щоб сусіди не злиплись.
+export const withoutKept = (values) => Object.fromEntries(Object.entries(values).map(([key, v]) => [key, typeof v === 'string' ? v.replace(KEPT, '·') : v]));
+
 // Налаштування сайту клієнта (site/publish.json): де він живе. Підшлях (/pilot-site) і своя адреса переписуються
 // в готових файлах, шаблони лишаються тими самими. Без налаштування сайт збирається для кореня, як є.
 export function placeSite(text, { base = '', sourceOrigin, origin } = {}) {
@@ -86,15 +89,20 @@ export function buildPages(root, payload, { noindex = false, place = null, curre
   const { values } = payload;
   const chosen = Object.fromEntries(Object.entries(values).filter(([k, v]) => k.startsWith('photo.') && v !== null).map(([k, v]) => [k.slice(6), v]));
   const sources = siteSources(json(root, 'site/media.json'), json(root, 'site/og.json'), sourcesFrom(values), chosen);
-  const files = new Map();
-  for (const file of templates(root, 'site/linked/templates/')) {
-    let template = read(root, file);
-    if (noindex) template = template.replace(/<head>/, '<head>\n<meta name="robots" content="noindex, nofollow">');
-    files.set(file.slice('site/linked/templates/'.length), renderPage(template, fields, values, sources));
-  }
-  // є не в кожного сайту: у того, чиї скрипти стоять прямо в сторінках, цих файлів нема
-  for (const file of EXTRA.filter((name) => existsSync(new URL(`site/linked/${name}`, root)))) files.set(file, renderPage(read(root, `site/linked/${file}`), [], {}, sources));
-  const stale = staleValues(files, values, payload.live, currency);
+  const render = (shown) => {
+    const files = new Map();
+    for (const file of templates(root, 'site/linked/templates/')) {
+      let template = read(root, file);
+      if (noindex) template = template.replace(/<head>/, '<head>\n<meta name="robots" content="noindex, nofollow">');
+      files.set(file.slice('site/linked/templates/'.length), renderPage(template, fields, shown, sources));
+    }
+    // є не в кожного сайту: у того, чиї скрипти стоять прямо в сторінках, цих файлів нема
+    for (const file of EXTRA.filter((name) => existsSync(new URL(`site/linked/${name}`, root)))) files.set(file, renderPage(read(root, `site/linked/${file}`), [], {}, sources));
+    return files;
+  };
+  const files = render(values);
+  const hidden = withoutKept(values);
+  const stale = staleValues(Object.keys(values).some((key) => hidden[key] !== values[key]) ? render(hidden) : files, values, payload.live, currency);
   if (stale.length) fail(`Лишились старі значення: ${stale.slice(0, 5).map((s) => `${s.value} (${s.page})`).join(', ')}`);
   return place ? new Map([...files].map(([name, text]) => [name, placeSite(text, place)])) : files;
 }
