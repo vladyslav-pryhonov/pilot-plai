@@ -207,9 +207,40 @@ function renderList(key, body, values, sources) {
   return list.map((item, i) => renderItem(i ? rest : first, item, sources)).join(sep);
 }
 
-export function renderPage(template, fields, own, sources = {}) {
+// ---------- показати чи сховати (spec/SPEC-blocks.md) ----------
+// {{show:ключ}}…{{/show}}: шматок є, коли значення «так» або непорожній текст. Обробляється на самому шаблоні, ще
+// до підстановки, тож мітки в тексті людини нічого не ховають. Мітки можуть вкладатись.
+const SHOW = /\{\{show:([a-z0-9_.]+)\}\}|\{\{\/show\}\}/g;
+export function applyShow(template, values) {
+  const open = [];
+  let out = '';
+  let at = 0;
+  let hidden = 0;                                                   // скільки вкладених рівнів сховано
+  for (const m of template.matchAll(SHOW)) {
+    if (!hidden) out += template.slice(at, m.index);
+    at = m.index + m[0].length;
+    if (m[1] === undefined) {
+      if (!open.length) throw new Error('Мітка {{/show}} зайва');
+      if (open.pop()) hidden--;
+      continue;
+    }
+    let off = false;
+    if (!hidden) {
+      const value = values[m[1]];
+      if (typeof value !== 'boolean' && typeof value !== 'string') throw new Error(`Немає значення для показу ${m[1]}`);
+      off = value === false || value === '';
+    }
+    open.push(off || hidden > 0);
+    if (off || hidden) hidden++;
+  }
+  if (open.length) throw new Error('Мітка {{show:…}} не закрита');
+  return out + template.slice(at);
+}
+
+export function renderPage(source, fields, own, sources = {}) {
   const byKey = new Map(fields.map((f) => [f.key, f]));
   const values = linkedValues(fields, own);
+  const template = applyShow(source, values);
   // шаблон ділиться на звичайні шматки й списки: вставлене з пунктів удруге не читається
   const parts = template.split(EACH);
   let out = renderPart(parts[0]);

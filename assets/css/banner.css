@@ -1,0 +1,18 @@
+/* Оголошення-вивіска під шапкою (spec/SPEC-blocks.md). Кольори беруться зі змінних сайту, з запасними значеннями. */
+.site-banner {
+  position: absolute; top: var(--header-h, 0px); left: 50%; transform: translateX(-50%); z-index: 40;
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .35rem .8rem;
+  box-sizing: border-box; width: max-content; max-width: calc(100% - 1.5rem); margin-top: -1px; padding: .65rem 1.8rem .8rem;
+  font-size: .95rem; font-weight: 600; line-height: 1.35; text-align: center;
+  color: var(--banner-ink, var(--paper, #f0e8d6)); background: var(--banner-bg, var(--dusk-deep, #141b13));
+  clip-path: polygon(0 0, 100% 0, calc(100% - var(--cut, 14px)) 100%, var(--cut, 14px) 100%);
+}
+.site-banner::before { content: ""; flex: none; width: 11px; height: 11px; background: var(--banner-accent, var(--amber, #dda23f)); clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+.site-banner--pine::before { width: 16px; height: 19px; clip-path: polygon(50% 0, 83% 40%, 66% 40%, 100% 75%, 61% 75%, 61% 100%, 39% 100%, 39% 75%, 0 75%, 34% 40%, 17% 40%); }
+.site-banner__text { margin: 0; overflow-wrap: anywhere; }
+.site-banner__go { color: var(--banner-accent, var(--amber, #dda23f)); font-weight: 700; text-underline-offset: 4px; white-space: nowrap; }
+.site-banner__go:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media (max-width: 640px) {
+  .site-banner { width: calc(100% - 1.5rem); padding-inline: 1.4rem; }
+  .site-banner::before { display: none; }
+}

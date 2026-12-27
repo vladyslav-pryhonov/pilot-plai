@@ -460,9 +460,9 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
     </a>
     <nav class="primary" aria-label="{{a:shared.header.aria_2}}">
       <a href="#cabins">{{t:shared.header.a_1}}</a>
-      <a href="#gallery">{{t:shared.header.a_2}}</a>
-      <a href="#reviews">{{t:shared.header.a_3}}</a>
-      <a href="#faq">{{t:shared.header.a_4}}</a>
+      {{show:home.show_gallery}}<a href="#gallery">{{t:shared.header.a_2}}</a>{{/show}}
+      {{show:home.show_reviews}}<a href="#reviews">{{t:shared.header.a_3}}</a>{{/show}}
+      {{show:home.show_faq}}<a href="#faq">{{t:shared.header.a_4}}</a>{{/show}}
       <a href="contacts.html">{{t:shared.header.a_5}}</a>
     </nav>
     <div class="head-actions">
@@ -480,10 +480,10 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
     </div>
   </div>
   <div id="mobileNav">
-    <a href="#cabins">{{t:shared.header.a_1}}</a><a href="#gallery">{{t:shared.header.a_2}}</a><a href="#reviews">{{t:shared.header.a_3}}</a><a href="#faq">{{t:shared.header.a_4}}</a><a href="contacts.html">{{t:shared.header.a_5}}</a><a href="https://t.me/example_pilot" target="_blank" rel="noopener">{{t:shared.header.a_7}}</a>
+    <a href="#cabins">{{t:shared.header.a_1}}</a>{{show:home.show_gallery}}<a href="#gallery">{{t:shared.header.a_2}}</a>{{/show}}{{show:home.show_reviews}}<a href="#reviews">{{t:shared.header.a_3}}</a>{{/show}}{{show:home.show_faq}}<a href="#faq">{{t:shared.header.a_4}}</a>{{/show}}<a href="contacts.html">{{t:shared.header.a_5}}</a><a href="https://t.me/example_pilot" target="_blank" rel="noopener">{{t:shared.header.a_7}}</a>
     <a href="#booking" class="btn btn-primary btn-sm" style="margin-top:12px;text-align:center">{{t:shared.header.a_6}}</a>
   </div>
-</header>
+</header>{{show:home.banner_on}}<link rel="stylesheet" href="css/banner.css"><aside class="site-banner site-banner--pine" data-until="{{a:home.banner_until}}" aria-label="Оголошення"><p class="site-banner__text">{{t:home.banner_text}}</p>{{show:home.banner_button}}<a class="site-banner__go" href="#booking">{{t:home.banner_button}} →</a>{{/show}}</aside>{{/show}}
 
 <main id="hero">
 
@@ -655,7 +655,7 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
 </div>
 
 <!-- 4 · ПЛАВАЮЧА · ЩО ВХОДИТЬ -->
-<section class="float-section" style="--z:3" id="secIncluded" data-bg-group="forest">
+{{show:home.show_included}}<section class="float-section" style="--z:3" id="secIncluded" data-bg-group="forest">
   <div class="float-wrap">
     <div class="wrap">
       <div class="content-card">
@@ -685,9 +685,9 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
       </div>
     </div>
   </div>
-</section>
+</section>{{/show}}
 <!-- 5 · ПЛАВАЮЧА · ЧОМУ МИ -->
-<section class="float-section" style="--z:4" id="secWhy" data-bg-group="forest">
+{{show:home.show_why}}<section class="float-section" style="--z:4" id="secWhy" data-bg-group="forest">
   <div class="float-wrap">
     <div class="wrap">
       <div class="content-card">
@@ -710,7 +710,7 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
       </div>
     </div>
   </div>
-</section>
+</section>{{/show}}
 
 <!-- 6 · ПЛАВАЮЧА · ЗАЇЗД -->
 <section class="float-section" style="--z:5" id="secCheckin" data-bg-group="forest">
@@ -828,7 +828,7 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
 
 <!-- 8 · СУЦІЛЬНА · ГАЛЕРЕЯ -->
 <div class="solid-card" style="--z:7">
-  <section class="solid-block" id="gallery">
+  {{show:home.show_gallery}}<section class="solid-block" id="gallery">
     <div class="wrap">
       <div class="section-head fade-in"><h2>{{t:home.gallery.h2_1}}</h2><p>{{t:home.gallery.p_1}}</p></div>
       <div class="masonry fade-in">
@@ -846,11 +846,11 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
         <div><b>{{t:home.gallery.b_1}}</b><p>{{t:home.gallery.p_2}}</p></div>
       </div>
     </div>
-  </section>
+  </section>{{/show}}
 </div>
 
 <!-- 9 · ПЛАВАЮЧА · ВІДГУКИ -->
-<section class="float-section" style="--z:8" id="secReviews" data-bg-group="reviews">
+{{show:home.show_reviews}}<section class="float-section" style="--z:8" id="secReviews" data-bg-group="reviews">
   <div class="float-wrap">
     <div class="wrap">
       <div class="content-card">
@@ -866,11 +866,11 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
       </div>
     </div>
   </div>
-</section>
+</section>{{/show}}
 
 <!-- 10 · СУЦІЛЬНА · FAQ -->
 <div class="solid-card" style="--z:9">
-  <section class="solid-block" id="faq">
+  {{show:home.show_faq}}<section class="solid-block" id="faq">
     <div class="wrap">
       <div class="section-head fade-in"><h2>{{t:home.faq.h2_1}}</h2></div>
       <div class="faq-list fade-in">
@@ -878,7 +878,7 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
         {{/each}}
       </div>
     </div>
-  </section>
+  </section>{{/show}}
 </div>
 
 <!-- 11 · ПЛАВАЮЧА (без continuous transform) · ФІНАЛЬНИЙ CTA -->
@@ -914,7 +914,7 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
         </div>
       </div>
       <div class="footer-col"><h6>{{t:shared.footer.h6_1}}</h6><ul><li><a href="tel:+380000000000">+380 00 000 00 00</a></li><li><a href="https://t.me/example_pilot" target="_blank" rel="noopener">{{t:shared.footer.a_1}}</a></li><li><a href="https://instagram.com/example_pilot" target="_blank" rel="noopener">{{t:shared.footer.a_2}}</a></li></ul></div>
-      <div class="footer-col"><h6>{{t:shared.footer.h6_2}}</h6><ul><li><a href="#cabins">{{t:shared.footer.a_3}}</a></li><li><a href="#booking">{{t:shared.footer.a_4}}</a></li><li><a href="#faq">{{t:shared.footer.a_5}}</a></li><li><a href="contacts.html">{{t:shared.footer.h6_1}}</a></li></ul></div>
+      <div class="footer-col"><h6>{{t:shared.footer.h6_2}}</h6><ul><li><a href="#cabins">{{t:shared.footer.a_3}}</a></li><li><a href="#booking">{{t:shared.footer.a_4}}</a></li>{{show:home.show_faq}}<li><a href="#faq">{{t:shared.footer.a_5}}</a></li>{{/show}}<li><a href="contacts.html">{{t:shared.footer.h6_1}}</a></li></ul></div>
       <div class="footer-col"><h6>{{t:shared.footer.h6_3}}</h6><ul><li><button id="openPolicy" style="text-align:left">{{t:shared.footer.button_1}}</button></li><li><button id="openCookieSettings" style="text-align:left">{{t:home.footer.button_1}}</button></li></ul></div>
     </div>
     <div class="footer-bottom"><span>{{t:shared.footer.span_1}}</span><span>{{t:home.footer.span_1}}</span></div>
@@ -1398,5 +1398,5 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
 })();
 </script>
 <script type="module" src="js/lead.js"></script>
-</body>
+{{show:home.banner_on}}<script src="js/banner.js" defer></script>{{/show}}</body>
 </html>

@@ -1,5 +1,75 @@
 [
  {
+  "key": "home.banner_on",
+  "type": "bool",
+  "label": "Показувати оголошення",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "home.banner",
+  "section": "banner",
+  "title": "Оголошення зверху",
+  "tokens": [],
+  "example": "Увімкнено / Вимкнено"
+ },
+ {
+  "key": "home.banner_text",
+  "type": "text",
+  "label": "Текст оголошення",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "home.banner",
+  "section": "banner",
+  "title": "Оголошення зверху",
+  "tokens": [],
+  "max_len": 120,
+  "required": true
+ },
+ {
+  "key": "home.banner_button",
+  "type": "text",
+  "label": "Напис на кнопці, можна лишити порожнім",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "home.banner",
+  "section": "banner",
+  "title": "Оголошення зверху",
+  "tokens": [],
+  "max_len": 30,
+  "required": false
+ },
+ {
+  "key": "home.banner_until",
+  "type": "date",
+  "label": "Показувати до (включно)",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html"
+  ],
+  "area": "home.banner",
+  "section": "banner",
+  "title": "Оголошення зверху",
+  "tokens": [],
+  "required": true
+ },
+ {
   "key": "home.meta.meta_1",
   "pages": [
    "index.html"
@@ -4748,5 +4818,65 @@
   "label": "Текст: Точну точку й останні 300 м ґрунтовки надсилаємо в Telegram після підтве…",
   "max_len": 130,
   "tokens": []
+ },
+ {
+  "key": "home.show_included",
+  "type": "bool",
+  "label": "Розділ «Що входить у вартість»",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secincluded",
+  "section": "secincluded",
+  "tokens": [],
+  "example": "Показано / Сховано"
+ },
+ {
+  "key": "home.show_why",
+  "type": "bool",
+  "label": "Розділ «Чому гості обирають нас»",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secwhy",
+  "section": "secwhy",
+  "tokens": [],
+  "example": "Показано / Сховано"
+ },
+ {
+  "key": "home.show_gallery",
+  "type": "bool",
+  "label": "Розділ «Фото цього сезону»",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.gallery",
+  "section": "gallery",
+  "tokens": [],
+  "example": "Показано / Сховано"
+ },
+ {
+  "key": "home.show_reviews",
+  "type": "bool",
+  "label": "Розділ «Відгуки гостей»",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.secreviews",
+  "section": "secreviews",
+  "tokens": [],
+  "example": "Показано / Сховано"
+ },
+ {
+  "key": "home.show_faq",
+  "type": "bool",
+  "label": "Розділ «Питання й відповіді»",
+  "pages": [
+   "index.html"
+  ],
+  "area": "home.faq",
+  "section": "faq",
+  "tokens": [],
+  "example": "Показано / Сховано"
  }
 ]

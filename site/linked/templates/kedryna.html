@@ -141,9 +141,9 @@ footer{background:var(--dusk-deep);color:#C7BBA4;padding:56px 0 26px;border-top:
     </a>
     <nav class="primary" aria-label="{{a:shared.header.aria_2}}">
       <a href="index.html#cabins" class="active">{{t:shared.header.a_1}}</a>
-      <a href="index.html#gallery">{{t:shared.header.a_2}}</a>
-      <a href="index.html#reviews">{{t:shared.header.a_3}}</a>
-      <a href="index.html#faq">{{t:shared.header.a_4}}</a>
+      {{show:home.show_gallery}}<a href="index.html#gallery">{{t:shared.header.a_2}}</a>{{/show}}
+      {{show:home.show_reviews}}<a href="index.html#reviews">{{t:shared.header.a_3}}</a>{{/show}}
+      {{show:home.show_faq}}<a href="index.html#faq">{{t:shared.header.a_4}}</a>{{/show}}
       <a href="contacts.html">{{t:shared.header.a_5}}</a>
     </nav>
     <div class="head-actions">
@@ -158,10 +158,10 @@ footer{background:var(--dusk-deep);color:#C7BBA4;padding:56px 0 26px;border-top:
     </div>
   </div>
   <div id="mobileNav">
-    <a href="index.html#cabins">{{t:shared.header.a_1}}</a><a href="index.html#gallery">{{t:shared.header.a_2}}</a><a href="index.html#reviews">{{t:shared.header.a_3}}</a><a href="index.html#faq">{{t:shared.header.a_4}}</a><a href="contacts.html">{{t:shared.header.a_5}}</a><a href="https://t.me/example_pilot" target="_blank" rel="noopener">{{t:shared.header.a_7}}</a>
+    <a href="index.html#cabins">{{t:shared.header.a_1}}</a>{{show:home.show_gallery}}<a href="index.html#gallery">{{t:shared.header.a_2}}</a>{{/show}}{{show:home.show_reviews}}<a href="index.html#reviews">{{t:shared.header.a_3}}</a>{{/show}}{{show:home.show_faq}}<a href="index.html#faq">{{t:shared.header.a_4}}</a>{{/show}}<a href="contacts.html">{{t:shared.header.a_5}}</a><a href="https://t.me/example_pilot" target="_blank" rel="noopener">{{t:shared.header.a_7}}</a>
     <a href="index.html#booking" class="btn btn-primary btn-sm" style="margin-top:12px;text-align:center">{{t:shared.header.a_6}}</a>
   </div>
-</header>
+</header>{{show:home.banner_on}}<link rel="stylesheet" href="css/banner.css"><aside class="site-banner site-banner--pine" data-until="{{a:home.banner_until}}" aria-label="Оголошення"><p class="site-banner__text">{{t:home.banner_text}}</p>{{show:home.banner_button}}<a class="site-banner__go" href="index.html#booking">{{t:home.banner_button}} →</a>{{/show}}</aside>{{/show}}
 
 <section class="cabin-hero">
   <img fetchpriority="high" decoding="async" width="1600" height="1067" src="img/{{m:kedryna_main|w1600}}" alt="{{a:shared.repeat.alt_3}}">
@@ -244,8 +244,8 @@ footer{background:var(--dusk-deep);color:#C7BBA4;padding:56px 0 26px;border-top:
         </div>
       </div>
       <div class="footer-col"><h6>{{t:shared.footer.h6_1}}</h6><ul><li><a href="tel:+380000000000">+380 00 000 00 00</a></li><li><a href="https://t.me/example_pilot" target="_blank" rel="noopener">{{t:shared.footer.a_1}}</a></li><li><a href="https://instagram.com/example_pilot" target="_blank" rel="noopener">{{t:shared.footer.a_2}}</a></li></ul></div>
-      <div class="footer-col"><h6>{{t:shared.footer.h6_2}}</h6><ul><li><a href="index.html#cabins">{{t:shared.footer.a_3}}</a></li><li><a href="index.html#booking">{{t:shared.footer.a_4}}</a></li><li><a href="index.html#faq">{{t:shared.footer.a_5}}</a></li><li><a href="contacts.html">{{t:shared.footer.h6_1}}</a></li></ul></div>
-      <div class="footer-col"><h6>{{t:shared.footer.h6_3}}</h6><ul><li><a href="index.html#faq">{{t:shared.footer.button_1}}</a></li></ul></div>
+      <div class="footer-col"><h6>{{t:shared.footer.h6_2}}</h6><ul><li><a href="index.html#cabins">{{t:shared.footer.a_3}}</a></li><li><a href="index.html#booking">{{t:shared.footer.a_4}}</a></li>{{show:home.show_faq}}<li><a href="index.html#faq">{{t:shared.footer.a_5}}</a></li>{{/show}}<li><a href="contacts.html">{{t:shared.footer.h6_1}}</a></li></ul></div>
+      <div class="footer-col"><h6>{{t:shared.footer.h6_3}}</h6><ul>{{show:home.show_faq}}<li><a href="index.html#faq">{{t:shared.footer.button_1}}</a></li>{{/show}}</ul></div>
     </div>
     <div class="footer-bottom"><span>{{t:shared.footer.span_1}}</span></div>
   </div>
@@ -285,5 +285,5 @@ footer{background:var(--dusk-deep);color:#C7BBA4;padding:56px 0 26px;border-top:
   });
 })();
 </script>
-</body>
+{{show:home.banner_on}}<script src="js/banner.js" defer></script>{{/show}}</body>
 </html>
