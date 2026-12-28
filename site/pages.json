@@ -1,0 +1,494 @@
+{
+ "slots": [
+  {
+   "slot": "offer1",
+   "type": "offer",
+   "typeName": "Пропозиція",
+   "n": 1,
+   "file": "offer1.html",
+   "group": "page_offer1",
+   "onKey": "offer1.show_page",
+   "menuKey": "offer1.show_menu",
+   "nameKey": "offer1.name",
+   "slugKey": "offer1.slug",
+   "photoKey": "photo.offer1_hero",
+   "untilKey": "offer1.until",
+   "required": [
+    "offer1.name",
+    "offer1.slug",
+    "offer1.h1",
+    "offer1.photo_alt",
+    "offer1.intro",
+    "offer1.title",
+    "offer1.description",
+    "photo.offer1_hero"
+   ],
+   "requiredAny": [
+    "offer1.lead",
+    "offer1.price"
+   ],
+   "content": [
+    "offer1.h1",
+    "offer1.photo_alt",
+    "offer1.lead",
+    "offer1.intro",
+    "offer1.price",
+    "offer1.price_note",
+    "offer1.includes",
+    "offer1.body",
+    "offer1.until",
+    "offer1.title",
+    "offer1.description",
+    "photo.offer1_hero"
+   ],
+   "lists": [
+    "offer1.includes"
+   ],
+   "reserved": [
+    "contacts",
+    "index",
+    "kedryna",
+    "smereka",
+    "yalivets"
+   ]
+  },
+  {
+   "slot": "offer2",
+   "type": "offer",
+   "typeName": "Пропозиція",
+   "n": 2,
+   "file": "offer2.html",
+   "group": "page_offer2",
+   "onKey": "offer2.show_page",
+   "menuKey": "offer2.show_menu",
+   "nameKey": "offer2.name",
+   "slugKey": "offer2.slug",
+   "photoKey": "photo.offer2_hero",
+   "untilKey": "offer2.until",
+   "required": [
+    "offer2.name",
+    "offer2.slug",
+    "offer2.h1",
+    "offer2.photo_alt",
+    "offer2.intro",
+    "offer2.title",
+    "offer2.description",
+    "photo.offer2_hero"
+   ],
+   "requiredAny": [
+    "offer2.lead",
+    "offer2.price"
+   ],
+   "content": [
+    "offer2.h1",
+    "offer2.photo_alt",
+    "offer2.lead",
+    "offer2.intro",
+    "offer2.price",
+    "offer2.price_note",
+    "offer2.includes",
+    "offer2.body",
+    "offer2.until",
+    "offer2.title",
+    "offer2.description",
+    "photo.offer2_hero"
+   ],
+   "lists": [
+    "offer2.includes"
+   ],
+   "reserved": [
+    "contacts",
+    "index",
+    "kedryna",
+    "smereka",
+    "yalivets"
+   ]
+  },
+  {
+   "slot": "offer3",
+   "type": "offer",
+   "typeName": "Пропозиція",
+   "n": 3,
+   "file": "offer3.html",
+   "group": "page_offer3",
+   "onKey": "offer3.show_page",
+   "menuKey": "offer3.show_menu",
+   "nameKey": "offer3.name",
+   "slugKey": "offer3.slug",
+   "photoKey": "photo.offer3_hero",
+   "untilKey": "offer3.until",
+   "required": [
+    "offer3.name",
+    "offer3.slug",
+    "offer3.h1",
+    "offer3.photo_alt",
+    "offer3.intro",
+    "offer3.title",
+    "offer3.description",
+    "photo.offer3_hero"
+   ],
+   "requiredAny": [
+    "offer3.lead",
+    "offer3.price"
+   ],
+   "content": [
+    "offer3.h1",
+    "offer3.photo_alt",
+    "offer3.lead",
+    "offer3.intro",
+    "offer3.price",
+    "offer3.price_note",
+    "offer3.includes",
+    "offer3.body",
+    "offer3.until",
+    "offer3.title",
+    "offer3.description",
+    "photo.offer3_hero"
+   ],
+   "lists": [
+    "offer3.includes"
+   ],
+   "reserved": [
+    "contacts",
+    "index",
+    "kedryna",
+    "smereka",
+    "yalivets"
+   ]
+  },
+  {
+   "slot": "offer4",
+   "type": "offer",
+   "typeName": "Пропозиція",
+   "n": 4,
+   "file": "offer4.html",
+   "group": "page_offer4",
+   "onKey": "offer4.show_page",
+   "menuKey": "offer4.show_menu",
+   "nameKey": "offer4.name",
+   "slugKey": "offer4.slug",
+   "photoKey": "photo.offer4_hero",
+   "untilKey": "offer4.until",
+   "required": [
+    "offer4.name",
+    "offer4.slug",
+    "offer4.h1",
+    "offer4.photo_alt",
+    "offer4.intro",
+    "offer4.title",
+    "offer4.description",
+    "photo.offer4_hero"
+   ],
+   "requiredAny": [
+    "offer4.lead",
+    "offer4.price"
+   ],
+   "content": [
+    "offer4.h1",
+    "offer4.photo_alt",
+    "offer4.lead",
+    "offer4.intro",
+    "offer4.price",
+    "offer4.price_note",
+    "offer4.includes",
+    "offer4.body",
+    "offer4.until",
+    "offer4.title",
+    "offer4.description",
+    "photo.offer4_hero"
+   ],
+   "lists": [
+    "offer4.includes"
+   ],
+   "reserved": [
+    "contacts",
+    "index",
+    "kedryna",
+    "smereka",
+    "yalivets"
+   ]
+  },
+  {
+   "slot": "offer5",
+   "type": "offer",
+   "typeName": "Пропозиція",
+   "n": 5,
+   "file": "offer5.html",
+   "group": "page_offer5",
+   "onKey": "offer5.show_page",
+   "menuKey": "offer5.show_menu",
+   "nameKey": "offer5.name",
+   "slugKey": "offer5.slug",
+   "photoKey": "photo.offer5_hero",
+   "untilKey": "offer5.until",
+   "required": [
+    "offer5.name",
+    "offer5.slug",
+    "offer5.h1",
+    "offer5.photo_alt",
+    "offer5.intro",
+    "offer5.title",
+    "offer5.description",
+    "photo.offer5_hero"
+   ],
+   "requiredAny": [
+    "offer5.lead",
+    "offer5.price"
+   ],
+   "content": [
+    "offer5.h1",
+    "offer5.photo_alt",
+    "offer5.lead",
+    "offer5.intro",
+    "offer5.price",
+    "offer5.price_note",
+    "offer5.includes",
+    "offer5.body",
+    "offer5.until",
+    "offer5.title",
+    "offer5.description",
+    "photo.offer5_hero"
+   ],
+   "lists": [
+    "offer5.includes"
+   ],
+   "reserved": [
+    "contacts",
+    "index",
+    "kedryna",
+    "smereka",
+    "yalivets"
+   ]
+  },
+  {
+   "slot": "article1",
+   "type": "article",
+   "typeName": "Стаття",
+   "n": 1,
+   "file": "article1.html",
+   "group": "page_article1",
+   "onKey": "article1.show_page",
+   "menuKey": "article1.show_menu",
+   "nameKey": "article1.name",
+   "slugKey": "article1.slug",
+   "photoKey": "photo.article1_hero",
+   "required": [
+    "article1.name",
+    "article1.slug",
+    "article1.h1",
+    "article1.photo_alt",
+    "article1.intro",
+    "article1.title",
+    "article1.description",
+    "photo.article1_hero"
+   ],
+   "requiredAny": [
+    "article1.parts"
+   ],
+   "content": [
+    "article1.h1",
+    "article1.photo_alt",
+    "article1.intro",
+    "article1.parts",
+    "article1.cta",
+    "article1.title",
+    "article1.description",
+    "photo.article1_hero"
+   ],
+   "lists": [
+    "article1.parts"
+   ],
+   "reserved": [
+    "contacts",
+    "index",
+    "kedryna",
+    "smereka",
+    "yalivets"
+   ]
+  },
+  {
+   "slot": "article2",
+   "type": "article",
+   "typeName": "Стаття",
+   "n": 2,
+   "file": "article2.html",
+   "group": "page_article2",
+   "onKey": "article2.show_page",
+   "menuKey": "article2.show_menu",
+   "nameKey": "article2.name",
+   "slugKey": "article2.slug",
+   "photoKey": "photo.article2_hero",
+   "required": [
+    "article2.name",
+    "article2.slug",
+    "article2.h1",
+    "article2.photo_alt",
+    "article2.intro",
+    "article2.title",
+    "article2.description",
+    "photo.article2_hero"
+   ],
+   "requiredAny": [
+    "article2.parts"
+   ],
+   "content": [
+    "article2.h1",
+    "article2.photo_alt",
+    "article2.intro",
+    "article2.parts",
+    "article2.cta",
+    "article2.title",
+    "article2.description",
+    "photo.article2_hero"
+   ],
+   "lists": [
+    "article2.parts"
+   ],
+   "reserved": [
+    "contacts",
+    "index",
+    "kedryna",
+    "smereka",
+    "yalivets"
+   ]
+  },
+  {
+   "slot": "article3",
+   "type": "article",
+   "typeName": "Стаття",
+   "n": 3,
+   "file": "article3.html",
+   "group": "page_article3",
+   "onKey": "article3.show_page",
+   "menuKey": "article3.show_menu",
+   "nameKey": "article3.name",
+   "slugKey": "article3.slug",
+   "photoKey": "photo.article3_hero",
+   "required": [
+    "article3.name",
+    "article3.slug",
+    "article3.h1",
+    "article3.photo_alt",
+    "article3.intro",
+    "article3.title",
+    "article3.description",
+    "photo.article3_hero"
+   ],
+   "requiredAny": [
+    "article3.parts"
+   ],
+   "content": [
+    "article3.h1",
+    "article3.photo_alt",
+    "article3.intro",
+    "article3.parts",
+    "article3.cta",
+    "article3.title",
+    "article3.description",
+    "photo.article3_hero"
+   ],
+   "lists": [
+    "article3.parts"
+   ],
+   "reserved": [
+    "contacts",
+    "index",
+    "kedryna",
+    "smereka",
+    "yalivets"
+   ]
+  },
+  {
+   "slot": "article4",
+   "type": "article",
+   "typeName": "Стаття",
+   "n": 4,
+   "file": "article4.html",
+   "group": "page_article4",
+   "onKey": "article4.show_page",
+   "menuKey": "article4.show_menu",
+   "nameKey": "article4.name",
+   "slugKey": "article4.slug",
+   "photoKey": "photo.article4_hero",
+   "required": [
+    "article4.name",
+    "article4.slug",
+    "article4.h1",
+    "article4.photo_alt",
+    "article4.intro",
+    "article4.title",
+    "article4.description",
+    "photo.article4_hero"
+   ],
+   "requiredAny": [
+    "article4.parts"
+   ],
+   "content": [
+    "article4.h1",
+    "article4.photo_alt",
+    "article4.intro",
+    "article4.parts",
+    "article4.cta",
+    "article4.title",
+    "article4.description",
+    "photo.article4_hero"
+   ],
+   "lists": [
+    "article4.parts"
+   ],
+   "reserved": [
+    "contacts",
+    "index",
+    "kedryna",
+    "smereka",
+    "yalivets"
+   ]
+  },
+  {
+   "slot": "article5",
+   "type": "article",
+   "typeName": "Стаття",
+   "n": 5,
+   "file": "article5.html",
+   "group": "page_article5",
+   "onKey": "article5.show_page",
+   "menuKey": "article5.show_menu",
+   "nameKey": "article5.name",
+   "slugKey": "article5.slug",
+   "photoKey": "photo.article5_hero",
+   "required": [
+    "article5.name",
+    "article5.slug",
+    "article5.h1",
+    "article5.photo_alt",
+    "article5.intro",
+    "article5.title",
+    "article5.description",
+    "photo.article5_hero"
+   ],
+   "requiredAny": [
+    "article5.parts"
+   ],
+   "content": [
+    "article5.h1",
+    "article5.photo_alt",
+    "article5.intro",
+    "article5.parts",
+    "article5.cta",
+    "article5.title",
+    "article5.description",
+    "photo.article5_hero"
+   ],
+   "lists": [
+    "article5.parts"
+   ],
+   "reserved": [
+    "contacts",
+    "index",
+    "kedryna",
+    "smereka",
+    "yalivets"
+   ]
+  }
+ ]
+}

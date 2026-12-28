@@ -8,7 +8,17 @@
    "smereka.html",
    "yalivets.html",
    "kedryna.html",
-   "contacts.html"
+   "contacts.html",
+   "offer1.html",
+   "offer2.html",
+   "offer3.html",
+   "offer4.html",
+   "offer5.html",
+   "article1.html",
+   "article2.html",
+   "article3.html",
+   "article4.html",
+   "article5.html"
   ],
   "area": "home.banner",
   "section": "banner",
@@ -25,7 +35,17 @@
    "smereka.html",
    "yalivets.html",
    "kedryna.html",
-   "contacts.html"
+   "contacts.html",
+   "offer1.html",
+   "offer2.html",
+   "offer3.html",
+   "offer4.html",
+   "offer5.html",
+   "article1.html",
+   "article2.html",
+   "article3.html",
+   "article4.html",
+   "article5.html"
   ],
   "area": "home.banner",
   "section": "banner",
@@ -43,7 +63,17 @@
    "smereka.html",
    "yalivets.html",
    "kedryna.html",
-   "contacts.html"
+   "contacts.html",
+   "offer1.html",
+   "offer2.html",
+   "offer3.html",
+   "offer4.html",
+   "offer5.html",
+   "article1.html",
+   "article2.html",
+   "article3.html",
+   "article4.html",
+   "article5.html"
   ],
   "area": "home.banner",
   "section": "banner",
@@ -61,7 +91,17 @@
    "smereka.html",
    "yalivets.html",
    "kedryna.html",
-   "contacts.html"
+   "contacts.html",
+   "offer1.html",
+   "offer2.html",
+   "offer3.html",
+   "offer4.html",
+   "offer5.html",
+   "article1.html",
+   "article2.html",
+   "article3.html",
+   "article4.html",
+   "article5.html"
   ],
   "area": "home.banner",
   "section": "banner",
@@ -4552,6 +4592,2696 @@
   "tokens": []
  },
  {
+  "key": "offer1.show_page",
+  "type": "bool",
+  "label": "Пропозиція 1: Показувати на сайті",
+  "pages": [
+   "offer1.html"
+  ],
+  "area": "offer1.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer1",
+   "label": "Пропозиція 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "example": "На сайті / Чернетка"
+ },
+ {
+  "key": "offer1.show_menu",
+  "type": "bool",
+  "label": "Пропозиція 1: Пункт у меню",
+  "pages": [
+   "offer1.html"
+  ],
+  "area": "offer1.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer1",
+   "label": "Пропозиція 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "example": "Показано / Сховано"
+ },
+ {
+  "key": "offer1.name",
+  "label": "Пропозиція 1: Назва в меню",
+  "pages": [
+   "offer1.html"
+  ],
+  "area": "offer1.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer1",
+   "label": "Пропозиція 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 24
+ },
+ {
+  "key": "offer1.slug",
+  "type": "token",
+  "label": "Пропозиція 1: Адреса",
+  "pages": [
+   "offer1.html"
+  ],
+  "area": "offer1.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer1",
+   "label": "Пропозиція 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 60,
+  "pattern": "[a-z0-9]+(-[a-z0-9]+)*",
+  "help": "Малі латинські літери, цифри й дефіс. Після зміни старе посилання з реклами й месенджерів перестане відкриватися."
+ },
+ {
+  "key": "offer1.h1",
+  "label": "Пропозиція 1: Головний заголовок",
+  "pages": [
+   "offer1.html"
+  ],
+  "area": "offer1.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer1",
+   "label": "Пропозиція 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 80
+ },
+ {
+  "key": "offer1.photo_alt",
+  "label": "Пропозиція 1: Опис головного фото",
+  "pages": [
+   "offer1.html"
+  ],
+  "area": "offer1.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer1",
+   "label": "Пропозиція 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 120
+ },
+ {
+  "key": "offer1.lead",
+  "label": "Пропозиція 1: Умова коротко",
+  "pages": [
+   "offer1.html"
+  ],
+  "area": "offer1.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer1",
+   "label": "Пропозиція 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 80
+ },
+ {
+  "key": "offer1.intro",
+  "label": "Пропозиція 1: Вступ",
+  "pages": [
+   "offer1.html"
+  ],
+  "area": "offer1.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer1",
+   "label": "Пропозиція 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 300
+ },
+ {
+  "key": "offer1.price",
+  "label": "Пропозиція 1: Ціна",
+  "pages": [
+   "offer1.html"
+  ],
+  "area": "offer1.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer1",
+   "label": "Пропозиція 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 30,
+  "example": "19 200 грн"
+ },
+ {
+  "key": "offer1.price_note",
+  "label": "Пропозиція 1: Підпис під ціною",
+  "pages": [
+   "offer1.html"
+  ],
+  "area": "offer1.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer1",
+   "label": "Пропозиція 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 40,
+  "example": "за 7 ночей, усе включено"
+ },
+ {
+  "key": "offer1.includes",
+  "type": "list",
+  "label": "Пропозиція 1: Що входить",
+  "pages": [
+   "offer1.html"
+  ],
+  "area": "offer1.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer1",
+   "label": "Пропозиція 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "min_items": 0,
+  "max_items": 8,
+  "item_schema": [
+   {
+    "key": "text",
+    "label": "Що входить",
+    "type": "text",
+    "required": true,
+    "max_len": 80
+   }
+  ]
+ },
+ {
+  "key": "offer1.body",
+  "type": "richtext",
+  "label": "Пропозиція 1: Текст пропозиції",
+  "pages": [
+   "offer1.html"
+  ],
+  "area": "offer1.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer1",
+   "label": "Пропозиція 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 4000
+ },
+ {
+  "key": "offer1.until",
+  "type": "date",
+  "label": "Пропозиція 1: Діє до (включно)",
+  "pages": [
+   "offer1.html"
+  ],
+  "area": "offer1.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer1",
+   "label": "Пропозиція 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  }
+ },
+ {
+  "key": "offer1.title",
+  "label": "Пропозиція 1: Назва вкладки",
+  "pages": [
+   "offer1.html"
+  ],
+  "area": "offer1.search",
+  "section": "search",
+  "title": "Для пошуковиків",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer1",
+   "label": "Пропозиція 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 70
+ },
+ {
+  "key": "offer1.description",
+  "label": "Пропозиція 1: Опис для Google",
+  "pages": [
+   "offer1.html"
+  ],
+  "area": "offer1.search",
+  "section": "search",
+  "title": "Для пошуковиків",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer1",
+   "label": "Пропозиція 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 170
+ },
+ {
+  "key": "offer2.show_page",
+  "type": "bool",
+  "label": "Пропозиція 2: Показувати на сайті",
+  "pages": [
+   "offer2.html"
+  ],
+  "area": "offer2.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer2",
+   "label": "Пропозиція 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "example": "На сайті / Чернетка"
+ },
+ {
+  "key": "offer2.show_menu",
+  "type": "bool",
+  "label": "Пропозиція 2: Пункт у меню",
+  "pages": [
+   "offer2.html"
+  ],
+  "area": "offer2.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer2",
+   "label": "Пропозиція 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "example": "Показано / Сховано"
+ },
+ {
+  "key": "offer2.name",
+  "label": "Пропозиція 2: Назва в меню",
+  "pages": [
+   "offer2.html"
+  ],
+  "area": "offer2.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer2",
+   "label": "Пропозиція 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 24
+ },
+ {
+  "key": "offer2.slug",
+  "type": "token",
+  "label": "Пропозиція 2: Адреса",
+  "pages": [
+   "offer2.html"
+  ],
+  "area": "offer2.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer2",
+   "label": "Пропозиція 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 60,
+  "pattern": "[a-z0-9]+(-[a-z0-9]+)*",
+  "help": "Малі латинські літери, цифри й дефіс. Після зміни старе посилання з реклами й месенджерів перестане відкриватися."
+ },
+ {
+  "key": "offer2.h1",
+  "label": "Пропозиція 2: Головний заголовок",
+  "pages": [
+   "offer2.html"
+  ],
+  "area": "offer2.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer2",
+   "label": "Пропозиція 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 80
+ },
+ {
+  "key": "offer2.photo_alt",
+  "label": "Пропозиція 2: Опис головного фото",
+  "pages": [
+   "offer2.html"
+  ],
+  "area": "offer2.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer2",
+   "label": "Пропозиція 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 120
+ },
+ {
+  "key": "offer2.lead",
+  "label": "Пропозиція 2: Умова коротко",
+  "pages": [
+   "offer2.html"
+  ],
+  "area": "offer2.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer2",
+   "label": "Пропозиція 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 80
+ },
+ {
+  "key": "offer2.intro",
+  "label": "Пропозиція 2: Вступ",
+  "pages": [
+   "offer2.html"
+  ],
+  "area": "offer2.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer2",
+   "label": "Пропозиція 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 300
+ },
+ {
+  "key": "offer2.price",
+  "label": "Пропозиція 2: Ціна",
+  "pages": [
+   "offer2.html"
+  ],
+  "area": "offer2.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer2",
+   "label": "Пропозиція 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 30,
+  "example": "19 200 грн"
+ },
+ {
+  "key": "offer2.price_note",
+  "label": "Пропозиція 2: Підпис під ціною",
+  "pages": [
+   "offer2.html"
+  ],
+  "area": "offer2.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer2",
+   "label": "Пропозиція 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 40,
+  "example": "за 7 ночей, усе включено"
+ },
+ {
+  "key": "offer2.includes",
+  "type": "list",
+  "label": "Пропозиція 2: Що входить",
+  "pages": [
+   "offer2.html"
+  ],
+  "area": "offer2.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer2",
+   "label": "Пропозиція 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "min_items": 0,
+  "max_items": 8,
+  "item_schema": [
+   {
+    "key": "text",
+    "label": "Що входить",
+    "type": "text",
+    "required": true,
+    "max_len": 80
+   }
+  ]
+ },
+ {
+  "key": "offer2.body",
+  "type": "richtext",
+  "label": "Пропозиція 2: Текст пропозиції",
+  "pages": [
+   "offer2.html"
+  ],
+  "area": "offer2.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer2",
+   "label": "Пропозиція 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 4000
+ },
+ {
+  "key": "offer2.until",
+  "type": "date",
+  "label": "Пропозиція 2: Діє до (включно)",
+  "pages": [
+   "offer2.html"
+  ],
+  "area": "offer2.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer2",
+   "label": "Пропозиція 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  }
+ },
+ {
+  "key": "offer2.title",
+  "label": "Пропозиція 2: Назва вкладки",
+  "pages": [
+   "offer2.html"
+  ],
+  "area": "offer2.search",
+  "section": "search",
+  "title": "Для пошуковиків",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer2",
+   "label": "Пропозиція 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 70
+ },
+ {
+  "key": "offer2.description",
+  "label": "Пропозиція 2: Опис для Google",
+  "pages": [
+   "offer2.html"
+  ],
+  "area": "offer2.search",
+  "section": "search",
+  "title": "Для пошуковиків",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer2",
+   "label": "Пропозиція 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 170
+ },
+ {
+  "key": "offer3.show_page",
+  "type": "bool",
+  "label": "Пропозиція 3: Показувати на сайті",
+  "pages": [
+   "offer3.html"
+  ],
+  "area": "offer3.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer3",
+   "label": "Пропозиція 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "example": "На сайті / Чернетка"
+ },
+ {
+  "key": "offer3.show_menu",
+  "type": "bool",
+  "label": "Пропозиція 3: Пункт у меню",
+  "pages": [
+   "offer3.html"
+  ],
+  "area": "offer3.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer3",
+   "label": "Пропозиція 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "example": "Показано / Сховано"
+ },
+ {
+  "key": "offer3.name",
+  "label": "Пропозиція 3: Назва в меню",
+  "pages": [
+   "offer3.html"
+  ],
+  "area": "offer3.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer3",
+   "label": "Пропозиція 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 24
+ },
+ {
+  "key": "offer3.slug",
+  "type": "token",
+  "label": "Пропозиція 3: Адреса",
+  "pages": [
+   "offer3.html"
+  ],
+  "area": "offer3.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer3",
+   "label": "Пропозиція 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 60,
+  "pattern": "[a-z0-9]+(-[a-z0-9]+)*",
+  "help": "Малі латинські літери, цифри й дефіс. Після зміни старе посилання з реклами й месенджерів перестане відкриватися."
+ },
+ {
+  "key": "offer3.h1",
+  "label": "Пропозиція 3: Головний заголовок",
+  "pages": [
+   "offer3.html"
+  ],
+  "area": "offer3.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer3",
+   "label": "Пропозиція 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 80
+ },
+ {
+  "key": "offer3.photo_alt",
+  "label": "Пропозиція 3: Опис головного фото",
+  "pages": [
+   "offer3.html"
+  ],
+  "area": "offer3.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer3",
+   "label": "Пропозиція 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 120
+ },
+ {
+  "key": "offer3.lead",
+  "label": "Пропозиція 3: Умова коротко",
+  "pages": [
+   "offer3.html"
+  ],
+  "area": "offer3.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer3",
+   "label": "Пропозиція 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 80
+ },
+ {
+  "key": "offer3.intro",
+  "label": "Пропозиція 3: Вступ",
+  "pages": [
+   "offer3.html"
+  ],
+  "area": "offer3.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer3",
+   "label": "Пропозиція 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 300
+ },
+ {
+  "key": "offer3.price",
+  "label": "Пропозиція 3: Ціна",
+  "pages": [
+   "offer3.html"
+  ],
+  "area": "offer3.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer3",
+   "label": "Пропозиція 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 30,
+  "example": "19 200 грн"
+ },
+ {
+  "key": "offer3.price_note",
+  "label": "Пропозиція 3: Підпис під ціною",
+  "pages": [
+   "offer3.html"
+  ],
+  "area": "offer3.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer3",
+   "label": "Пропозиція 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 40,
+  "example": "за 7 ночей, усе включено"
+ },
+ {
+  "key": "offer3.includes",
+  "type": "list",
+  "label": "Пропозиція 3: Що входить",
+  "pages": [
+   "offer3.html"
+  ],
+  "area": "offer3.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer3",
+   "label": "Пропозиція 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "min_items": 0,
+  "max_items": 8,
+  "item_schema": [
+   {
+    "key": "text",
+    "label": "Що входить",
+    "type": "text",
+    "required": true,
+    "max_len": 80
+   }
+  ]
+ },
+ {
+  "key": "offer3.body",
+  "type": "richtext",
+  "label": "Пропозиція 3: Текст пропозиції",
+  "pages": [
+   "offer3.html"
+  ],
+  "area": "offer3.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer3",
+   "label": "Пропозиція 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 4000
+ },
+ {
+  "key": "offer3.until",
+  "type": "date",
+  "label": "Пропозиція 3: Діє до (включно)",
+  "pages": [
+   "offer3.html"
+  ],
+  "area": "offer3.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer3",
+   "label": "Пропозиція 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  }
+ },
+ {
+  "key": "offer3.title",
+  "label": "Пропозиція 3: Назва вкладки",
+  "pages": [
+   "offer3.html"
+  ],
+  "area": "offer3.search",
+  "section": "search",
+  "title": "Для пошуковиків",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer3",
+   "label": "Пропозиція 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 70
+ },
+ {
+  "key": "offer3.description",
+  "label": "Пропозиція 3: Опис для Google",
+  "pages": [
+   "offer3.html"
+  ],
+  "area": "offer3.search",
+  "section": "search",
+  "title": "Для пошуковиків",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer3",
+   "label": "Пропозиція 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 170
+ },
+ {
+  "key": "offer4.show_page",
+  "type": "bool",
+  "label": "Пропозиція 4: Показувати на сайті",
+  "pages": [
+   "offer4.html"
+  ],
+  "area": "offer4.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer4",
+   "label": "Пропозиція 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "example": "На сайті / Чернетка"
+ },
+ {
+  "key": "offer4.show_menu",
+  "type": "bool",
+  "label": "Пропозиція 4: Пункт у меню",
+  "pages": [
+   "offer4.html"
+  ],
+  "area": "offer4.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer4",
+   "label": "Пропозиція 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "example": "Показано / Сховано"
+ },
+ {
+  "key": "offer4.name",
+  "label": "Пропозиція 4: Назва в меню",
+  "pages": [
+   "offer4.html"
+  ],
+  "area": "offer4.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer4",
+   "label": "Пропозиція 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 24
+ },
+ {
+  "key": "offer4.slug",
+  "type": "token",
+  "label": "Пропозиція 4: Адреса",
+  "pages": [
+   "offer4.html"
+  ],
+  "area": "offer4.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer4",
+   "label": "Пропозиція 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 60,
+  "pattern": "[a-z0-9]+(-[a-z0-9]+)*",
+  "help": "Малі латинські літери, цифри й дефіс. Після зміни старе посилання з реклами й месенджерів перестане відкриватися."
+ },
+ {
+  "key": "offer4.h1",
+  "label": "Пропозиція 4: Головний заголовок",
+  "pages": [
+   "offer4.html"
+  ],
+  "area": "offer4.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer4",
+   "label": "Пропозиція 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 80
+ },
+ {
+  "key": "offer4.photo_alt",
+  "label": "Пропозиція 4: Опис головного фото",
+  "pages": [
+   "offer4.html"
+  ],
+  "area": "offer4.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer4",
+   "label": "Пропозиція 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 120
+ },
+ {
+  "key": "offer4.lead",
+  "label": "Пропозиція 4: Умова коротко",
+  "pages": [
+   "offer4.html"
+  ],
+  "area": "offer4.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer4",
+   "label": "Пропозиція 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 80
+ },
+ {
+  "key": "offer4.intro",
+  "label": "Пропозиція 4: Вступ",
+  "pages": [
+   "offer4.html"
+  ],
+  "area": "offer4.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer4",
+   "label": "Пропозиція 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 300
+ },
+ {
+  "key": "offer4.price",
+  "label": "Пропозиція 4: Ціна",
+  "pages": [
+   "offer4.html"
+  ],
+  "area": "offer4.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer4",
+   "label": "Пропозиція 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 30,
+  "example": "19 200 грн"
+ },
+ {
+  "key": "offer4.price_note",
+  "label": "Пропозиція 4: Підпис під ціною",
+  "pages": [
+   "offer4.html"
+  ],
+  "area": "offer4.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer4",
+   "label": "Пропозиція 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 40,
+  "example": "за 7 ночей, усе включено"
+ },
+ {
+  "key": "offer4.includes",
+  "type": "list",
+  "label": "Пропозиція 4: Що входить",
+  "pages": [
+   "offer4.html"
+  ],
+  "area": "offer4.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer4",
+   "label": "Пропозиція 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "min_items": 0,
+  "max_items": 8,
+  "item_schema": [
+   {
+    "key": "text",
+    "label": "Що входить",
+    "type": "text",
+    "required": true,
+    "max_len": 80
+   }
+  ]
+ },
+ {
+  "key": "offer4.body",
+  "type": "richtext",
+  "label": "Пропозиція 4: Текст пропозиції",
+  "pages": [
+   "offer4.html"
+  ],
+  "area": "offer4.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer4",
+   "label": "Пропозиція 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 4000
+ },
+ {
+  "key": "offer4.until",
+  "type": "date",
+  "label": "Пропозиція 4: Діє до (включно)",
+  "pages": [
+   "offer4.html"
+  ],
+  "area": "offer4.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer4",
+   "label": "Пропозиція 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  }
+ },
+ {
+  "key": "offer4.title",
+  "label": "Пропозиція 4: Назва вкладки",
+  "pages": [
+   "offer4.html"
+  ],
+  "area": "offer4.search",
+  "section": "search",
+  "title": "Для пошуковиків",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer4",
+   "label": "Пропозиція 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 70
+ },
+ {
+  "key": "offer4.description",
+  "label": "Пропозиція 4: Опис для Google",
+  "pages": [
+   "offer4.html"
+  ],
+  "area": "offer4.search",
+  "section": "search",
+  "title": "Для пошуковиків",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer4",
+   "label": "Пропозиція 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 170
+ },
+ {
+  "key": "offer5.show_page",
+  "type": "bool",
+  "label": "Пропозиція 5: Показувати на сайті",
+  "pages": [
+   "offer5.html"
+  ],
+  "area": "offer5.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer5",
+   "label": "Пропозиція 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "example": "На сайті / Чернетка"
+ },
+ {
+  "key": "offer5.show_menu",
+  "type": "bool",
+  "label": "Пропозиція 5: Пункт у меню",
+  "pages": [
+   "offer5.html"
+  ],
+  "area": "offer5.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer5",
+   "label": "Пропозиція 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "example": "Показано / Сховано"
+ },
+ {
+  "key": "offer5.name",
+  "label": "Пропозиція 5: Назва в меню",
+  "pages": [
+   "offer5.html"
+  ],
+  "area": "offer5.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer5",
+   "label": "Пропозиція 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 24
+ },
+ {
+  "key": "offer5.slug",
+  "type": "token",
+  "label": "Пропозиція 5: Адреса",
+  "pages": [
+   "offer5.html"
+  ],
+  "area": "offer5.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer5",
+   "label": "Пропозиція 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 60,
+  "pattern": "[a-z0-9]+(-[a-z0-9]+)*",
+  "help": "Малі латинські літери, цифри й дефіс. Після зміни старе посилання з реклами й месенджерів перестане відкриватися."
+ },
+ {
+  "key": "offer5.h1",
+  "label": "Пропозиція 5: Головний заголовок",
+  "pages": [
+   "offer5.html"
+  ],
+  "area": "offer5.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer5",
+   "label": "Пропозиція 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 80
+ },
+ {
+  "key": "offer5.photo_alt",
+  "label": "Пропозиція 5: Опис головного фото",
+  "pages": [
+   "offer5.html"
+  ],
+  "area": "offer5.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer5",
+   "label": "Пропозиція 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 120
+ },
+ {
+  "key": "offer5.lead",
+  "label": "Пропозиція 5: Умова коротко",
+  "pages": [
+   "offer5.html"
+  ],
+  "area": "offer5.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer5",
+   "label": "Пропозиція 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 80
+ },
+ {
+  "key": "offer5.intro",
+  "label": "Пропозиція 5: Вступ",
+  "pages": [
+   "offer5.html"
+  ],
+  "area": "offer5.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer5",
+   "label": "Пропозиція 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 300
+ },
+ {
+  "key": "offer5.price",
+  "label": "Пропозиція 5: Ціна",
+  "pages": [
+   "offer5.html"
+  ],
+  "area": "offer5.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer5",
+   "label": "Пропозиція 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 30,
+  "example": "19 200 грн"
+ },
+ {
+  "key": "offer5.price_note",
+  "label": "Пропозиція 5: Підпис під ціною",
+  "pages": [
+   "offer5.html"
+  ],
+  "area": "offer5.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer5",
+   "label": "Пропозиція 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 40,
+  "example": "за 7 ночей, усе включено"
+ },
+ {
+  "key": "offer5.includes",
+  "type": "list",
+  "label": "Пропозиція 5: Що входить",
+  "pages": [
+   "offer5.html"
+  ],
+  "area": "offer5.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer5",
+   "label": "Пропозиція 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "min_items": 0,
+  "max_items": 8,
+  "item_schema": [
+   {
+    "key": "text",
+    "label": "Що входить",
+    "type": "text",
+    "required": true,
+    "max_len": 80
+   }
+  ]
+ },
+ {
+  "key": "offer5.body",
+  "type": "richtext",
+  "label": "Пропозиція 5: Текст пропозиції",
+  "pages": [
+   "offer5.html"
+  ],
+  "area": "offer5.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer5",
+   "label": "Пропозиція 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 4000
+ },
+ {
+  "key": "offer5.until",
+  "type": "date",
+  "label": "Пропозиція 5: Діє до (включно)",
+  "pages": [
+   "offer5.html"
+  ],
+  "area": "offer5.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer5",
+   "label": "Пропозиція 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  }
+ },
+ {
+  "key": "offer5.title",
+  "label": "Пропозиція 5: Назва вкладки",
+  "pages": [
+   "offer5.html"
+  ],
+  "area": "offer5.search",
+  "section": "search",
+  "title": "Для пошуковиків",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer5",
+   "label": "Пропозиція 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 70
+ },
+ {
+  "key": "offer5.description",
+  "label": "Пропозиція 5: Опис для Google",
+  "pages": [
+   "offer5.html"
+  ],
+  "area": "offer5.search",
+  "section": "search",
+  "title": "Для пошуковиків",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_offer5",
+   "label": "Пропозиція 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 170
+ },
+ {
+  "key": "article1.show_page",
+  "type": "bool",
+  "label": "Стаття 1: Показувати на сайті",
+  "pages": [
+   "article1.html"
+  ],
+  "area": "article1.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article1",
+   "label": "Стаття 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "example": "На сайті / Чернетка"
+ },
+ {
+  "key": "article1.show_menu",
+  "type": "bool",
+  "label": "Стаття 1: Пункт у меню",
+  "pages": [
+   "article1.html"
+  ],
+  "area": "article1.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article1",
+   "label": "Стаття 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "example": "Показано / Сховано"
+ },
+ {
+  "key": "article1.name",
+  "label": "Стаття 1: Назва в меню",
+  "pages": [
+   "article1.html"
+  ],
+  "area": "article1.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article1",
+   "label": "Стаття 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 24
+ },
+ {
+  "key": "article1.slug",
+  "type": "token",
+  "label": "Стаття 1: Адреса",
+  "pages": [
+   "article1.html"
+  ],
+  "area": "article1.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article1",
+   "label": "Стаття 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 60,
+  "pattern": "[a-z0-9]+(-[a-z0-9]+)*",
+  "help": "Малі латинські літери, цифри й дефіс. Після зміни старе посилання з реклами й месенджерів перестане відкриватися."
+ },
+ {
+  "key": "article1.h1",
+  "label": "Стаття 1: Головний заголовок",
+  "pages": [
+   "article1.html"
+  ],
+  "area": "article1.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article1",
+   "label": "Стаття 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 80
+ },
+ {
+  "key": "article1.photo_alt",
+  "label": "Стаття 1: Опис головного фото",
+  "pages": [
+   "article1.html"
+  ],
+  "area": "article1.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article1",
+   "label": "Стаття 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 120
+ },
+ {
+  "key": "article1.intro",
+  "label": "Стаття 1: Вступ",
+  "pages": [
+   "article1.html"
+  ],
+  "area": "article1.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article1",
+   "label": "Стаття 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 300
+ },
+ {
+  "key": "article1.parts",
+  "type": "list",
+  "label": "Стаття 1: Частини статті",
+  "pages": [
+   "article1.html"
+  ],
+  "area": "article1.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article1",
+   "label": "Стаття 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "min_items": 0,
+  "max_items": 8,
+  "item_schema": [
+   {
+    "key": "heading",
+    "label": "Підзаголовок",
+    "type": "text",
+    "required": true,
+    "max_len": 80
+   },
+   {
+    "key": "text",
+    "label": "Текст",
+    "type": "text",
+    "required": true,
+    "multiline": true,
+    "max_len": 2000
+   }
+  ]
+ },
+ {
+  "key": "article1.cta",
+  "label": "Стаття 1: Заклик внизу",
+  "pages": [
+   "article1.html"
+  ],
+  "area": "article1.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article1",
+   "label": "Стаття 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 80,
+  "example": "Хочете так само? Оберіть дати"
+ },
+ {
+  "key": "article1.title",
+  "label": "Стаття 1: Назва вкладки",
+  "pages": [
+   "article1.html"
+  ],
+  "area": "article1.search",
+  "section": "search",
+  "title": "Для пошуковиків",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article1",
+   "label": "Стаття 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 70
+ },
+ {
+  "key": "article1.description",
+  "label": "Стаття 1: Опис для Google",
+  "pages": [
+   "article1.html"
+  ],
+  "area": "article1.search",
+  "section": "search",
+  "title": "Для пошуковиків",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article1",
+   "label": "Стаття 1",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 170
+ },
+ {
+  "key": "article2.show_page",
+  "type": "bool",
+  "label": "Стаття 2: Показувати на сайті",
+  "pages": [
+   "article2.html"
+  ],
+  "area": "article2.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article2",
+   "label": "Стаття 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "example": "На сайті / Чернетка"
+ },
+ {
+  "key": "article2.show_menu",
+  "type": "bool",
+  "label": "Стаття 2: Пункт у меню",
+  "pages": [
+   "article2.html"
+  ],
+  "area": "article2.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article2",
+   "label": "Стаття 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "example": "Показано / Сховано"
+ },
+ {
+  "key": "article2.name",
+  "label": "Стаття 2: Назва в меню",
+  "pages": [
+   "article2.html"
+  ],
+  "area": "article2.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article2",
+   "label": "Стаття 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 24
+ },
+ {
+  "key": "article2.slug",
+  "type": "token",
+  "label": "Стаття 2: Адреса",
+  "pages": [
+   "article2.html"
+  ],
+  "area": "article2.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article2",
+   "label": "Стаття 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 60,
+  "pattern": "[a-z0-9]+(-[a-z0-9]+)*",
+  "help": "Малі латинські літери, цифри й дефіс. Після зміни старе посилання з реклами й месенджерів перестане відкриватися."
+ },
+ {
+  "key": "article2.h1",
+  "label": "Стаття 2: Головний заголовок",
+  "pages": [
+   "article2.html"
+  ],
+  "area": "article2.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article2",
+   "label": "Стаття 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 80
+ },
+ {
+  "key": "article2.photo_alt",
+  "label": "Стаття 2: Опис головного фото",
+  "pages": [
+   "article2.html"
+  ],
+  "area": "article2.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article2",
+   "label": "Стаття 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 120
+ },
+ {
+  "key": "article2.intro",
+  "label": "Стаття 2: Вступ",
+  "pages": [
+   "article2.html"
+  ],
+  "area": "article2.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article2",
+   "label": "Стаття 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 300
+ },
+ {
+  "key": "article2.parts",
+  "type": "list",
+  "label": "Стаття 2: Частини статті",
+  "pages": [
+   "article2.html"
+  ],
+  "area": "article2.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article2",
+   "label": "Стаття 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "min_items": 0,
+  "max_items": 8,
+  "item_schema": [
+   {
+    "key": "heading",
+    "label": "Підзаголовок",
+    "type": "text",
+    "required": true,
+    "max_len": 80
+   },
+   {
+    "key": "text",
+    "label": "Текст",
+    "type": "text",
+    "required": true,
+    "multiline": true,
+    "max_len": 2000
+   }
+  ]
+ },
+ {
+  "key": "article2.cta",
+  "label": "Стаття 2: Заклик внизу",
+  "pages": [
+   "article2.html"
+  ],
+  "area": "article2.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article2",
+   "label": "Стаття 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 80,
+  "example": "Хочете так само? Оберіть дати"
+ },
+ {
+  "key": "article2.title",
+  "label": "Стаття 2: Назва вкладки",
+  "pages": [
+   "article2.html"
+  ],
+  "area": "article2.search",
+  "section": "search",
+  "title": "Для пошуковиків",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article2",
+   "label": "Стаття 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 70
+ },
+ {
+  "key": "article2.description",
+  "label": "Стаття 2: Опис для Google",
+  "pages": [
+   "article2.html"
+  ],
+  "area": "article2.search",
+  "section": "search",
+  "title": "Для пошуковиків",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article2",
+   "label": "Стаття 2",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 170
+ },
+ {
+  "key": "article3.show_page",
+  "type": "bool",
+  "label": "Стаття 3: Показувати на сайті",
+  "pages": [
+   "article3.html"
+  ],
+  "area": "article3.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article3",
+   "label": "Стаття 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "example": "На сайті / Чернетка"
+ },
+ {
+  "key": "article3.show_menu",
+  "type": "bool",
+  "label": "Стаття 3: Пункт у меню",
+  "pages": [
+   "article3.html"
+  ],
+  "area": "article3.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article3",
+   "label": "Стаття 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "example": "Показано / Сховано"
+ },
+ {
+  "key": "article3.name",
+  "label": "Стаття 3: Назва в меню",
+  "pages": [
+   "article3.html"
+  ],
+  "area": "article3.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article3",
+   "label": "Стаття 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 24
+ },
+ {
+  "key": "article3.slug",
+  "type": "token",
+  "label": "Стаття 3: Адреса",
+  "pages": [
+   "article3.html"
+  ],
+  "area": "article3.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article3",
+   "label": "Стаття 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 60,
+  "pattern": "[a-z0-9]+(-[a-z0-9]+)*",
+  "help": "Малі латинські літери, цифри й дефіс. Після зміни старе посилання з реклами й месенджерів перестане відкриватися."
+ },
+ {
+  "key": "article3.h1",
+  "label": "Стаття 3: Головний заголовок",
+  "pages": [
+   "article3.html"
+  ],
+  "area": "article3.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article3",
+   "label": "Стаття 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 80
+ },
+ {
+  "key": "article3.photo_alt",
+  "label": "Стаття 3: Опис головного фото",
+  "pages": [
+   "article3.html"
+  ],
+  "area": "article3.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article3",
+   "label": "Стаття 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 120
+ },
+ {
+  "key": "article3.intro",
+  "label": "Стаття 3: Вступ",
+  "pages": [
+   "article3.html"
+  ],
+  "area": "article3.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article3",
+   "label": "Стаття 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 300
+ },
+ {
+  "key": "article3.parts",
+  "type": "list",
+  "label": "Стаття 3: Частини статті",
+  "pages": [
+   "article3.html"
+  ],
+  "area": "article3.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article3",
+   "label": "Стаття 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "min_items": 0,
+  "max_items": 8,
+  "item_schema": [
+   {
+    "key": "heading",
+    "label": "Підзаголовок",
+    "type": "text",
+    "required": true,
+    "max_len": 80
+   },
+   {
+    "key": "text",
+    "label": "Текст",
+    "type": "text",
+    "required": true,
+    "multiline": true,
+    "max_len": 2000
+   }
+  ]
+ },
+ {
+  "key": "article3.cta",
+  "label": "Стаття 3: Заклик внизу",
+  "pages": [
+   "article3.html"
+  ],
+  "area": "article3.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article3",
+   "label": "Стаття 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 80,
+  "example": "Хочете так само? Оберіть дати"
+ },
+ {
+  "key": "article3.title",
+  "label": "Стаття 3: Назва вкладки",
+  "pages": [
+   "article3.html"
+  ],
+  "area": "article3.search",
+  "section": "search",
+  "title": "Для пошуковиків",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article3",
+   "label": "Стаття 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 70
+ },
+ {
+  "key": "article3.description",
+  "label": "Стаття 3: Опис для Google",
+  "pages": [
+   "article3.html"
+  ],
+  "area": "article3.search",
+  "section": "search",
+  "title": "Для пошуковиків",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article3",
+   "label": "Стаття 3",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 170
+ },
+ {
+  "key": "article4.show_page",
+  "type": "bool",
+  "label": "Стаття 4: Показувати на сайті",
+  "pages": [
+   "article4.html"
+  ],
+  "area": "article4.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article4",
+   "label": "Стаття 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "example": "На сайті / Чернетка"
+ },
+ {
+  "key": "article4.show_menu",
+  "type": "bool",
+  "label": "Стаття 4: Пункт у меню",
+  "pages": [
+   "article4.html"
+  ],
+  "area": "article4.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article4",
+   "label": "Стаття 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "example": "Показано / Сховано"
+ },
+ {
+  "key": "article4.name",
+  "label": "Стаття 4: Назва в меню",
+  "pages": [
+   "article4.html"
+  ],
+  "area": "article4.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article4",
+   "label": "Стаття 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 24
+ },
+ {
+  "key": "article4.slug",
+  "type": "token",
+  "label": "Стаття 4: Адреса",
+  "pages": [
+   "article4.html"
+  ],
+  "area": "article4.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article4",
+   "label": "Стаття 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 60,
+  "pattern": "[a-z0-9]+(-[a-z0-9]+)*",
+  "help": "Малі латинські літери, цифри й дефіс. Після зміни старе посилання з реклами й месенджерів перестане відкриватися."
+ },
+ {
+  "key": "article4.h1",
+  "label": "Стаття 4: Головний заголовок",
+  "pages": [
+   "article4.html"
+  ],
+  "area": "article4.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article4",
+   "label": "Стаття 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 80
+ },
+ {
+  "key": "article4.photo_alt",
+  "label": "Стаття 4: Опис головного фото",
+  "pages": [
+   "article4.html"
+  ],
+  "area": "article4.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article4",
+   "label": "Стаття 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 120
+ },
+ {
+  "key": "article4.intro",
+  "label": "Стаття 4: Вступ",
+  "pages": [
+   "article4.html"
+  ],
+  "area": "article4.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article4",
+   "label": "Стаття 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 300
+ },
+ {
+  "key": "article4.parts",
+  "type": "list",
+  "label": "Стаття 4: Частини статті",
+  "pages": [
+   "article4.html"
+  ],
+  "area": "article4.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article4",
+   "label": "Стаття 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "min_items": 0,
+  "max_items": 8,
+  "item_schema": [
+   {
+    "key": "heading",
+    "label": "Підзаголовок",
+    "type": "text",
+    "required": true,
+    "max_len": 80
+   },
+   {
+    "key": "text",
+    "label": "Текст",
+    "type": "text",
+    "required": true,
+    "multiline": true,
+    "max_len": 2000
+   }
+  ]
+ },
+ {
+  "key": "article4.cta",
+  "label": "Стаття 4: Заклик внизу",
+  "pages": [
+   "article4.html"
+  ],
+  "area": "article4.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article4",
+   "label": "Стаття 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 80,
+  "example": "Хочете так само? Оберіть дати"
+ },
+ {
+  "key": "article4.title",
+  "label": "Стаття 4: Назва вкладки",
+  "pages": [
+   "article4.html"
+  ],
+  "area": "article4.search",
+  "section": "search",
+  "title": "Для пошуковиків",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article4",
+   "label": "Стаття 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 70
+ },
+ {
+  "key": "article4.description",
+  "label": "Стаття 4: Опис для Google",
+  "pages": [
+   "article4.html"
+  ],
+  "area": "article4.search",
+  "section": "search",
+  "title": "Для пошуковиків",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article4",
+   "label": "Стаття 4",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 170
+ },
+ {
+  "key": "article5.show_page",
+  "type": "bool",
+  "label": "Стаття 5: Показувати на сайті",
+  "pages": [
+   "article5.html"
+  ],
+  "area": "article5.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article5",
+   "label": "Стаття 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "example": "На сайті / Чернетка"
+ },
+ {
+  "key": "article5.show_menu",
+  "type": "bool",
+  "label": "Стаття 5: Пункт у меню",
+  "pages": [
+   "article5.html"
+  ],
+  "area": "article5.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article5",
+   "label": "Стаття 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "example": "Показано / Сховано"
+ },
+ {
+  "key": "article5.name",
+  "label": "Стаття 5: Назва в меню",
+  "pages": [
+   "article5.html"
+  ],
+  "area": "article5.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article5",
+   "label": "Стаття 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 24
+ },
+ {
+  "key": "article5.slug",
+  "type": "token",
+  "label": "Стаття 5: Адреса",
+  "pages": [
+   "article5.html"
+  ],
+  "area": "article5.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article5",
+   "label": "Стаття 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 60,
+  "pattern": "[a-z0-9]+(-[a-z0-9]+)*",
+  "help": "Малі латинські літери, цифри й дефіс. Після зміни старе посилання з реклами й месенджерів перестане відкриватися."
+ },
+ {
+  "key": "article5.h1",
+  "label": "Стаття 5: Головний заголовок",
+  "pages": [
+   "article5.html"
+  ],
+  "area": "article5.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article5",
+   "label": "Стаття 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 80
+ },
+ {
+  "key": "article5.photo_alt",
+  "label": "Стаття 5: Опис головного фото",
+  "pages": [
+   "article5.html"
+  ],
+  "area": "article5.page",
+  "section": "page",
+  "title": "Сторінка",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article5",
+   "label": "Стаття 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 120
+ },
+ {
+  "key": "article5.intro",
+  "label": "Стаття 5: Вступ",
+  "pages": [
+   "article5.html"
+  ],
+  "area": "article5.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article5",
+   "label": "Стаття 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 300
+ },
+ {
+  "key": "article5.parts",
+  "type": "list",
+  "label": "Стаття 5: Частини статті",
+  "pages": [
+   "article5.html"
+  ],
+  "area": "article5.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article5",
+   "label": "Стаття 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "min_items": 0,
+  "max_items": 8,
+  "item_schema": [
+   {
+    "key": "heading",
+    "label": "Підзаголовок",
+    "type": "text",
+    "required": true,
+    "max_len": 80
+   },
+   {
+    "key": "text",
+    "label": "Текст",
+    "type": "text",
+    "required": true,
+    "multiline": true,
+    "max_len": 2000
+   }
+  ]
+ },
+ {
+  "key": "article5.cta",
+  "label": "Стаття 5: Заклик внизу",
+  "pages": [
+   "article5.html"
+  ],
+  "area": "article5.body",
+  "section": "body",
+  "title": "Вміст",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article5",
+   "label": "Стаття 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 80,
+  "example": "Хочете так само? Оберіть дати"
+ },
+ {
+  "key": "article5.title",
+  "label": "Стаття 5: Назва вкладки",
+  "pages": [
+   "article5.html"
+  ],
+  "area": "article5.search",
+  "section": "search",
+  "title": "Для пошуковиків",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article5",
+   "label": "Стаття 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 70
+ },
+ {
+  "key": "article5.description",
+  "label": "Стаття 5: Опис для Google",
+  "pages": [
+   "article5.html"
+  ],
+  "area": "article5.search",
+  "section": "search",
+  "title": "Для пошуковиків",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "page_article5",
+   "label": "Стаття 5",
+   "write_cap": "content.edit",
+   "category": "pages"
+  },
+  "max_len": 170
+ },
+ {
   "key": "home.show_included",
   "type": "bool",
   "label": "Розділ «Що входить у вартість»",
@@ -4625,7 +7355,17 @@
    "smereka.html",
    "yalivets.html",
    "kedryna.html",
-   "contacts.html"
+   "contacts.html",
+   "offer1.html",
+   "offer2.html",
+   "offer3.html",
+   "offer4.html",
+   "offer5.html",
+   "article1.html",
+   "article2.html",
+   "article3.html",
+   "article4.html",
+   "article5.html"
   ],
   "area": "shared.settings",
   "section": "settings",
@@ -4652,7 +7392,17 @@
    "smereka.html",
    "yalivets.html",
    "kedryna.html",
-   "contacts.html"
+   "contacts.html",
+   "offer1.html",
+   "offer2.html",
+   "offer3.html",
+   "offer4.html",
+   "offer5.html",
+   "article1.html",
+   "article2.html",
+   "article3.html",
+   "article4.html",
+   "article5.html"
   ],
   "area": "shared.settings",
   "section": "settings",
@@ -4680,7 +7430,17 @@
    "smereka.html",
    "yalivets.html",
    "kedryna.html",
-   "contacts.html"
+   "contacts.html",
+   "offer1.html",
+   "offer2.html",
+   "offer3.html",
+   "offer4.html",
+   "offer5.html",
+   "article1.html",
+   "article2.html",
+   "article3.html",
+   "article4.html",
+   "article5.html"
   ],
   "area": "shared.settings",
   "section": "settings",
@@ -4708,7 +7468,17 @@
    "smereka.html",
    "yalivets.html",
    "kedryna.html",
-   "contacts.html"
+   "contacts.html",
+   "offer1.html",
+   "offer2.html",
+   "offer3.html",
+   "offer4.html",
+   "offer5.html",
+   "article1.html",
+   "article2.html",
+   "article3.html",
+   "article4.html",
+   "article5.html"
   ],
   "area": "shared.settings",
   "section": "settings",

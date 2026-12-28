@@ -6,11 +6,15 @@
 //   {{s:ключ|sq}}, {{s:ключ|dq}} значення поля всередині рядка JavaScript в одинарних чи подвійних лапках.
 //   {{o:картинка}} назва картинки для соцмереж: залежить від значень на ній (scripts/og-cards.mjs).
 //   {{m:місце|wШирина}} файл фото в цьому місці, {{m:місце|h}} його висота (scripts/media-slots.mjs).
+//   {{r:ключ}} абзаци, списки й посилання з простої розмітки (scripts/richtext.mjs), {{d:ключ}} дата 28.02.2027.
 // Посилання в тексті поля має вигляд {price.fast.landing} чи {terms.fast_days|dw-g}.
 // Оформлення в тексті ({1}…{/1}, {2/}) це посилання на теги з опису поля: людина може їх переставити чи прибрати,
 // але не може дописати новий тег чи атрибут.
 
-const MARK = /\{\{([tajvqnloms]):([a-z0-9_.]+)(?:\|([a-z0-9-]+))?\}\}/g;
+import { MENU_EACH, MENU_TIMED } from './pages.mjs';
+import { parseRich } from './richtext.mjs';
+
+const MARK = /\{\{([tajvqnlomsrd]):([a-z0-9_.]+)(?:\|([a-z0-9-]+))?\}\}/g;
 const TOKEN = /\{(\/?)(\d+)(\/?)\}/g;
 export const REF = /\{((?:price|terms|contacts|plan)(?:\.[a-z0-9_]+)+)(?:\|([a-z-]+))?\}/g;
 
@@ -118,6 +122,25 @@ function literal(text, sources, escape) {
 }
 export const resolve = (text, sources) => literal(text, sources, (s) => s);
 
+// Абзаци й списки з простої розмітки: теги пише збірка, людина лише текст; посилання вже перевірені розбором.
+export function richHtml(value, sources = {}) {
+  const nodes = (list) => list.map((n) => {
+    if (n.t === 'text') return literal(n.v, sources, escapeText);
+    if (n.t === 'br') return '<br>';
+    if (n.t === 'link') return `<a href="${escapeAttr(n.href)}">${nodes(n.c)}</a>`;
+    const tag = n.t === 'bold' ? 'strong' : 'em';
+    return `<${tag}>${nodes(n.c)}</${tag}>`;
+  }).join('');
+  return parseRich(value).map((b) => (b.type === 'ul' ? `<ul>${b.items.map((item) => `<li>${nodes(item)}</li>`).join('')}</ul>` : `<p>${nodes(b.inline)}</p>`)).join('');
+}
+
+const shownDate = (value) => {
+  if (value === '') return '';
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
+  if (!m) throw new Error('Недобра дата');
+  return `${m[3]}.${m[2]}.${m[1]}`;
+};
+
 function valueOf(values, key) {
   if (!Object.hasOwn(values, key) || typeof values[key] !== 'string') throw new Error(`Немає значення для поля ${key}`);
   return values[key];
@@ -187,7 +210,7 @@ function linkedValues(fields, values) {
 // JSON-LD, {{letter:поле}} перша літера, {{opt:поле}}…{{/opt}} частина, якої нема без значення, {{number:2}} номер
 // пункту за місцем, {{pick:поле}}{{=назва}}…{{/pick}} один із шматків шаблону за назвою (перший типовий).
 const EACH = /\{\{each:([a-z0-9_.]+)\}\}([\s\S]*?)\{\{\/each\}\}/g;
-const PIECE = /\{\{opt:([a-z0-9_]+)\}\}([\s\S]*?)\{\{\/opt\}\}|\{\{(i|ij|letter):([a-z0-9_]+)\}\}|\{\{number:([1-9])\}\}|\{\{pick:([a-z0-9_]+)\}\}([\s\S]*?)\{\{\/pick\}\}/g;
+const PIECE = /\{\{opt:([a-z0-9_]+)\}\}([\s\S]*?)\{\{\/opt\}\}|\{\{(i|ij|ir|letter):([a-z0-9_]+)\}\}|\{\{number:([1-9])\}\}|\{\{pick:([a-z0-9_]+)\}\}([\s\S]*?)\{\{\/pick\}\}/g;
 
 // Значення вибирає лише назву з тих, що вже є в шаблоні: саме воно на сторінку не потрапляє.
 function pickPiece(value, choices) {
@@ -205,6 +228,7 @@ function renderItem(template, item, sources, index) {
     const value = item[field] ?? '';
     if (typeof value !== 'string') throw new Error(`Пункт списку: «${field}» не текст`);
     if (kind === 'ij') return escapeJson(resolve(value, sources));
+    if (kind === 'ir') return richHtml(value, sources);
     if (kind === 'letter') return escapeText(Array.from(resolve(value, sources).trim())[0]?.toUpperCase() ?? '');
     return literal(value, sources, escapeText);
   });
@@ -219,7 +243,7 @@ function renderList(key, body, values, sources) {
 }
 
 // ---------- показати чи сховати (spec/SPEC-blocks.md) ----------
-// {{show:ключ}}…{{/show}}: шматок є, коли значення «так» або непорожній текст. Обробляється на самому шаблоні, ще
+// {{show:ключ}}…{{/show}}: шматок є, коли значення «так», непорожній текст чи непорожній список. Обробляється на самому шаблоні, ще
 // до підстановки, тож мітки в тексті людини нічого не ховають. Мітки можуть вкладатись.
 const SHOW = /\{\{show:([a-z0-9_.]+)\}\}|\{\{\/show\}\}/g;
 export function applyShow(template, values) {
@@ -238,8 +262,8 @@ export function applyShow(template, values) {
     let off = false;
     if (!hidden) {
       const value = values[m[1]];
-      if (typeof value !== 'boolean' && typeof value !== 'string') throw new Error(`Немає значення для показу ${m[1]}`);
-      off = value === false || value === '';
+      if (typeof value !== 'boolean' && typeof value !== 'string' && !Array.isArray(value)) throw new Error(`Немає значення для показу ${m[1]}`);
+      off = value === false || value === '' || (Array.isArray(value) && !value.length);
     }
     open.push(off || hidden > 0);
     if (off || hidden) hidden++;
@@ -262,6 +286,9 @@ function checkNumbers(fields, values) {
 export function renderPage(source, fields, own, sources = {}) {
   const byKey = new Map(fields.map((f) => [f.key, f]));
   const values = linkedValues(fields, own);
+  // меню нових сторінок рахує збірка (scripts/pages.mjs); хто його не порахував, той сторінок не має
+  if (!Object.hasOwn(values, MENU_EACH)) values[MENU_EACH] = [];
+  if (!Object.hasOwn(values, MENU_TIMED)) values[MENU_TIMED] = '';
   // порожнє необов'язкове поле база в документ не кладе зовсім: для збірки це порожній рядок
   for (const f of fields) if (f.required === false && f.type !== 'list' && (values[f.key] ?? null) === null) values[f.key] = '';
   checkNumbers(fields, values);
@@ -296,6 +323,8 @@ export function renderPage(source, fields, own, sources = {}) {
       return escapeScript(resolve(valueOf(values, key), sources), format);
     }
     if (kind === 't') return renderText(valueOf(values, key), field.tokens, values, sources);
+    if (kind === 'r') return richHtml(valueOf(values, key), sources);
+    if (kind === 'd') return shownDate(valueOf(values, key));
     const text = resolve(valueOf(values, key), sources);
     return kind === 'a' ? escapeAttr(text) : escapeJson(text);
   });

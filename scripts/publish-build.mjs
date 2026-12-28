@@ -9,6 +9,7 @@ import { dirname, join, resolve, sep } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { checkPages, listSite } from './live-files.mjs';
 import { planMedia } from './media-build.mjs';
+import { menuValues, pageProblems, pageStates, pageUrl, sitemap, withPageDefaults } from './pages.mjs';
 import { missingImages, siteSources } from './og-cards.mjs';
 import { findSecrets } from './secrets-check.mjs';
 import { formatRef, KEPT, renderPage, sourcesFrom, withSame } from './site-render.mjs';
@@ -83,30 +84,61 @@ const templates = (root, dir) => readdirSync(new URL(dir, root), { withFileTypes
   .flatMap((e) => (e.isDirectory() ? templates(root, `${dir}${e.name}/`) : [`${dir}${e.name}`]));
 const EXTRA = ['llms.txt', 'js/page.js', 'js/site.js', 'site.webmanifest'];
 
+// ---------- нові сторінки (spec/SPEC-pages.md) ----------
+const WRONG = { required: 'не заповнено', page_any: 'бракує головного вмісту', slug_bad: 'адреса не годиться', slug_taken: 'адреса вже зайнята' };
+
+// Місця є лише в сайту, якому їх завели. Вади на сторінках «на сайті» зупиняють усю публікацію.
+function pagesOf(root, values) {
+  if (!existsSync(new URL('site/pages.json', root))) return null;
+  const manifest = json(root, 'site/pages.json');
+  const filled = withPageDefaults(manifest, values);
+  const states = pageStates(manifest, filled);
+  const wrong = pageProblems(manifest, filled).map((p) => {
+    const page = states.find((s) => s.slot === p.slot);
+    return `${page.typeName} «${page.name || page.n}»: ${WRONG[p.problem]} (${p.key})`;
+  });
+  if (wrong.length) fail(`Сторінку не можна опублікувати: ${wrong.slice(0, 5).join('; ')}`);
+  return { manifest, values: { ...filled, ...menuValues(manifest, filled) }, files: new Map(states.map((s) => [s.file, s.on ? `${s.slug}.html` : null])) };
+}
+
 // Текстові файли сайту: сторінки, llms.txt, скрипти, манифест. Без запису на диск, щоб перевіряти тестами.
-export function buildPages(root, payload, { noindex = false, place = null, currency = place?.currency } = {}) {
+// sitemapSource: власний sitemap.xml сайту, якщо є (до нього дописуються лише нові адреси).
+export function buildPages(root, payload, { noindex = false, place = null, currency = place?.currency, sitemapSource = '' } = {}) {
   const same = json(root, 'site/same.json');
   checkPayload(payload, same);
   const fields = withSame(json(root, 'site/linked/fields.json'), same);
-  const { values } = payload;
+  const pages = pagesOf(root, payload.values);
+  const values = pages ? pages.values : payload.values;
   const chosen = Object.fromEntries(Object.entries(values).filter(([k, v]) => k.startsWith('photo.') && v !== null).map(([k, v]) => [k.slice(6), v]));
   const sources = siteSources(json(root, 'site/media.json'), json(root, 'site/og.json'), sourcesFrom(values), chosen);
   const render = (shown) => {
     const files = new Map();
     for (const file of templates(root, 'site/linked/templates/')) {
+      const source = file.slice('site/linked/templates/'.length);
+      const name = pages?.files.has(source) ? pages.files.get(source) : source;
+      if (!name) continue;                                                     // місце без сторінки
+      if (files.has(name)) fail(`Дві сторінки з однією адресою: ${name}`);
       let template = read(root, file);
       if (noindex) template = template.replace(/<head>/, '<head>\n<meta name="robots" content="noindex, nofollow">');
-      files.set(file.slice('site/linked/templates/'.length), renderPage(template, fields, shown, sources));
+      const origin = place?.origin;
+      template = template.replace(/\{\{page:url\}\}/g, () => (origin ? pageUrl(origin, name) : name))
+        .replace(/\{\{page:base\}\}/g, () => (origin ? `${origin}/` : ''));
+      files.set(name, renderPage(template, fields, shown, sources));
     }
     // є не в кожного сайту: у того, чиї скрипти стоять прямо в сторінках, цих файлів нема
     for (const file of EXTRA.filter((name) => existsSync(new URL(`site/linked/${name}`, root)))) files.set(file, renderPage(read(root, `site/linked/${file}`), [], {}, sources));
     return files;
   };
   const files = render(values);
+  const map = pages && place?.origin
+    ? sitemap([...files.keys()].filter((name) => name.endsWith('.html') && name !== '404.html').map((name) => pageUrl(place.origin, name)), sitemapSource)
+    : null;
   const hidden = withoutKept(values);
   const stale = staleValues(JSON.stringify(hidden) !== JSON.stringify(values) ? render(hidden) : files, values, payload.live, currency);
   if (stale.length) fail(`Лишились старі значення: ${stale.slice(0, 5).map((s) => `${s.value} (${s.page})`).join(', ')}`);
-  return place ? new Map([...files].map(([name, text]) => [name, placeSite(text, place)])) : files;
+  const out = place ? new Map([...files].map(([name, text]) => [name, placeSite(text, place)])) : files;
+  if (map) out.set('sitemap.xml', map);
+  return out;
 }
 
 // Справжній сайт клієнта (spec/SPEC-publish-live.md): його теку копіюємо файл за файлом, як є; сторінки з полями
@@ -114,7 +146,13 @@ export function buildPages(root, payload, { noindex = false, place = null, curre
 function copySite(source, out, live, rendered) {
   const { files } = listSite(source, live);
   checkPages(source, files, live);
-  if ([...rendered].sort().join() !== Object.keys(live.pages).sort().join()) fail('Шаблони й перелік сторінок різні: підключіть сайт знову');
+  // нові сторінки й sitemap складає збірка сама: у переліку наявних їх нема й не може бути файла з такою назвою
+  const all = [...rendered];
+  const added = all.filter((name) => !Object.hasOwn(live.pages, name) && name !== 'sitemap.xml');
+  const known = all.filter((name) => Object.hasOwn(live.pages, name));
+  if (known.sort().join() !== Object.keys(live.pages).sort().join()) fail('Шаблони й перелік сторінок різні: підключіть сайт знову');
+  const taken = added.filter((name) => files.includes(name));
+  if (taken.length) fail(`Адреса нової сторінки вже є серед файлів сайту: ${taken.join(', ')}`);
   for (const file of files.filter((name) => !Object.hasOwn(live.pages, name))) {
     mkdirSync(dirname(join(out, file)), { recursive: true });
     copyFileSync(join(source, file), join(out, file));
@@ -130,10 +168,11 @@ function main(args) {
   if (!outDir) fail('Треба: node scripts/publish-build.mjs <дані.json> <статичні файли> <фото> <тека-вихід> [--noindex]');
   const payload = JSON.parse(readFileSync(dataFile, 'utf8'));
   const place = existsSync(new URL('site/publish.json', here)) ? json(here, 'site/publish.json') : null;
-  const files = buildPages(here, payload, { noindex: noindex || Boolean(place?.noindex), place });
   const live = place?.live ?? null;
   const out = resolve(outDir);
   const source = resolve(assets);
+  const own = join(source, 'sitemap.xml');
+  const files = buildPages(here, payload, { noindex: noindex || Boolean(place?.noindex), place, sitemapSource: existsSync(own) ? readFileSync(own, 'utf8') : '' });
   // теку виходу прибираємо перед збіркою, тож вона не може бути самою текою сайту чи містити її
   if (source === out || source.startsWith(out + sep)) fail('Тека виходу не може містити теку сайту');
   rmSync(out, { recursive: true, force: true });
@@ -156,10 +195,10 @@ function main(args) {
     const flat = sourcesFrom(payload.values);
     writeFileSync(sources, JSON.stringify(flat));
     const hero = payload.values['photo.hero'];
-    const own = hero ? ['--photo', join(resolve(photos), 'hero', `${hero.id}-928.webp`)] : [];
-    if (own.length) { flat['photo.hero'] = hero.id; writeFileSync(sources, JSON.stringify(flat)); }
+    const photo = hero ? ['--photo', join(resolve(photos), 'hero', `${hero.id}-928.webp`)] : [];
+    if (photo.length) { flat['photo.hero'] = hero.id; writeFileSync(sources, JSON.stringify(flat)); }
     if (cards) {
-      node('og-build.mjs', [resolve(assets), join(tmp, 'og'), '--sources', sources, ...own]);
+      node('og-build.mjs', [resolve(assets), join(tmp, 'og'), '--sources', sources, ...photo]);
       cpSync(join(tmp, 'og'), join(out, 'img'), { recursive: true });
     }
   } finally {

@@ -2,6 +2,8 @@
 // Чистий модуль без Node: його читатиме й браузер.
 const ID = /^[0-9a-f]{8}$/;
 export const variantName = (slot, width, id) => `m/${slot}-${width}-${id}.webp`;
+// Місце нової сторінки («empty») свого фото на сайті не має: до вибору там порожня картинка (лише в перегляді).
+export const EMPTY_PHOTO = 'page-empty.webp';
 
 // Копія для перегляду: кожна <img>, що бере фото з місця, дістає назву місця, щоб перегляд міг її замінити.
 export const markPhotos = (html) => html.replace(/<img\b[^>]*>/g, (tag) => {
@@ -26,7 +28,7 @@ export function withMedia(slots, sources, chosen = {}) {
   for (const slot of slots) {
     const own = Object.hasOwn(chosen, slot.id) ? chosen[slot.id] : null;
     if (own && (typeof own.id !== 'string' || !ID.test(own.id))) throw new Error(`Недобрий файл для місця ${slot.id}`);
-    for (const f of slot.files) out[`m.${slot.id}.w${f.w}`] = own ? variantName(slot.id, f.w, own.id) : f.file;
+    for (const f of slot.files) out[`m.${slot.id}.w${f.w}`] = own ? variantName(slot.id, f.w, own.id) : slot.empty ? EMPTY_PHOTO : f.file;
     // знімок переписки буває будь-якої висоти: сторінка мусить знати нову, щоб не стрибати під час завантаження
     if (slot.kind === 'chat') {
       const h = own ? own.h : slot.files[0].h;
@@ -40,7 +42,7 @@ export function withMedia(slots, sources, chosen = {}) {
 // Замість назви файлу мітка місця, щоб заміна дійшла до кожної сторінки. Фото, якого нема в описі, людина поміняти
 // не змогла б, тож на ньому зупиняємось.
 export function linkPhotos(source, page, slots) {
-  const photos = new Map(slots.flatMap((s) => s.files.map((f) => [f.file, `{{m:${s.id}|w${f.w}}}`])));
+  const photos = new Map(slots.filter((s) => !s.empty).flatMap((s) => s.files.map((f) => [f.file, `{{m:${s.id}|w${f.w}}}`])));
   return source.replace(/(img\/)((?:[a-z0-9_-]+\/)?[a-z0-9_-]+\.webp)/g, (all, dir, file) => {
     if (!photos.has(file)) throw new Error(`${page}: фото ${file} нема в описі місць (media.json)`);
     return dir + photos.get(file);
@@ -61,8 +63,8 @@ export function checkSlots(slots) {
     if (new Set(slot.files.map((f) => f.w)).size !== slot.files.length) bad(slot, 'два файли однакової ширини');
     for (const f of slot.files) {
       if (!size(f.w) || !size(f.h)) bad(slot, `недобрий розмір ${f.file}`);
-      if (typeof f.file !== 'string' || names.has(f.file)) bad(slot, `файл ${f.file} уже в іншому місці`);
-      names.add(f.file);
+      if (slot.empty ? f.file !== undefined : typeof f.file !== 'string' || names.has(f.file)) bad(slot, `файл ${f.file} уже в іншому місці`);
+      if (!slot.empty) names.add(f.file);
     }
   }
   return slots;
