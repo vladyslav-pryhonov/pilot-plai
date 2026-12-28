@@ -13,6 +13,7 @@
 
 import { MENU_EACH, MENU_TIMED } from './pages.mjs';
 import { parseRich } from './richtext.mjs';
+import { themeValues } from './theme.mjs';
 
 const MARK = /\{\{([tajvqnlomsrd]):([a-z0-9_.]+)(?:\|([a-z0-9-]+))?\}\}/g;
 const TOKEN = /\{(\/?)(\d+)(\/?)\}/g;
@@ -289,6 +290,8 @@ export function renderPage(source, fields, own, sources = {}) {
   // меню нових сторінок рахує збірка (scripts/pages.mjs); хто його не порахував, той сторінок не має
   if (!Object.hasOwn(values, MENU_EACH)) values[MENU_EACH] = [];
   if (!Object.hasOwn(values, MENU_TIMED)) values[MENU_TIMED] = '';
+  // знак сайту чи свій логотип: вирішує вибране фото (scripts/theme.mjs)
+  Object.assign(values, themeValues(values));
   // порожнє необов'язкове поле база в документ не кладе зовсім: для збірки це порожній рядок
   for (const f of fields) if (f.required === false && f.type !== 'list' && (values[f.key] ?? null) === null) values[f.key] = '';
   checkNumbers(fields, values);

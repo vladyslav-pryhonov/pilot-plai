@@ -39,6 +39,7 @@ export function checkPicture(slot, frames, picture) {
   if (width * height > MAX_PIXELS) return 'У фото забагато пікселів: зменште його (до 64 мегапікселів).';
   if (slot.kind === 'chat') return Math.round((height * largest(slot).w) / width) > MAX_CHAT_HEIGHT ? 'Знімок задовгий: розбийте переписку на кілька знімків.' : null;
   if (slot.kind === 'cutout' && !transparent) return 'Потрібне фото з прозорим фоном (PNG чи WebP): людина вирізана, фону нема.';
+  if (slot.kind === 'logo' && !transparent) return 'Потрібен логотип із прозорим фоном (PNG чи WebP): без нього навколо буде прямокутник.';
   return null;
 }
 
@@ -70,6 +71,15 @@ export function placement(slot, frames, picture, focus, mode = 'auto', zoom = 1)
     const part = Math.max(1, Math.round(height / z));
     const src = { x: Math.round((width - w) * at.x), y: Math.round((height - part) * at.y), w, h: part };
     return { canvas: { w: top.w, h }, src, dst: { x: 0, y: 0, w: top.w, h }, fit: 'cover', at };
+  }
+  if (slot.kind === 'logo') {
+    // ширина стала, висота за самим знаком (прозорі поля зрізані); вищий за широкий вміщаємо в квадрат
+    const h = Math.max(1, Math.min(top.w, Math.round((top.w * box.h) / box.w)));
+    const scale = Math.min(top.w / box.w, h / box.h);
+    const w = Math.max(1, Math.round(box.w * scale));
+    const tall = Math.max(1, Math.round(box.h * scale));
+    const dst = { x: Math.round((top.w - w) / 2), y: Math.round((h - tall) / 2), w, h: tall };
+    return { canvas: { w: top.w, h }, src: { x: box.x, y: box.y, w: box.w, h: box.h }, dst, fit: 'contain', at: spot(0.5, 0.5) };
   }
   if (slot.kind === 'cutout') {
     // з боків і зверху лишаємо прозорий край навіть наближену: там контур, і картинка для соцмереж вимагає прозорості

@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>{{t:yalivets.meta.title_1}}</title>
 <meta name="description" content="{{a:yalivets.meta.meta_1}}">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Cpath d='M8 0H44V36L36 44H0V8Z' fill='%23141B13'/%3E%3Crect x='8' y='8' width='28' height='7' fill='%23DDA23F'/%3E%3Crect x='8' y='15' width='7' height='19' fill='%23EDE6D6'/%3E%3Crect x='29' y='15' width='7' height='19' fill='%23EDE6D6'/%3E%3C/svg%3E">
+{{show:theme.mark}}<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Cpath d='M8 0H44V36L36 44H0V8Z' fill='%23141B13'/%3E%3Crect x='8' y='8' width='28' height='7' fill='%23DDA23F'/%3E%3Crect x='8' y='15' width='7' height='19' fill='%23EDE6D6'/%3E%3Crect x='29' y='15' width='7' height='19' fill='%23EDE6D6'/%3E%3C/svg%3E">{{/show}}{{show:theme.logo}}<link rel="icon" href="img/{{m:logo|w576}}">{{/show}}
 <link rel="preload" href="fonts/spectral-normal-600-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/base.css">
@@ -130,14 +130,14 @@ footer{background:var(--dusk-deep);color:#C7BBA4;padding:56px 0 26px;border-top:
 <header class="site">
   <div class="wrap nav-row">
     <a href="index.html" class="logo" aria-label="{{a:shared.header.aria_1}}">
-      <svg width="34" height="34" viewBox="0 0 44 44" aria-hidden="true">
+      {{show:theme.mark}}<svg width="34" height="34" viewBox="0 0 44 44" aria-hidden="true">
         <defs><linearGradient id="lgH" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2E3E2C"/><stop offset="100%" stop-color="#141B13"/></linearGradient></defs>
         <path d="M8 0H44V36L36 44H0V8Z" fill="url(#lgH)"/>
         <rect x="8" y="8" width="28" height="7" fill="#DDA23F"/>
         <rect x="8" y="15" width="7" height="19" fill="#EDE6D6"/>
         <rect x="29" y="15" width="7" height="19" fill="#EDE6D6"/>
-      </svg>
-      <span class="logo-text"><strong>{{t:shared.header.strong_1}}</strong><span>{{t:shared.header.span_1}}</span></span>
+      </svg>{{/show}}{{show:theme.logo}}<img src="img/{{m:logo|w576}}" alt="{{a:shared.header.strong_1}}" height="34" style="width:auto;max-width:180px;height:34px;object-fit:contain">{{/show}}
+      {{show:theme.name}}<span class="logo-text"><strong>{{t:shared.header.strong_1}}</strong><span>{{t:shared.header.span_1}}</span></span>{{/show}}
     </a>
     <nav class="primary" aria-label="{{a:shared.header.aria_2}}">
       <a href="index.html#cabins" class="active">{{t:shared.header.a_1}}</a>
@@ -234,8 +234,8 @@ footer{background:var(--dusk-deep);color:#C7BBA4;padding:56px 0 26px;border-top:
     <div class="footer-grid">
       <div>
         <div class="footer-logo">
-          <svg width="30" height="30" viewBox="0 0 44 44" aria-hidden="true"><path d="M8 0H44V36L36 44H0V8Z" fill="rgba(237,230,214,.1)"/><rect x="8" y="8" width="28" height="7" fill="#DDA23F"/><rect x="8" y="15" width="7" height="19" fill="#EDE6D6"/><rect x="29" y="15" width="7" height="19" fill="#EDE6D6"/></svg>
-          <h5 style="font-family:'Spectral',serif;color:var(--paper);font-weight:600;font-size:1.15rem">{{t:shared.footer.h5_1}}</h5>
+          {{show:theme.mark}}<svg width="30" height="30" viewBox="0 0 44 44" aria-hidden="true"><path d="M8 0H44V36L36 44H0V8Z" fill="rgba(237,230,214,.1)"/><rect x="8" y="8" width="28" height="7" fill="#DDA23F"/><rect x="8" y="15" width="7" height="19" fill="#EDE6D6"/><rect x="29" y="15" width="7" height="19" fill="#EDE6D6"/></svg>{{/show}}{{show:theme.logo}}<img src="img/{{m:logo|w576}}" alt="{{a:shared.header.strong_1}}" height="30" style="width:auto;max-width:180px;height:30px;object-fit:contain">{{/show}}
+          {{show:theme.name}}<h5 style="font-family:'Spectral',serif;color:var(--paper);font-weight:600;font-size:1.15rem">{{t:shared.footer.h5_1}}</h5>{{/show}}
         </div>
         <p>{{t:shared.footer.p_1}}</p>
         <div class="footer-social">

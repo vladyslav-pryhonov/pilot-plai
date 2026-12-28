@@ -30,7 +30,7 @@ export function withMedia(slots, sources, chosen = {}) {
     if (own && (typeof own.id !== 'string' || !ID.test(own.id))) throw new Error(`Недобрий файл для місця ${slot.id}`);
     for (const f of slot.files) out[`m.${slot.id}.w${f.w}`] = own ? variantName(slot.id, f.w, own.id) : slot.empty ? EMPTY_PHOTO : f.file;
     // знімок переписки буває будь-якої висоти: сторінка мусить знати нову, щоб не стрибати під час завантаження
-    if (slot.kind === 'chat') {
+    if (slot.kind === 'chat' || slot.kind === 'logo') {
       const h = own ? own.h : slot.files[0].h;
       if (!Number.isInteger(h) || h < 1 || h > 4000) throw new Error(`Недобра висота знімка: ${slot.id}`);
       out[`m.${slot.id}.h`] = h;

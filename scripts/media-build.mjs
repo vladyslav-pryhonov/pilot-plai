@@ -11,6 +11,7 @@ import { variantName, withMedia } from './media-slots.mjs';
 import { pythonPath } from './og-cards.mjs';
 
 // Які файли потрібні: from (без розширення, у сховищі), to (як назве його сторінка), точний розмір і чи мусить бути прозорий фон.
+const VARIABLE = ['chat', 'logo'];          // висота своя в кожного файлу
 export function planMedia(slots, values) {
   const chosen = {};
   for (const [key, value] of Object.entries(values)) {
@@ -19,7 +20,7 @@ export function planMedia(slots, values) {
   withMedia(slots, {}, chosen);                        // чуже місце, недобра назва чи висота: помилка тут
   return slots.filter((slot) => Object.hasOwn(chosen, slot.id)).flatMap((slot) => slot.files.map((file) => {
     const { id, h } = chosen[slot.id];
-    return { slot: slot.id, from: `${slot.id}/${id}-${file.w}`, to: variantName(slot.id, file.w, id), w: file.w, h: slot.kind === 'chat' ? h : file.h, alpha: slot.kind === 'cutout' };
+    return { slot: slot.id, from: `${slot.id}/${id}-${file.w}`, to: variantName(slot.id, file.w, id), w: file.w, h: VARIABLE.includes(slot.kind) ? h : file.h, alpha: slot.kind === 'cutout' || slot.kind === 'logo' };
   }));
 }
 

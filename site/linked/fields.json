@@ -7282,6 +7282,76 @@
   "max_len": 170
  },
  {
+  "key": "theme.accent",
+  "type": "token",
+  "label": "Колір сайту",
+  "max_len": 7,
+  "pattern": "#[0-9A-Fa-f]{6}",
+  "help": "Код кольору, наприклад #74B3C4.",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html",
+   "offer1.html",
+   "offer2.html",
+   "offer3.html",
+   "offer4.html",
+   "offer5.html",
+   "article1.html",
+   "article2.html",
+   "article3.html",
+   "article4.html",
+   "article5.html"
+  ],
+  "area": "theme.look",
+  "section": "theme",
+  "title": "Колір і логотип",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "site_theme",
+   "label": "Колір і логотип",
+   "write_cap": "settings.edit",
+   "category": "theme"
+  }
+ },
+ {
+  "key": "theme.logo_name",
+  "type": "bool",
+  "label": "У логотипі вже є назва",
+  "example": "Так / Ні",
+  "pages": [
+   "index.html",
+   "smereka.html",
+   "yalivets.html",
+   "kedryna.html",
+   "contacts.html",
+   "offer1.html",
+   "offer2.html",
+   "offer3.html",
+   "offer4.html",
+   "offer5.html",
+   "article1.html",
+   "article2.html",
+   "article3.html",
+   "article4.html",
+   "article5.html"
+  ],
+  "area": "theme.look",
+  "section": "theme",
+  "title": "Колір і логотип",
+  "tokens": [],
+  "required": false,
+  "group": {
+   "key": "site_theme",
+   "label": "Колір і логотип",
+   "write_cap": "settings.edit",
+   "category": "theme"
+  }
+ },
+ {
   "key": "home.show_included",
   "type": "bool",
   "label": "Розділ «Що входить у вартість»",

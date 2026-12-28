@@ -13,6 +13,7 @@ import { menuValues, pageProblems, pageStates, pageUrl, sitemap, withPageDefault
 import { missingImages, siteSources } from './og-cards.mjs';
 import { findSecrets } from './secrets-check.mjs';
 import { formatRef, KEPT, renderPage, sourcesFrom, withSame } from './site-render.mjs';
+import { accentProblem, chosenAccent, recolor, recolorMap } from './theme.mjs';
 
 const here = new URL('../', import.meta.url);
 const read = (root, path) => readFileSync(new URL(path, root), 'utf8');
@@ -101,9 +102,21 @@ function pagesOf(root, values) {
   return { manifest, values: { ...filled, ...menuValues(manifest, filled) }, files: new Map(states.map((s) => [s.file, s.on ? `${s.slug}.html` : null])) };
 }
 
+// ---------- колір (spec/SPEC-theme.md) ----------
+// Що на що міняти в готових файлах. Порожньо, коли сайт без теми чи колір не міняли.
+export function accentMap(root, values) {
+  if (!existsSync(new URL('site/theme.json', root))) return {};
+  const theme = json(root, 'site/theme.json');
+  const accent = chosenAccent(theme, values);
+  const wrong = accentProblem(theme, accent);
+  if (wrong) fail(wrong === 'contrast' ? `Колір ${accent} на темному не читається: оберіть світліший` : 'Колір записано не так: потрібен код на зразок #74B3C4');
+  return recolorMap(theme, accent);
+}
+
 // Текстові файли сайту: сторінки, llms.txt, скрипти, манифест. Без запису на диск, щоб перевіряти тестами.
 // sitemapSource: власний sitemap.xml сайту, якщо є (до нього дописуються лише нові адреси).
-export function buildPages(root, payload, { noindex = false, place = null, currency = place?.currency, sitemapSource = '' } = {}) {
+// asis: сторінки без полів, які копіюються як є (spec/SPEC-publish-live.md): у sitemap вони теж мають бути.
+export function buildPages(root, payload, { noindex = false, place = null, currency = place?.currency, sitemapSource = '', asis = place?.live?.asis ?? [] } = {}) {
   const same = json(root, 'site/same.json');
   checkPayload(payload, same);
   const fields = withSame(json(root, 'site/linked/fields.json'), same);
@@ -131,12 +144,16 @@ export function buildPages(root, payload, { noindex = false, place = null, curre
   };
   const files = render(values);
   const map = pages && place?.origin
-    ? sitemap([...files.keys()].filter((name) => name.endsWith('.html') && name !== '404.html').map((name) => pageUrl(place.origin, name)), sitemapSource)
+    ? sitemap([...files.keys(), ...asis].filter((name) => name.endsWith('.html') && name !== '404.html').map((name) => pageUrl(place.origin, name)), sitemapSource)
     : null;
   const hidden = withoutKept(values);
   const stale = staleValues(JSON.stringify(hidden) !== JSON.stringify(values) ? render(hidden) : files, values, payload.live, currency);
   if (stale.length) fail(`Лишились старі значення: ${stale.slice(0, 5).map((s) => `${s.value} (${s.page})`).join(', ')}`);
-  const out = place ? new Map([...files].map(([name, text]) => [name, placeSite(text, place)])) : files;
+  const colors = accentMap(root, values);
+  const out = new Map([...files].map(([name, text]) => {
+    const painted = recolor(text, colors);
+    return [name, place ? placeSite(painted, place) : painted];
+  }));
   if (map) out.set('sitemap.xml', map);
   return out;
 }
@@ -203,6 +220,16 @@ function main(args) {
     }
   } finally {
     rmSync(tmp, { recursive: true, force: true });
+  }
+  // той самий колір у стилях і скриптах сайту, які копіюються як є
+  const colors = accentMap(here, payload.values);
+  if (Object.keys(colors).length) {
+    for (const file of walk(out).filter((name) => /\.(css|js|svg|webmanifest)$/.test(name) && !files.has(name))) {
+      const path = join(out, file);
+      const text = readFileSync(path, 'utf8');
+      const painted = recolor(text, colors);
+      if (painted !== text) writeFileSync(path, painted);
+    }
   }
   for (const [name, text] of files) {
     const path = join(out, name);

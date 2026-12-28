@@ -1,0 +1,52 @@
+{
+ "accent": "#DDA23F",
+ "shades": {
+  "#BA8329": -0.16,
+  "#EEC486": 0.4
+ },
+ "dark": "#252B23",
+ "ink": "#141B13",
+ "paper": "#F0E8D6",
+ "vars": {
+  "--amber": "#DDA23F",
+  "--amber-deep": "#BA8329"
+ },
+ "colors": [
+  [
+   "Бурштин",
+   "#DDA23F"
+  ],
+  [
+   "Цегла",
+   "#D9845B"
+  ],
+  [
+   "Калина",
+   "#E0787E"
+  ],
+  [
+   "Шавлія",
+   "#A3B58F"
+  ],
+  [
+   "Озеро",
+   "#74B3C4"
+  ],
+  [
+   "Льон",
+   "#D9C27A"
+  ]
+ ],
+ "logo": [
+  {
+   "within": "class=\"logo\"",
+   "name": "<span class=\"logo-text\">"
+  },
+  {
+   "within": "<div class=\"footer-logo\">",
+   "name": "<h5 "
+  }
+ ],
+ "nameKey": "shared.header.strong_1",
+ "buttonKey": "shared.header.a_6"
+}
