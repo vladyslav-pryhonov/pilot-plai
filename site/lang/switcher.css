@@ -1,0 +1,51 @@
+/* Перемикач мови «Плай і Пара»: зрізані кути, хвойна картка, бурштинова позначка вибраної мови.
+   Кольори й шрифти з css/base.css сайту, тож колір власника діє й тут. */
+.lang{position:relative;font-family:'Onest',system-ui,sans-serif;--notch:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:7px;height:44px;padding:0 13px;position:relative;isolation:isolate;color:var(--dusk);font-weight:700;font-size:.8rem;letter-spacing:.08em;background:var(--paper-line);clip-path:var(--notch);transition:background .2s ease,color .2s ease;-webkit-tap-highlight-color:transparent}
+.lang summary::-webkit-details-marker{display:none}
+.lang summary::before{content:"";position:absolute;inset:1px;z-index:-1;background:var(--card);clip-path:var(--notch);transition:background .2s ease}
+.lang__globe{color:var(--amber-deep);flex:none;transition:transform .5s ease,color .2s ease}
+.lang__chevron{flex:none;opacity:.6;transition:transform .2s ease}
+.lang summary:hover{background:var(--amber)}
+.lang summary:hover .lang__globe{transform:rotate(25deg)}
+.lang[open] summary{background:var(--dusk-deep);color:var(--paper)}
+.lang[open] summary::before{background:var(--dusk-deep)}
+.lang[open] .lang__globe{color:var(--amber)}
+.lang[open] .lang__chevron{transform:rotate(180deg);opacity:1}
+/* clip-path обрізає outline: на час фокуса прибираємо зрізані кути, щоб кільце було видно */
+.lang summary:focus-visible{clip-path:none;outline:2px solid var(--focus,#212B20);outline-offset:2px}
+
+.lang__list{position:absolute;right:0;top:calc(100% + 10px);z-index:120;width:216px;margin:0;padding:10px 8px 8px;list-style:none;background:var(--dusk-deep);clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)}
+.lang__list::before{content:"";position:absolute;left:22px;right:8px;top:0;height:2px;background:var(--amber)}
+.lang__list li a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:46px;padding:0 10px 0 14px;color:var(--paper);font-family:'Spectral',Georgia,serif;font-size:1.05rem;text-decoration:none;transition:background .15s ease,padding .15s ease}
+.lang__list li+li a{border-top:1px solid rgba(240,232,214,.09)}
+.lang__list li a b{min-width:34px;padding:4px 0;text-align:center;font:700 .68rem 'Onest',system-ui,sans-serif;letter-spacing:.1em;color:var(--paper);background:rgba(240,232,214,.1);clip-path:polygon(5px 0,100% 0,100% calc(100% - 5px),calc(100% - 5px) 100%,0 100%,0 5px)}
+.lang__list li a:hover{background:rgba(240,232,214,.07);padding-left:18px}
+.lang__list li a[aria-current]{color:var(--amber)}
+.lang__list li a[aria-current] b{background:var(--amber);color:var(--dusk-deep)}
+.lang__list a:focus-visible{outline:2px solid var(--amber);outline-offset:-2px}
+.lang[open] .lang__list{animation:lang-in .18s ease-out both}
+.lang[open] .lang__list li{animation:lang-row .22s ease-out both}
+.lang[open] .lang__list li:nth-child(2){animation-delay:.04s}
+.lang[open] .lang__list li:nth-child(3){animation-delay:.08s}
+@keyframes lang-in{from{opacity:0;transform:translateY(-6px)}}
+@keyframes lang-row{from{opacity:0;transform:translateX(8px)}}
+
+/* у меню телефону: три кнопки в ряд */
+#mobileNav .lang-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+#mobileNav .lang-row a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 4px;border:0;font-size:.86rem;background:var(--paper-deep);color:var(--dusk);clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+#mobileNav .lang-row a[aria-current]{background:var(--dusk-deep);color:var(--amber)}
+#mobileNav .lang-row a:focus-visible{clip-path:none;outline:2px solid var(--focus,#212B20);outline-offset:2px}
+
+/* вузький телефон: квадратна кнопка без значка, щоб назва сайту лишалась в один рядок */
+@media(max-width:480px){
+  header.site .head-actions{gap:4px;flex:none}
+  header.site .nav-row{gap:10px}
+  /* довгий підпис під назвою (tres cabañas en el bosque) переноситься, а не наїжджає на кнопки */
+  header.site .logo,header.site .logo-text{min-width:0}
+  header.site .logo-text span{font-size:.7rem;line-height:1.2}
+  .lang summary{width:44px;padding:0;gap:0}
+  .lang__globe,.lang__chevron{display:none}
+  .lang__list{right:-52px}
+}
+@media(max-width:374px){header.site .lang{display:none}}

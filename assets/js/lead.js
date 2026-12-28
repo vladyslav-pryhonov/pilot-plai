@@ -18,6 +18,39 @@ export const MESSAGES = {
   unavailable: 'Не надіслалося. Напишіть нам напряму, контакти є на цій сторінці.',
 };
 
+// Ті самі слова для мовних версій сайту (spec/SPEC-languages.md): мову каже <html lang>.
+export const TRANSLATED = {
+  en: {
+    contact: 'Enter your Telegram, phone or email.',
+    contactNoEmail: 'Enter your phone or Telegram.',
+    phone: 'Check the number, for example +380 97 123 45 67.',
+    telegram: 'example_pilot',
+    email: 'Check your email.',
+    consent: 'Please agree to the processing of your data.',
+    sending: 'Sending…',
+    tick: 'Tick the box in the small window and the request will be sent.',
+    rate: 'Too many requests in a row. Try later or write to us directly.',
+    captcha: 'We could not confirm that you are a person. Press the button again or write to us directly.',
+    invalid: 'Check the fields and try again.',
+    unavailable: 'Not sent. Write to us directly, the contacts are on this page.',
+  },
+  es: {
+    contact: 'Indique su Telegram, teléfono o correo.',
+    contactNoEmail: 'Indique su teléfono o Telegram.',
+    phone: 'Compruebe el número, por ejemplo +380 97 123 45 67.',
+    telegram: 'example_pilot',
+    email: 'Compruebe el correo.',
+    consent: 'Es necesario aceptar el tratamiento de sus datos.',
+    sending: 'Enviando…',
+    tick: 'Marque la casilla de la ventanita y la solicitud se enviará.',
+    rate: 'Demasiadas solicitudes seguidas. Inténtelo más tarde o escríbanos directamente.',
+    captcha: 'No hemos podido confirmar que usted es una persona. Pulse el botón otra vez o escríbanos directamente.',
+    invalid: 'Revise los campos e inténtelo de nuevo.',
+    unavailable: 'No se ha enviado. Escríbanos directamente, los contactos están en esta página.',
+  },
+};
+export const wordsFor = (lang) => (Object.hasOwn(TRANSLATED, lang) ? TRANSLATED[lang] : MESSAGES);
+
 export function normalizePhone(raw, code = '') {
   const text = String(raw ?? '').trim();
   if (!text || /[^\d\s()+-]/.test(text)) return text;
@@ -61,12 +94,12 @@ export function collect(form) {
 }
 
 // null або [поле, що сказати]. Остаточно перевіряє база; тут лише щоб людина не чекала відповіді через описку.
-export function check({ telegram, phone, email, consent }, hasEmail = true) {
-  if (!telegram && !phone && !email) return hasEmail ? ['telegram', MESSAGES.contact] : ['phone', MESSAGES.contactNoEmail];
-  if (phone && !/^\+\d{7,15}$/.test(phone)) return ['phone', MESSAGES.phone];
-  if (telegram && !/^@[A-Za-z0-9_]{4,32}$/.test(telegram)) return ['telegram', MESSAGES.telegram];
-  if (email && !/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email)) return ['email', MESSAGES.email];
-  return consent ? null : ['consent', MESSAGES.consent];
+export function check({ telegram, phone, email, consent }, hasEmail = true, words = MESSAGES) {
+  if (!telegram && !phone && !email) return hasEmail ? ['telegram', words.contact] : ['phone', words.contactNoEmail];
+  if (phone && !/^\+\d{7,15}$/.test(phone)) return ['phone', words.phone];
+  if (telegram && !/^@[A-Za-z0-9_]{4,32}$/.test(telegram)) return ['telegram', words.telegram];
+  if (email && !/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email)) return ['email', words.email];
+  return consent ? null : ['consent', words.consent];
 }
 
 export function sourceOf({ pathname, search }) {
@@ -110,6 +143,8 @@ function loadTurnstile() {
 
 export function attach(form) {
   const { endpoint, sitekey, consent } = form.dataset;
+  const lang = document.documentElement.lang;
+  const words = wordsFor(lang);
   const status = form.querySelector('[data-lead-status]');
   const box = form.querySelector('[data-lead-captcha]');
   const button = form.querySelector('[type="submit"]');
@@ -133,10 +168,11 @@ export function attach(form) {
         sitekey,
         action: 'lead',
         appearance: 'interaction-only',                         // віконце видно лише за підозри
+        ...(words === MESSAGES ? {} : { language: lang }),      // віконце мовою сторінки, а не браузера
         callback: give,
         'expired-callback': () => { token = ''; },
         'error-callback': () => give(''),
-        'before-interactive-callback': () => { interactive = true; if (busy) say(MESSAGES.tick, 'info'); },
+        'before-interactive-callback': () => { interactive = true; if (busy) say(words.tick, 'info'); },
       });
     } catch { widget = null; give(''); }
   }
@@ -155,7 +191,7 @@ export function attach(form) {
     if (busy) return;
     for (const field of form.querySelectorAll('[aria-invalid="true"]')) field.removeAttribute('aria-invalid');
     const data = collect(form);
-    const wrong = check(data, Boolean(form.elements.email));
+    const wrong = check(data, Boolean(form.elements.email), words);
     if (wrong) {
       const [name, message] = wrong;
       say(message);
@@ -165,19 +201,19 @@ export function attach(form) {
       field?.setAttribute?.('aria-invalid', 'true');
       return field?.focus?.();
     }
-    if (!endpoint || !sitekey) return say(MESSAGES.unavailable);
+    if (!endpoint || !sitekey) return say(words.unavailable);
     busy = true;
     button.setAttribute('aria-disabled', 'true');
-    say(interactive ? MESSAGES.tick : MESSAGES.sending, 'info');
+    say(interactive ? words.tick : words.sending, 'info');
     await prepare();
     const value = await waitToken();
-    say(MESSAGES.sending, 'info');
+    say(words.sending, 'info');
     const result = value ? await send(data, value, sourceOf(location)) : 'captcha';
     busy = false;
     button.removeAttribute('aria-disabled');
     token = '';                                                 // токен одноразовий
     if (widget) window.turnstile.reset(widget);
-    if (result !== 'ok') return say(MESSAGES[result]);
+    if (result !== 'ok') return say(words[result]);
     say('', 'info');
     form.hidden = true;
     if (done) { done.hidden = false; done.tabIndex = -1; done.focus(); }

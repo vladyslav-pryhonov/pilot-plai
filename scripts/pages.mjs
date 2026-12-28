@@ -85,7 +85,7 @@ export function withPageDefaults(manifest, values) {
 
 // ---------- sitemap ----------
 const xml = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-export const pageUrl = (origin, file) => `${origin}/${file === 'index.html' ? '' : file}`;
+export const pageUrl = (origin, file) => `${origin}/${file.replace(/(^|\/)index\.html$/, '$1')}`;
 
 // existing: власний файл сайту, якщо є: його рядки лишаються, дописуємо тільки нові адреси.
 export function sitemap(urls, existing = '') {

@@ -7,6 +7,9 @@ import { spawnSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve, sep } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { alternateTags, checkDictionary, keepLanguage, translateTemplate } from './language-pages.mjs';
+import { addSwitcher, checkSpots, versionsOf } from './language-switcher.mjs';
+import { enabledLanguages, languageSite } from './languages.mjs';
 import { checkPages, listSite } from './live-files.mjs';
 import { planMedia } from './media-build.mjs';
 import { menuValues, pageProblems, pageStates, pageUrl, sitemap, withPageDefaults } from './pages.mjs';
@@ -50,9 +53,10 @@ export function staleValues(files, values, live, currency = '$') {
       const escaped = old.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
       const money = /^\$\d+$/.test(old);
       const amount = old.slice(1);
-      // «3200» і «3 200» перед назвою валюти; «13 200» це інша сума
+      // «3200», «3 200», а в перекладах «3,200» і «3.200», перед назвою валюти чи після UAH; «13 200» це інша сума
+      const grouped = amount.replace(/\B(?=(\d{3})+(?!\d))/g, '[\\s.,]?');
       const shownAs = money && currency !== '$'
-        ? new RegExp(`(?<!\\d)(?<!\\d\\s)(?:${amount}|${amount.replace(/\B(?=(\d{3})+(?!\d))/g, '\\s')})(?=\\s?(?:грн|₴|UAH))`)
+        ? new RegExp(`(?<!\\d)(?<!\\d[\\s.,])${grouped}(?=\\s?(?:грн|₴|UAH))|(?:UAH|₴)\\s?${grouped}(?![\\s.,]?\\d)`)
         : new RegExp(money ? `${escaped}(?![0-9])` : escaped);
       // у розмітці для пошуковиків ціна стоїть без валюти
       const patterns = money ? [shownAs, new RegExp(`"(?:price|minPrice|maxPrice|lowPrice|highPrice)"\\s*:\\s*"?${amount}(?![0-9])`)] : [shownAs];
@@ -88,6 +92,12 @@ const EXTRA = ['llms.txt', 'js/page.js', 'js/site.js', 'site.webmanifest'];
 // ---------- нові сторінки (spec/SPEC-pages.md) ----------
 const WRONG = { required: 'не заповнено', page_any: 'бракує головного вмісту', slug_bad: 'адреса не годиться', slug_taken: 'адреса вже зайнята' };
 
+// Значення й адреси файлів: меню і те, які місця стали сторінками (для мови місць буває менше).
+const placed = (manifest, values) => ({
+  values: { ...values, ...menuValues(manifest, values) },
+  files: new Map(pageStates(manifest, values).map((s) => [s.file, s.on ? `${s.slug}.html` : null])),
+});
+
 // Місця є лише в сайту, якому їх завели. Вади на сторінках «на сайті» зупиняють усю публікацію.
 function pagesOf(root, values) {
   if (!existsSync(new URL('site/pages.json', root))) return null;
@@ -99,7 +109,22 @@ function pagesOf(root, values) {
     return `${page.typeName} «${page.name || page.n}»: ${WRONG[p.problem]} (${p.key})`;
   });
   if (wrong.length) fail(`Сторінку не можна опублікувати: ${wrong.slice(0, 5).join('; ')}`);
-  return { manifest, values: { ...filled, ...menuValues(manifest, filled) }, files: new Map(states.map((s) => [s.file, s.on ? `${s.slug}.html` : null])) };
+  return { manifest, filled, ...placed(manifest, filled) };
+}
+
+// ---------- мови (spec/SPEC-languages.md) ----------
+// Увімкнені мови зі словником розробника й значеннями, накладеними перекладом.
+function languagesOf(root, fields, values, pages) {
+  const codes = enabledLanguages(values);
+  if (codes.length && ['switcher.json', 'switcher.css', 'switcher.js'].some((name) => !existsSync(new URL(`site/lang/${name}`, root)))) {
+    fail('Мови увімкнені, а перемикача site/lang/switcher.* нема: спершу оновіть репозиторій сайту');
+  }
+  return codes.map((code) => {
+    if (!existsSync(new URL(`site/lang/${code}.json`, root))) fail(`Мова ${code} увімкнена, а словника site/lang/${code}.json нема: спершу оновіть репозиторій сайту`);
+    if (EXTRA.some((name) => name.endsWith('.js') && existsSync(new URL(`site/linked/${name}`, root)))) fail('Мови для цього сайту ще не підтримуються: у нього спільні скрипти з написами');
+    const site = languageSite(fields, pages ? pages.filled : values, code, pages?.manifest);
+    return { code, dictionary: checkDictionary(json(root, `site/lang/${code}.json`)), ...(pages ? placed(pages.manifest, site.values) : { values: site.values, files: null }) };
+  });
 }
 
 // ---------- колір (spec/SPEC-theme.md) ----------
@@ -113,6 +138,21 @@ export function accentMap(root, values) {
   return recolorMap(theme, accent);
 }
 
+// Мовні версії однієї сторінки: перемикач на кожній і, коли відома адреса сайту, canonical з hreflang.
+function addLanguageLinks(root, files, codes, origin) {
+  const spots = checkSpots(json(root, 'site/lang/switcher.json'));
+  for (const name of [...files.keys()].filter((n) => n.endsWith('.html') && !codes.some((code) => n.startsWith(`${code}/`)))) {
+    const versions = [['uk', name], ...codes.map((code) => [code, `${code}/${name}`]).filter(([, file]) => files.has(file))];
+    const urls = origin ? Object.fromEntries(versions.map(([code, file]) => [code, pageUrl(origin, file)])) : null;
+    for (const [code, file] of versions) {
+      const html = addSwitcher(files.get(file), versionsOf(name, code, codes, (other) => files.has(other)), spots);
+      files.set(file, urls ? alternateTags(html, urls, code) : html);
+    }
+  }
+  files.set('css/lang.css', read(root, 'site/lang/switcher.css'));
+  files.set('js/lang.js', read(root, 'site/lang/switcher.js'));
+}
+
 // Текстові файли сайту: сторінки, llms.txt, скрипти, манифест. Без запису на диск, щоб перевіряти тестами.
 // sitemapSource: власний sitemap.xml сайту, якщо є (до нього дописуються лише нові адреси).
 // asis: сторінки без полів, які копіюються як є (spec/SPEC-publish-live.md): у sitemap вони теж мають бути.
@@ -124,30 +164,42 @@ export function buildPages(root, payload, { noindex = false, place = null, curre
   const values = pages ? pages.values : payload.values;
   const chosen = Object.fromEntries(Object.entries(values).filter(([k, v]) => k.startsWith('photo.') && v !== null).map(([k, v]) => [k.slice(6), v]));
   const sources = siteSources(json(root, 'site/media.json'), json(root, 'site/og.json'), sourcesFrom(values), chosen);
-  const render = (shown) => {
-    const files = new Map();
+  const languages = languagesOf(root, fields, payload.values, pages);
+  const origin = place?.origin;
+  // shown: значення однією мовою; lang: null для української, інакше сторінки йдуть у теку мови
+  const renderSite = (files, shown, names, lang) => {
+    const prefix = lang ? `${lang.code}/` : '';
     for (const file of templates(root, 'site/linked/templates/')) {
       const source = file.slice('site/linked/templates/'.length);
-      const name = pages?.files.has(source) ? pages.files.get(source) : source;
-      if (!name) continue;                                                     // місце без сторінки
+      const own = names?.has(source) ? names.get(source) : source;
+      if (!own) continue;                                                      // місце без сторінки
+      const name = `${prefix}${own}`;
       if (files.has(name)) fail(`Дві сторінки з однією адресою: ${name}`);
       let template = read(root, file);
       if (noindex) template = template.replace(/<head>/, '<head>\n<meta name="robots" content="noindex, nofollow">');
-      const origin = place?.origin;
-      template = template.replace(/\{\{page:url\}\}/g, () => (origin ? pageUrl(origin, name) : name))
+      template = template.replace(/\{\{page:url\}\}/g, () => (origin ? pageUrl(origin, name) : own))
         .replace(/\{\{page:base\}\}/g, () => (origin ? `${origin}/` : ''));
-      files.set(name, renderPage(template, fields, shown, sources));
+      if (lang) template = translateTemplate(template, lang.code, lang.dictionary, own);
+      const html = renderPage(template, fields, shown, sources);
+      files.set(name, lang ? keepLanguage(html, lang.code) : html);
     }
+  };
+  // strip: прибрати «інші суми» перед перевіркою старих значень
+  const render = (strip) => {
+    const files = new Map();
+    renderSite(files, strip(values), pages?.files, null);
+    for (const lang of languages) renderSite(files, strip(lang.values), lang.files, lang);
     // є не в кожного сайту: у того, чиї скрипти стоять прямо в сторінках, цих файлів нема
     for (const file of EXTRA.filter((name) => existsSync(new URL(`site/linked/${name}`, root)))) files.set(file, renderPage(read(root, `site/linked/${file}`), [], {}, sources));
     return files;
   };
-  const files = render(values);
-  const map = pages && place?.origin
-    ? sitemap([...files.keys(), ...asis].filter((name) => name.endsWith('.html') && name !== '404.html').map((name) => pageUrl(place.origin, name)), sitemapSource)
+  const files = render((v) => v);
+  if (languages.length) addLanguageLinks(root, files, languages.map((l) => l.code), origin);
+  const map = (pages || languages.length) && origin
+    ? sitemap([...files.keys(), ...asis].filter((name) => name.endsWith('.html') && !/(^|\/)404\.html$/.test(name)).map((name) => pageUrl(origin, name)), sitemapSource)
     : null;
-  const hidden = withoutKept(values);
-  const stale = staleValues(JSON.stringify(hidden) !== JSON.stringify(values) ? render(hidden) : files, values, payload.live, currency);
+  const kept = [values, ...languages.map((l) => l.values)].some((v) => JSON.stringify(withoutKept(v)) !== JSON.stringify(v));
+  const stale = staleValues(kept ? render(withoutKept) : files, values, payload.live, currency);
   if (stale.length) fail(`Лишились старі значення: ${stale.slice(0, 5).map((s) => `${s.value} (${s.page})`).join(', ')}`);
   const colors = accentMap(root, values);
   const out = new Map([...files].map(([name, text]) => {

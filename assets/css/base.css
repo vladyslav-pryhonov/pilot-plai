@@ -53,3 +53,5 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--amber) va
 /* Рівніші рядки: заголовки балансуються, абзаци без осиротілих слів. Старі браузери ігнорують. */
 h1,h2,h3,h4{text-wrap:balance}
 p,li,blockquote{text-wrap:pretty}
+/* до 1180 px шапці тісно: номер і назва переносились. Лишаємо значок телефону й тісніше меню. */
+@media(max-width:1180px){header.site .tel-link span{display:none}header.site .tel-link{min-width:44px;min-height:44px;justify-content:center}header.site nav.primary{gap:18px}header.site .logo-text strong{white-space:nowrap}}
