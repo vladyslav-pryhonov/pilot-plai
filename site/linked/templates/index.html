@@ -241,7 +241,7 @@ section[id]{scroll-margin-top:88px}
 /* ===== ЩО ВХОДИТЬ v4 – зрозуміла двоколонка ===== */
 .incl-wrap{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 @media(max-width:640px){.incl-wrap{grid-template-columns:1fr}}
-.incl-col{background:rgba(237,230,214,.08);border:1px solid rgba(237,230,214,.2);padding:28px 26px;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut))}
+.incl-col{min-width:0;overflow-wrap:break-word;background:rgba(237,230,214,.08);border:1px solid rgba(237,230,214,.2);padding:28px 26px;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut))}
 .incl-col h3{font-family:'Spectral',serif;font-size:1.35rem;font-weight:600;color:var(--paper);margin-bottom:20px}
 .incl-col ul{list-style:none;display:flex;flex-direction:column;gap:14px}
 .incl-yes li{display:flex;align-items:center;gap:11px;font-size:1.02rem;color:#D6CDBB}

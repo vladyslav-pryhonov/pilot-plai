@@ -7443,9 +7443,9 @@
   "tokens": [],
   "group": {
    "key": "shared_settings",
-   "label": "Аналітика й реклама",
+   "label": "Статистика й реклама",
    "write_cap": "settings.edit",
-   "category": "shared"
+   "category": "settings"
   }
  },
  {
@@ -7480,9 +7480,9 @@
   "tokens": [],
   "group": {
    "key": "shared_settings",
-   "label": "Аналітика й реклама",
+   "label": "Статистика й реклама",
    "write_cap": "settings.edit",
-   "category": "shared"
+   "category": "settings"
   }
  },
  {
@@ -7518,9 +7518,9 @@
   "tokens": [],
   "group": {
    "key": "shared_settings",
-   "label": "Аналітика й реклама",
+   "label": "Статистика й реклама",
    "write_cap": "settings.edit",
-   "category": "shared"
+   "category": "settings"
   }
  },
  {
@@ -7556,9 +7556,9 @@
   "tokens": [],
   "group": {
    "key": "shared_settings",
-   "label": "Аналітика й реклама",
+   "label": "Статистика й реклама",
    "write_cap": "settings.edit",
-   "category": "shared"
+   "category": "settings"
   }
  }
 ]
