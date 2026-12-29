@@ -22,7 +22,7 @@ jobs:
     timeout-minutes: 10
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.retry.outputs.page_url }}
     env:
       # лише через env: введене ніколи не потрапляє в рядок команди
       PUBLICATION: ${{ inputs.publication }}
@@ -41,8 +41,16 @@ jobs:
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: out
+      # GitHub часом ще не бачить щойно завантажений пакет («No artifacts named github-pages»): пауза й друга спроба
       - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
         id: deploy
+        continue-on-error: true
+      - name: Пауза перед повтором
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+        id: retry
+        if: steps.deploy.outcome == 'failure'
       - name: Звіт «вийшло»
         if: success()
         run: node scripts/ci-publish.mjs report done
