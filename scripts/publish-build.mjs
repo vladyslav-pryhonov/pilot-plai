@@ -167,7 +167,7 @@ export function buildPages(root, payload, { noindex = false, place = null, curre
   const languages = languagesOf(root, fields, payload.values, pages);
   const origin = place?.origin;
   // shown: значення однією мовою; lang: null для української, інакше сторінки йдуть у теку мови
-  const renderSite = (files, shown, names, lang) => {
+  const renderSite = (files, shown, names, lang, originals) => {
     const prefix = lang ? `${lang.code}/` : '';
     for (const file of templates(root, 'site/linked/templates/')) {
       const source = file.slice('site/linked/templates/'.length);
@@ -180,15 +180,16 @@ export function buildPages(root, payload, { noindex = false, place = null, curre
       template = template.replace(/\{\{page:url\}\}/g, () => (origin ? pageUrl(origin, name) : own))
         .replace(/\{\{page:base\}\}/g, () => (origin ? `${origin}/` : ''));
       if (lang) template = translateTemplate(template, lang.code, lang.dictionary, own);
-      const html = renderPage(template, fields, shown, sources);
+      const html = renderPage(template, fields, shown, sources, originals);
       files.set(name, lang ? keepLanguage(html, lang.code) : html);
     }
   };
   // strip: прибрати «інші суми» перед перевіркою старих значень
   const render = (strip) => {
     const files = new Map();
-    renderSite(files, strip(values), pages?.files, null);
-    for (const lang of languages) renderSite(files, strip(lang.values), lang.files, lang);
+    const plain = strip(values);
+    renderSite(files, plain, pages?.files, null);
+    for (const lang of languages) renderSite(files, strip(lang.values), lang.files, lang, plain);
     // є не в кожного сайту: у того, чиї скрипти стоять прямо в сторінках, цих файлів нема
     for (const file of EXTRA.filter((name) => existsSync(new URL(`site/linked/${name}`, root)))) files.set(file, renderPage(read(root, `site/linked/${file}`), [], {}, sources));
     return files;

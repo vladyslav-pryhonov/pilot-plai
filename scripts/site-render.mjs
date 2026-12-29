@@ -7,6 +7,7 @@
 //   {{o:картинка}} назва картинки для соцмереж: залежить від значень на ній (scripts/og-cards.mjs).
 //   {{m:місце|wШирина}} файл фото в цьому місці, {{m:місце|h}} його висота (scripts/media-slots.mjs).
 //   {{r:ключ}} абзаци, списки й посилання з простої розмітки (scripts/richtext.mjs), {{d:ключ}} дата 28.02.2027.
+//   {{u:ключ}} атрибут з українським значенням, навіть на сторінці іншою мовою (для заявки власникові).
 // Посилання в тексті поля має вигляд {price.fast.landing} чи {terms.fast_days|dw-g}.
 // Оформлення в тексті ({1}…{/1}, {2/}) це посилання на теги з опису поля: людина може їх переставити чи прибрати,
 // але не може дописати новий тег чи атрибут.
@@ -15,7 +16,7 @@ import { MENU_EACH, MENU_TIMED } from './pages.mjs';
 import { parseRich } from './richtext.mjs';
 import { themeValues } from './theme.mjs';
 
-const MARK = /\{\{([tajvqnlomsrd]):([a-z0-9_.]+)(?:\|([a-z0-9-]+))?\}\}/g;
+const MARK = /\{\{([tajvqnlomsrdu]):([a-z0-9_.]+)(?:\|([a-z0-9-]+))?\}\}/g;
 const TOKEN = /\{(\/?)(\d+)(\/?)\}/g;
 export const REF = /\{((?:price|terms|contacts|plan)(?:\.[a-z0-9_]+)+)(?:\|([a-z-]+))?\}/g;
 
@@ -284,7 +285,7 @@ function checkNumbers(fields, values) {
   }
 }
 
-export function renderPage(source, fields, own, sources = {}) {
+export function renderPage(source, fields, own, sources = {}, originals = null) {
   const byKey = new Map(fields.map((f) => [f.key, f]));
   const values = linkedValues(fields, own);
   // меню нових сторінок рахує збірка (scripts/pages.mjs); хто його не порахував, той сторінок не має
@@ -295,6 +296,8 @@ export function renderPage(source, fields, own, sources = {}) {
   // порожнє необов'язкове поле база в документ не кладе зовсім: для збірки це порожній рядок
   for (const f of fields) if (f.required === false && f.type !== 'list' && (values[f.key] ?? null) === null) values[f.key] = '';
   checkNumbers(fields, values);
+  // українські значення для {{u:…}} на сторінках іншою мовою
+  const plain = originals ? linkedValues(fields, originals) : values;
   const template = applyShow(source, values);
   // шаблон ділиться на звичайні шматки й списки: вставлене з пунктів удруге не читається
   const parts = template.split(EACH);
@@ -305,6 +308,8 @@ export function renderPage(source, fields, own, sources = {}) {
   function renderPart(part) {
   return part.replace(MARK, (all, kind, key, format) => {
     if (kind === 'v') return escapeAttr(formatRef(key, format ?? '', sources));
+    // оригінал українською в атрибуті: те, що власник прочитає в заявці з будь-якої мови сайту
+    if (kind === 'u') return escapeAttr(resolve(valueOf(plain, key), sources));
     if (kind === 'q') return escapeQuoted(formatRef(key, format ?? '', sources));
     if (kind === 'l') return formatRef(key, format ?? '', sources).replace(/[\r\n\u2028\u2029]+/g, ' ');
     if (kind === 'n') return formatRef(key, 'num', sources);           // лише ціле число, інакше збірка падає

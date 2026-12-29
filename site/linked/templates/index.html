@@ -609,10 +609,10 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
             </div>
           </div>
           <div class="addons">
-            <label class="addon"><span class="addon-left"><input type="checkbox" class="addon-check" data-price="{{n:price.transfer}}"><span class="addon-name">{{t:home.contact.span_15}}</span></span><span class="addon-price">{{t:home.contact.span_16}}</span></label>
-            <label class="addon"><span class="addon-left"><input type="checkbox" class="addon-check" data-price="{{n:price.breakfast}}"><span class="addon-name">{{t:home.contact.span_17}}</span></span><span class="addon-price">{{t:home.contact.span_18}}</span></label>
-            <label class="addon"><span class="addon-left"><input type="checkbox" class="addon-check" data-price="{{n:price.firewood}}"><span class="addon-name">{{t:home.contact.span_19}}</span></span><span class="addon-price">{{t:home.contact.span_20}}</span></label>
-            <label class="addon"><span class="addon-left"><input type="checkbox" class="addon-check" data-price="{{n:price.late_checkout}}"><span class="addon-name">{{t:home.contact.span_21}}</span></span><span class="addon-price">{{t:home.contact.span_22}}</span></label>
+            <label class="addon"><span class="addon-left"><input type="checkbox" class="addon-check" data-price="{{n:price.transfer}}"><span class="addon-name" data-owner="{{u:home.contact.span_15}}">{{t:home.contact.span_15}}</span></span><span class="addon-price">{{t:home.contact.span_16}}</span></label>
+            <label class="addon"><span class="addon-left"><input type="checkbox" class="addon-check" data-price="{{n:price.breakfast}}"><span class="addon-name" data-owner="{{u:home.contact.span_17}}">{{t:home.contact.span_17}}</span></span><span class="addon-price">{{t:home.contact.span_18}}</span></label>
+            <label class="addon"><span class="addon-left"><input type="checkbox" class="addon-check" data-price="{{n:price.firewood}}"><span class="addon-name" data-owner="{{u:home.contact.span_19}}">{{t:home.contact.span_19}}</span></span><span class="addon-price">{{t:home.contact.span_20}}</span></label>
+            <label class="addon"><span class="addon-left"><input type="checkbox" class="addon-check" data-price="{{n:price.late_checkout}}"><span class="addon-name" data-owner="{{u:home.contact.span_21}}">{{t:home.contact.span_21}}</span></span><span class="addon-price">{{t:home.contact.span_22}}</span></label>
           </div>
           <div class="total-box">
             <div class="total-row"><span>{{t:home.contact.span_23}}</span><span id="lineNights">–</span></div>
@@ -1316,8 +1316,9 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
     put('guests', String(guestCount));
     put('arrival', pad2(arrivalTime)+':00');
     put('addons', Array.prototype.filter.call(addonChecks, function(c){ return c.checked; })
-      .map(function(c){ return c.parentNode.querySelector('.addon-name').textContent; }).join(', '));
-    put('total', document.getElementById('lineTotal').textContent);
+      .map(function(c){ var n = c.parentNode.querySelector('.addon-name'); return n.getAttribute('data-owner') || n.textContent; }).join(', '));
+    /* заявку читає власник: назви й сума українською, якою б мовою не був сайт */
+    put('total', document.getElementById('lineTotal').textContent.replace(/\D/g, '').replace(/\B(?=(\d{3})+$)/g, '\u00a0') + ' \u0433\u0440\u043d');
   }, true);
 
   /* ===== HEAT-DEMO: часова шкала розпалювання (без фальшивої "живої" температури) ===== */
