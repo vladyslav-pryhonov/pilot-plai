@@ -169,6 +169,7 @@ section[id]{scroll-margin-top:88px}
 .cal-legend i.past{color:var(--paper-line);font-size:.75rem}
 .cal-legend i.sel{background:var(--amber);color:var(--dusk-deep)}
 .cal-range-text{margin-top:auto;padding-top:14px;font-size:.88rem;font-weight:700;color:var(--dusk);border-top:1px dashed var(--paper-line)}
+.cal-note{margin:8px 0 0;font-size:.82rem;color:var(--dusk);opacity:.85}
 
 .booking-summary{background:var(--dusk-deep);color:var(--paper);padding:24px 26px;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut));display:flex;flex-direction:column}
 .guest-field{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px;padding-bottom:16px;border-bottom:1px solid rgba(237,230,214,.18)}
@@ -1154,6 +1155,7 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
   function setCabin(key){
     selectedCabin = key;
     document.querySelectorAll('.cabin-pill').forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-cabin')===key); });
+    dropBusySelection(); renderCalendar(); updateRangeText();
     recalc();
   }
   document.querySelectorAll('.cabin-pill').forEach(function(btn){
@@ -1173,9 +1175,17 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
   var MONTHS = ['Січень','Лютий','Березень','Квітень','Травень','Червень','Липень','Серпень','Вересень','Жовтень','Листопад','Грудень'];
   var MONTHS_GEN = ['січня','лютого','березня','квітня','травня','червня','липня','серпня','вересня','жовтня','листопада','грудня'];
   var today = new Date(); today.setHours(0,0,0,0);
-  var busySet = {};
-  [3,4,9,10,11,17,22,23,24,31].forEach(function(o){ var d = new Date(today); d.setDate(d.getDate()+o); busySet[dateKey(d)] = true; });
+  var busyByCabin = {};   // код хатинки → { день: true }: зайняті ночі з кабінету, кладе js/availability.js
   function dateKey(d){ return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate(); }
+  function isBusyNight(d){ var set = busyByCabin[selectedCabin]; return !!(set && set[dateKey(d)]); }
+  /* усі ночі від заїзду до виїзду вільні; сам день виїзду може бути зайнятий наступним гостем */
+  function nightsFree(from, to){
+    for(var c = new Date(from); c < to; c.setDate(c.getDate()+1)) if(isBusyNight(c)) return false;
+    return true;
+  }
+  function dropBusySelection(){
+    if(selStart && (isBusyNight(selStart) || (selEnd && !nightsFree(selStart, selEnd)))){ selStart = null; selEnd = null; }
+  }
   var calViewYear = today.getFullYear();
   var calViewMonth = today.getMonth();
   var selStart = null, selEnd = null;
@@ -1197,9 +1207,10 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
         cell.type='button'; cell.textContent = day; cell.className='cal-day';
         if(dow===4 || dow===5) cell.classList.add('weekend');
         var isPast = d < today;
-        var isBusy = !!busySet[key];
-        cell.setAttribute('aria-label', day+' '+MONTHS_GEN[calViewMonth]+' '+calViewYear+(isPast ? ', минуло' : (isBusy ? ', зайнято' : ', вільно')));
-        if(isPast || isBusy){
+        var isBusy = isBusyNight(d);
+        var canLeave = isBusy && !!selStart && !selEnd && d > selStart && nightsFree(selStart, d);
+        cell.setAttribute('aria-label', day+' '+MONTHS_GEN[calViewMonth]+' '+calViewYear+(isPast ? ', минуло' : (canLeave ? ', лише виїзд' : (isBusy ? ', зайнято' : ', вільно'))));
+        if(isPast || (isBusy && !canLeave && !(selEnd && d.getTime()===selEnd.getTime()))){
           cell.classList.add(isPast ? 'past' : 'busy');
           cell.disabled = true;
         } else {
@@ -1216,12 +1227,8 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
     }
   }
   function pickDate(d){
-    if(!selStart || (selStart && selEnd)){ selStart=d; selEnd=null; }
-    else if(d.getTime() > selStart.getTime()){
-      var hasBusy=false; var cur=new Date(selStart);
-      while(cur.getTime() < d.getTime()){ cur.setDate(cur.getDate()+1); if(busySet[dateKey(cur)]){ hasBusy=true; break; } }
-      if(hasBusy){ selStart=d; selEnd=null; } else { selEnd=d; }
-    } else { selStart=d; selEnd=null; }
+    if(selStart && !selEnd && d.getTime() > selStart.getTime() && nightsFree(selStart, d)){ selEnd=d; }
+    else if(!isBusyNight(d)){ selStart=d; selEnd=null; }
     renderCalendar(); updateRangeText(); recalc();
   }
   function goTo(d){
@@ -1249,8 +1256,8 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
     for(var i=0; i<limitDays; i++, d.setDate(d.getDate()+1)){
       if(fridayOnly && ((d.getDay()+6)%7) !== 4) continue;
       var ok = true, c = new Date(d);
-      for(var n=0; n<=nights; n++){
-        if(c < today || busySet[dateKey(c)]){ ok = false; break; }
+      for(var n=0; n<nights; n++){
+        if(c < today || isBusyNight(c)){ ok = false; break; }
         c.setDate(c.getDate()+1);
       }
       if(ok){ var out = new Date(d); out.setDate(out.getDate()+nights); return [new Date(d), out]; }
@@ -1273,6 +1280,19 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
   });
 
   renderCalendar(); updateRangeText();
+  document.addEventListener('availability', function(e){
+    busyByCabin = {};
+    Object.keys(e.detail).forEach(function(code){
+      var set = {};
+      e.detail[code].forEach(function(range){
+        var from = range[0].split('-'), to = range[1].split('-');
+        var c = new Date(+from[0], from[1]-1, +from[2]), end = new Date(+to[0], to[1]-1, +to[2]);
+        for(; c < end; c.setDate(c.getDate()+1)) set[dateKey(c)] = true;
+      });
+      busyByCabin[code] = set;
+    });
+    dropBusySelection(); renderCalendar(); updateRangeText(); recalc();
+  });
 
   function recalc(){
     var info = CABINS[selectedCabin];
@@ -1393,5 +1413,6 @@ footer{position:relative;z-index:3;background:var(--dusk-deep);color:#C7BBA4;pad
 })();
 </script>
 <script type="module" src="js/lead.js"></script>
+<script type="module" src="js/availability.js"></script>
 {{show:pages.timed}}<script src="js/banner.js" defer></script>{{/show}}{{show:home.banner_on}}<script src="js/banner.js" defer></script>{{/show}}{{show:settings.ga4}}<script src="js/counters.js" defer data-consent-key="plaiipara_cookie_choice" data-consent-value="all" data-consent-button="cookieAccept" data-ga4="{{a:settings.ga4}}"></script>{{/show}}{{show:settings.pixel}}<script src="js/counters.js" defer data-consent-key="plaiipara_cookie_choice" data-consent-value="all" data-consent-button="cookieAccept" data-pixel="{{a:settings.pixel}}"></script>{{/show}}{{show:settings.plerdy_code}}{{show:settings.plerdy_user}}<script src="js/counters.js" defer data-consent-key="plaiipara_cookie_choice" data-consent-value="all" data-consent-button="cookieAccept" data-plerdy="{{a:settings.plerdy_code}}" data-plerdy-user="{{a:settings.plerdy_user}}"></script>{{/show}}{{/show}}</body>
 </html>
